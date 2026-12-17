@@ -11,7 +11,7 @@ STATUS = ('complete', 'blocked', 'counterexample', 'inconclusive')
 FIELDS = ('hypothesis', 'method', 'observation', 'evidence', 'reproduce',
           'counterevidence', 'uncertainty', 'opinion', 'decision_requested')
 ID = re.compile(r'E[0-9]{2,}-[0-9]{2,}')
-SHA = re.compile(r'[0-9a-f]{40}')
+SHA = re.compile(r'[0-9a-f]{40}(?:[0-9a-f]{24})?')
 
 
 def template(role, batch, base):

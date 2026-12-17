@@ -12,6 +12,13 @@ def example(role='euler', **changes):
 
 
 class Reports(unittest.TestCase):
+    def test_full_hash_lengths(self):
+        for n in (40, 64):
+            validate(example(base="a"*n, revision="b"*n))
+        for n in (39, 41, 63, 65):
+            with self.assertRaises(ValueError):
+                validate(example(base="a"*n))
+
     def test_blank_template(self):
         with self.assertRaises(ValueError):
             validate(template('euler', 'E01-01', 'a'*40))
