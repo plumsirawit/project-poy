@@ -1,5 +1,7 @@
 # Project POY
 
+[หน้าครอบครัวภาษาไทย](https://plumsirawit.github.io/project-poy/) · [Family page in English](https://plumsirawit.github.io/project-poy/?lang=en) · [Propose a page update](WEBSITE.md)
+
 Can an adult get from ordinary wheelchair use through toileting and back without a caregiver carrying their body weight? Can they stay on one seating system throughout?
 
 [30-day proposal](PROPOSAL.md) · [First experiments](EXPERIMENTS.md) · [Research loop](LOOP.md) · [Two-worker protocol](coordination/README.md) · [Start prompts](coordination/START.md)

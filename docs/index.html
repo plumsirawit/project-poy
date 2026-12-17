@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project POY · เข้าห้องน้ำโดยไม่ต้องอุ้ม</title>
+<meta name="description" content="ติดตามโครงการวิจัยรถเข็นเพื่อให้ผู้ใช้เข้าห้องน้ำได้สะดวกขึ้น และลดภาระการอุ้มของผู้ดูแล">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">ข้ามไปเนื้อหา</a>
+<header><div class="wrap bar">
+<a href="#main" class="brand"><img src="mark.svg" width="42" height="42" alt="">Project POY</a>
+<nav><a href="#plan" data-en="Progress">ความคืบหน้า</a><a href="#designs" data-en="Designs">แนวคิด</a><a href="#lab" data-en="Simulations">แบบจำลอง</a><a href="#method" data-en="Method">วิธีวิจัย</a><a href="#sources" data-en="Sources">ที่มา</a></nav>
+<button id="lang" lang="en" type="button">English</button>
+</div></header>
+<main id="main">
+<div class="wrap hero">
+<div>
+<div class="eyebrow"><i></i><span data-en="Computer simulations underway">อยู่ในขั้นจำลองด้วยคอมพิวเตอร์</span></div>
+<h1><span data-en="Using the toilet">เข้าห้องน้ำได้</span><br><em data-en="without lifting">โดยไม่ต้องอุ้ม</em></h1>
+<p data-en="We’re exploring three wheelchair designs to give people more privacy and spare caregivers the strain of lifting someone onto a toilet.">เรากำลังศึกษาแนวคิดรถเข็น 3 แบบ เพื่อให้ผู้ใช้มีความเป็นส่วนตัวมากขึ้น และช่วยให้ผู้ดูแลไม่ต้องออกแรงอุ้มย้ายตัวไปนั่งบนโถส้วม</p>
+<a class="primary" href="#designs"><span data-en="Explore the three designs">ดูแนวคิดทั้ง 3 แบบ</span> <span aria-hidden="true">↓</span></a>
+</div>
+<img class="garden" width="600" height="434" src="garden.svg" alt="">
+</div>
+<section id="plan" class="wrap">
+<div class="planbox">
+<div class="row"><h2 data-en="Where we are">ตอนนี้ไปถึงไหนแล้ว</h2><small data-en="Updated 17 December 2026">อัปเดต 17 ธันวาคม 2569</small></div>
+<p class="lead" data-en="Three small simulations are ready to explore. We have no physical prototype yet, and no one has tried a device.">มีแบบจำลองให้ลองดู 3 เรื่อง เรายังไม่ได้สร้างรถเข็นต้นแบบจริง และยังไม่มีการทดลองกับคน</p>
+<ol class="steps">
+<li><strong data-en="First checks complete">ทดสอบเบื้องต้นแล้ว</strong><p data-en="We checked how parts fit, how a controller can miss a slip, and how a joint affects bending.">เราลองคำนวณช่องว่างระหว่างชิ้นส่วน ตรวจการเลื่อนหลุด และดูการโก่งตัวของคาน</p></li>
+<li aria-current="step"><strong data-en="Next test selected">เลือกโจทย์ถัดไปแล้ว</strong><p data-en="Two teams will independently calculate how much space remains if a part moves after the sensor reads it. Results are pending.">สองทีมจะคำนวณแยกกันว่า ถ้าชิ้นส่วนขยับหลังเซนเซอร์วัดค่าแล้ว จะยังมีช่องว่างเหลือเท่าไร ขณะนี้รอผล</p></li>
+<li><strong data-en="Compare all three designs">เปรียบเทียบทั้ง 3 แบบ</strong><p data-en="We’ll check every step from getting ready to cleaning up and returning to the usual chair. We haven’t chosen a design.">เราจะดูตั้งแต่เตรียมตัว จัดเสื้อผ้า ทำความสะอาด จนกลับมานั่งรถเข็นตามเดิม ตอนนี้ยังไม่ได้เลือกแบบใด</p></li>
+</ol>
+</div></section>
+<section id="designs" class="wrap block">
+<h2 data-en="Three ideas for the same daily task">สามแนวคิดสำหรับกิจวัตรเดียวกัน</h2>
+<p class="intro" data-en="We ask two questions for each design. Does a caregiver have to lift anyone? Does the person have to change seats?">เราแยกคำถามออกเป็นสองข้อ ผู้ดูแลต้องอุ้มหรือไม่ และผู้ใช้ต้องเปลี่ยนที่นั่งหรือไม่</p>
+<div class="ideas">
+<article><div class="drawing"><img src="a.svg" alt="" width="320" height="188"></div>
+<h3 data-en="A · Rolling commode">A · รถเข็นคร่อมโถ</h3>
+<p data-en="A separate chair rolls over the toilet. Someone starting in a regular wheelchair may still need help moving onto this chair and back.">เข็นเก้าอี้นั่งถ่ายไปคร่อมโถส้วมได้เลย แต่ถ้าผู้ใช้นั่งรถเข็นประจำอยู่ ก็อาจยังต้องให้คนช่วยย้ายตัวไปและกลับ</p></article>
+<article><div class="drawing"><img src="b.svg" alt="" width="320" height="188"></div>
+<h3 data-en="B · A chair that docks">B · รถเข็นเชื่อมกับโถ</h3>
+<p data-en="The everyday chair would line up with the toilet and open part of its seat. Can the seat keep supporting the user if it jams halfway?">รถเข็นประจำจะเข้าประกบกับโถ แล้วเปิดช่องที่เบาะ ต้องตรวจว่าถ้ากลไกติดกลางทาง เบาะจะยังรองรับตัวผู้ใช้ได้หรือไม่</p></article>
+<article><div class="drawing"><img src="c.svg" alt="" width="320" height="188"></div>
+<h3 data-en="C · Onboard container">C · รถเข็นมีถังรองรับ</h3>
+<p data-en="A container under the seat could avoid the trip to a fixed toilet. We still need to evaluate privacy, balance, leaks and cleaning.">ใช้ถังใต้เบาะเพื่อลดความจำเป็นในการไปถึงโถส้วม ต้องพิจารณาความเป็นส่วนตัว การทรงตัว การรั่วซึม และการล้างถัง</p></article>
+</div></section>
+<section id="lab"><div class="wrap block">
+<h2 data-en="Try the simulations">ลองเล่นกับแบบจำลอง</h2>
+<p class="intro" data-en="These interactive examples use invented numbers from our first study. They illustrate possible problems. They cannot tell us whether a real chair is safe.">ลองเปลี่ยนเงื่อนไขแล้วดูว่าเกิดอะไรขึ้น ตัวเลขสมมติเหล่านี้มาจากการศึกษาครั้งแรก ใช้เพื่ออธิบายปัญหาที่อาจเกิดขึ้น ยังบอกไม่ได้ว่ารถเข็นจริงจะปลอดภัยหรือไม่</p>
+<div class="switches" id="modes">
+<button aria-pressed="true" data-en="Clearance">ช่องว่าง</button>
+<button aria-pressed="false" data-en="Sensor delay">เซนเซอร์</button>
+<button aria-pressed="false" data-en="Bending">การโก่งตัว</button>
+</div>
+<div class="experiment">
+<div class="figure"><svg id="figure" viewBox="0 0 400 232" aria-hidden="true"></svg></div>
+<div class="controls">
+<h3 id="question"></h3>
+<p id="explain"></p>
+<div class="switches" id="cases"></div>
+<div aria-live="polite" aria-atomic="true"><strong id="value"></strong><p id="meaning"></p></div>
+</div></div>
+<noscript>เปิด JavaScript เพื่อลองแบบจำลอง · Enable JavaScript for the interactive examples.</noscript>
+<a class="more" href="https://github.com/plumsirawit/project-poy/blob/main/EXPERIMENTS.md" data-en="Read the calculations (English) ↗">ดูรายละเอียดการคำนวณ (ภาษาอังกฤษ) ↗</a>
+</div></section>
+<section id="method" class="wrap block split">
+<div><h2 data-en="How we do the research">เราวิจัยอย่างไร</h2><p data-en="AI helps write and challenge the models. The project lead reviews the evidence and chooses what to investigate next.">เราใช้ AI ช่วยเขียนและตรวจแบบจำลอง ผู้ดูแลโครงการทบทวนหลักฐานและตัดสินใจว่าจะศึกษาอะไรต่อ</p>
+<a class="more" href="https://github.com/plumsirawit/project-poy/blob/main/PROPOSAL.md" data-en="Read the 30-day plan ↗">อ่านแผนวิจัย 30 วัน ↗</a></div>
+<ol class="method">
+<li><h3 data-en="Agree on the question">กำหนดโจทย์ร่วมกัน</h3><p data-en="Choose the same starting conditions and name a result that would disprove the idea.">กำหนดเงื่อนไขเริ่มต้นให้เหมือนกัน และระบุล่วงหน้าว่าผลแบบใดจะแสดงว่าแนวคิดนั้นใช้ไม่ได้</p></li>
+<li><h3 data-en="Check it two ways">ตรวจด้วยสองวิธี</h3><p data-en="The Euler team calculates the answer mathematically. The Ribeiro team simulates movement in small steps. They save their work before comparing results.">ทีม Euler ใช้สูตรคำนวณ ส่วนทีม Ribeiro จำลองการเคลื่อนไหวทีละช่วงเวลา ทั้งสองทีมบันทึกผลของตนเองก่อนนำมาเทียบกัน</p></li>
+<li><h3 data-en="Look for ways it could fail">ลองหาจุดที่อาจพลาด</h3><p data-en="We test combinations of errors, delays and power interruptions. We keep failed cases so we can check them again after a change.">แผนของเราคือทดสอบเมื่อหลายอย่างคลาดเคลื่อนพร้อมกัน เช่น เซนเซอร์รายงานช้าหรือไฟดับ และเก็บกรณีที่พบปัญหาไว้ทดสอบซ้ำ</p></li>
+<li><h3 data-en="Review before moving on">ทบทวนก่อนทำขั้นต่อไป</h3><p data-en="We publish reviewed findings here. A future physical phase would need separate engineering review and tests without a person on the equipment.">เราจะนำผลที่ทบทวนแล้วมาอัปเดตที่นี่ หากพัฒนาเป็นอุปกรณ์จริง จะต้องมีการตรวจด้านวิศวกรรมและทดสอบโดยไม่มีคนนั่งก่อน</p></li>
+</ol></section>
+<section id="sources" class="wrap block split">
+<div><h2 data-en="Sources and evidence">แหล่งข้อมูล</h2>
+<p data-en="The research below informed the project. Our own results come from the simulation code and data linked here.">งานวิจัยและแนวทางเหล่านี้ช่วยให้เราวางแผนการศึกษา ส่วนผลจำลองของโครงการดูได้จากโปรแกรมและข้อมูลที่แนบไว้</p></div>
+<div class="links">
+<a href="https://www.osha.gov/healthcare/safe-patient-handling"><span data-en="Risks of lifting and transferring people">ความเสี่ยงจากการอุ้มและย้ายตัว</span><small>OSHA ↗</small></a>
+<a href="https://pubmed.ncbi.nlm.nih.gov/33337923/"><span data-en="Wheelchair with direct toilet access">รถเข็นที่เข้าถึงโถส้วมได้โดยตรง</span><small>PubMed ↗</small></a>
+<a href="https://doi.org/10.1186/s12984-025-01751-4"><span data-en="Integrated nursing wheelchair study">งานวิจัยรถเข็นอเนกประสงค์</span><small>JNER · 2025 ↗</small></a>
+<a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/assessing-credibility-computational-modeling-and-simulation-medical-device-submissions"><span data-en="How to assess simulation credibility">การประเมินความน่าเชื่อถือของแบบจำลอง</span><small>FDA ↗</small></a>
+<a href="https://github.com/plumsirawit/project-poy/blob/main/pilot.js"><span data-en="First experiment code">โปรแกรมจำลองชุดแรก</span><small>pilot.js ↗</small></a>
+<a href="https://github.com/plumsirawit/project-poy/blob/main/results.json"><span data-en="Original simulation results">ผลการจำลองต้นฉบับ</span><small>results.json ↗</small></a>
+</div></section>
+</main>
+<footer><div class="wrap row"><a class="brand" href="#main"><img width="34" height="34" src="mark.svg" alt="">Project POY</a><a href="https://github.com/plumsirawit/project-poy" data-en="Project on GitHub ↗">ดูโครงการบน GitHub ↗</a></div></footer>
+</body></html>

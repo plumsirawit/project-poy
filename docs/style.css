@@ -1,0 +1,68 @@
+*{box-sizing:border-box}
+:root{--ink:#173f41;--teal:#10685d;--muted:#496363;--line:#d9e3db;--paper:#fffcf5;--mint:#e7f3eb;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:normal 1.125rem/1.7 "IBM Plex Sans Thai","Noto Sans Thai","Leelawadee UI",Tahoma,Arial,sans-serif;overflow-wrap:break-word}
+a{color:var(--teal);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:.25em}
+button{font:inherit;cursor:pointer;color:var(--teal);font-weight:600;border:1px solid #9fbdb4;background:transparent;min-height:46px;border-radius:40px;padding:.35rem 1.1rem;line-height:1.55}
+button:hover{background:#d8ebdf}
+:focus-visible{outline:4px solid #b8652b;outline-offset:4px}
+.skip{position:absolute;top:-100px;background:white;padding:10px}.skip:focus{top:0}
+.wrap{width:min(1150px,90%);margin:auto}
+.bar,.brand,nav,.row,.switches,.primary,.links a,.eyebrow{display:flex;align-items:center}
+.bar,.row,.links a{justify-content:space-between;gap:1rem}
+.bar{min-height:86px}.brand{color:var(--ink);font:bold 1.48rem/1.25 Arial,sans-serif;letter-spacing:-.04em;gap:9px;white-space:nowrap}
+nav{gap:clamp(16px,2.5vw,38px);font-size:1rem;font-weight:600}
+nav a{color:var(--ink)}header,footer{border-bottom:1px solid var(--line)}#lang{font-size:1rem}
+.hero,.ideas,.steps,.experiment,.split{display:grid;align-items:center}
+.hero{grid-template-columns:1fr 1.09fr;padding:3.1rem 0 3.5rem;gap:2%}
+.eyebrow{gap:10px;color:var(--teal);font-weight:650;font-size:1.03rem}
+i{display:inline-block;width:11px;height:11px;background:#dd8636;border-radius:50%;box-shadow:0 0 0 5px #faebd1;margin:0 5px}
+h1,h2,h3,p,ol{margin:0}h1,h2,h3,strong{font-weight:700}
+h1{font-size:clamp(2.85rem,5.35vw,4.9rem);line-height:1.26;letter-spacing:-.035em;margin:1.2rem 0 .8rem}
+:lang(en) h1{font-size:clamp(2.6rem,4.65vw,4rem);line-height:1.1;letter-spacing:-.045em}
+em{font-style:normal;color:var(--teal)}
+p{color:var(--muted)}.hero p{max-width:30rem;font-size:1.23rem}
+.primary{width:fit-content;border-radius:40px;background:var(--teal);color:white;font-weight:600;padding:.8rem 1.6rem;margin-top:1.6rem;gap:1.4rem}
+.primary:hover{background:#164c47;text-decoration:none}.primary span+span{font:1.5rem/1 Arial}
+img{max-width:100%;height:auto}.garden{display:block;width:100%}
+.planbox{background:#edf5ea;border-radius:28px;padding:clamp(24px,3.2vw,46px)}
+h2{font-size:clamp(1.85rem,3.1vw,2.6rem);letter-spacing:-.025em;line-height:1.32}
+h3,.steps strong{font-size:1.34rem;line-height:1.5}
+small{font-size:.98rem;color:var(--muted)}.lead,.intro,.split>div>p{margin-top:.65rem}
+.lead{color:var(--ink);font-size:1.16rem}
+ol{padding:0;list-style:none}
+.steps{align-items:start;grid-template-columns:repeat(3,1fr);margin-top:2.1rem}
+.steps li{position:relative;padding:2.2rem 1.7rem 0 0}
+.steps li:last-child{padding-right:0}
+.steps li:not(:last-child):before{content:"";height:2px;width:100%;position:absolute;left:0;top:10px;background:#b8cfc4}
+.steps li:first-child:before{background:#4f9585}
+.steps li:after{content:"";position:absolute;left:0;top:0;width:16px;height:16px;border:3px solid #86a89c;background:#edf5ea;border-radius:50%}
+.steps li:first-child:after{content:"✓";background:var(--teal);border-color:var(--teal);font:bold 15px/16px Arial;text-align:center;color:white}
+.steps li[aria-current]:after{background:#e8954a;border-color:white;box-shadow:0 0 0 2px #bc652d}
+.steps p,.ideas p,.method p{margin-top:.45rem}
+.block{padding-block:clamp(52px,6vw,90px)}.intro{max-width:49rem}
+.ideas{grid-template-columns:repeat(3,1fr);gap:2rem;align-items:start;margin-top:2rem}
+.drawing{background:#f8edd9;border-radius:22px;text-align:center;margin-bottom:1.2rem}
+article:nth-child(2) .drawing{background:#e3efe9}article:nth-child(3) .drawing{background:#e6edf5}.drawing img{display:block;margin:auto}
+#lab{background:var(--mint)}.switches{gap:10px;flex-wrap:wrap;margin-block:1.45rem}
+[aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+[aria-pressed=true]:hover{background:#164c47}
+.experiment{background:var(--paper);border-radius:24px;padding:clamp(18px,3.3vw,44px);grid-template-columns:1fr 1fr;gap:4%}
+.figure svg{display:block;width:100%}.controls h3{font-size:1.55rem}.controls p{margin-top:.45rem}.controls button{font-size:1.02rem;padding-inline:.85rem}
+#value{font-size:1.35rem;color:var(--teal)}#value.warn{color:#a34020}
+.more{display:inline-block;margin-top:1.4rem;font-weight:600;text-decoration:underline;text-underline-offset:.32em}
+.split{grid-template-columns:2fr 3fr;gap:8%;align-items:start}
+.method{counter-reset:steps}.method li{position:relative;padding-left:3.65rem;counter-increment:steps}.method li+li{margin-top:1.6rem}
+.method li:before{content:counter(steps);border-radius:50%;background:var(--mint);color:var(--teal);font-weight:bold;display:grid;place-items:center;width:40px;height:40px;position:absolute;left:0}
+#sources,footer{border-top:1px solid var(--line)}.links a{padding:.85rem 0;border-bottom:1px solid var(--line);font-weight:600}.links a:first-child{padding-top:0}.links small{white-space:nowrap}
+footer{padding:1.6rem 0}
+@media(max-width:950px){.bar{flex-wrap:wrap;padding:1rem 0;gap:.8rem}nav{order:3;width:100%;justify-content:space-between;flex-wrap:wrap;gap:.55rem 1rem}.hero{grid-template-columns:1fr 1fr}.hero p{font-size:1.1rem}.ideas{gap:1.2rem}.steps li{padding-right:.8rem}.split{gap:4%}}
+@media(max-width:760px){
+ .hero,.experiment,.ideas,.split,.steps{grid-template-columns:1fr;gap:1.5rem}
+ .hero{padding:2.35rem 0 1.3rem;gap:.6rem}.garden{max-width:450px;justify-self:center}
+ h1{font-size:clamp(2.35rem,10vw,3.55rem)}:lang(en) h1{font-size:clamp(2.1rem,9.25vw,3.5rem)}
+ .row{flex-wrap:wrap;gap:.3rem 1rem}.steps{gap:0;margin-top:1.4rem}.steps li{padding:0 0 1.4rem 2.2rem}.steps li:last-child{padding-bottom:0}.steps li:after{top:5px}.steps li:not(:last-child):before{top:10px;left:10px;height:100%;width:2px}
+ .ideas{gap:2rem}.drawing{margin-bottom:.9rem}.wrap{width:90%}.figure{max-width:410px;width:100%;margin:auto}.switches{gap:7px}.switches button{padding:.4rem .78rem;font-size:1rem}
+ .links a{flex-wrap:wrap;gap:0 1rem}.primary{margin-top:1.2rem}.planbox{padding:1.4rem}nav a{padding:.2rem 0}
+}
+@media(max-width:440px){.brand{font-size:1.28rem}.brand img{width:33px}nav{font-size:.94rem;justify-content:flex-start;gap:.35rem .95rem}#lang{padding-inline:1rem}.hero p{font-size:1.12rem}}
