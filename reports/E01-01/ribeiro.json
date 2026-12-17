@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-01",
+  "role": "ribeiro",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "ba8a7367cdaad2251c21f7ac637365b3572d3c3f7ca48e4cd63ec2da6bbee935",
+  "utc": "2026-12-17T20:54:16Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 3,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "A positive stale gap can conceal contact. A strict interval guard can exclude it under its rate bound. Challenge both claims with an independent time-stepped replay.",
+  "method": "Replicated all 198 E00 checks byte for byte. Stepped the normalized scalar gap at four resolutions and checked endpoints analytically. Compared binary64 and rational signs, refined the input grid and ran the prespecified rate fault. Same synthetic inputs per applicable interface.",
+  "observation": "Per interface the interval guard had 0/125 false acceptances and 29 false refusals. Stale accepted all 46 contact or interference cases. First interaction (1/4, 3/4, 1) gives exact contact. At step 1/7 raw binary64 disagreed on 8 common-grid cases. Exact stepping and the oracle agreed at every tested step.",
+  "evidence": "https://github.com/plumsirawit/project-poy/blob/ba8a7367cdaad2251c21f7ac637365b3572d3c3f7ca48e4cd63ec2da6bbee935/research/ribeiro/evidence.json SHA-256 c336d7fa003631036a4fae73faf025d19efcf46e10a7d83371de8e537f92ed63",
+  "reproduce": "Run node pilot.js and compare its stdout with results.json. Run python3 research/ribeiro/step.py and compare stdout with research/ribeiro/evidence.json. Details and workflow paths in research/ribeiro/METHOD.md.",
+  "counterevidence": "With actual r=2 and bound 1, the interval guard falsely accepts 4/25 per interface. Worst accepted realized gap is -5 mm external and -1 mm internal at (0, 2, 3/4). Clear interfaces still permit an A seat transfer, B interrupted support loss or C blocked service.",
+  "uncertainty": "The gaps and rate domains are hypothetical. Measure loaded clearance, compliance, observation age through stop and residual displacement. Transfer labor, support continuity and available service access remain unresolved. Scalar counts have no population interpretation.",
+  "opinion": "Treat clearance authorization as one condition in a full interrupted-cycle model. A guard that depends on an unverified drift bound cannot establish recoverability. All three architectures remain inconclusive.",
+  "decision_requested": "Review the frozen counterexamples before approving any next batch. Prioritize swept geometry and an interrupted B support handoff, with A full-cycle seat and caregiver accounting and a C full collector with unavailable service."
+}
