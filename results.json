@@ -1,0 +1,208 @@
+{
+  "scope": "synthetic only",
+  "checks": 198,
+  "channels": {
+    "external": {
+      "nominal": 20,
+      "single": [
+        10,
+        12.2866531,
+        18,
+        18
+      ],
+      "worst": -1.710606,
+      "witness": [
+        10,
+        3,
+        2,
+        2
+      ]
+    },
+    "internal": {
+      "nominal": 4,
+      "single": [
+        2,
+        3.311042,
+        3,
+        3
+      ],
+      "worst": -0.6888057,
+      "witness": [
+        2,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "control": {
+    "nominal": {
+      "sampled": {
+        "reachable": 4,
+        "progress": true,
+        "violation": null
+      },
+      "ideal": {
+        "reachable": 4,
+        "progress": true,
+        "violation": null
+      }
+    },
+    "slip": {
+      "sampled": {
+        "reachable": 6,
+        "progress": true,
+        "violation": [
+          "engage",
+          "sample",
+          "slip before request",
+          "request"
+        ]
+      },
+      "ideal": {
+        "reachable": 5,
+        "progress": true,
+        "violation": null
+      }
+    },
+    "bias": {
+      "sampled": {
+        "reachable": 6,
+        "progress": true,
+        "violation": [
+          "shared false indication",
+          "request"
+        ]
+      },
+      "ideal": {
+        "reachable": 5,
+        "progress": true,
+        "violation": null
+      }
+    },
+    "loss": {
+      "sampled": {
+        "reachable": 5,
+        "progress": true,
+        "violation": [
+          "engage",
+          "sample",
+          "request",
+          "lose engagement while active"
+        ]
+      },
+      "ideal": {
+        "reachable": 5,
+        "progress": true,
+        "violation": null
+      }
+    },
+    "slip+bias+loss": {
+      "sampled": {
+        "reachable": 6,
+        "progress": true,
+        "violation": [
+          "shared false indication",
+          "request"
+        ]
+      },
+      "ideal": {
+        "reachable": 5,
+        "progress": true,
+        "violation": null
+      }
+    }
+  },
+  "beams": [
+    {
+      "k": "fixed",
+      "n": 1,
+      "tip": 0.125,
+      "root": 0.4166667
+    },
+    {
+      "k": "fixed",
+      "n": 2,
+      "tip": 0.125,
+      "root": 0.4791667
+    },
+    {
+      "k": "fixed",
+      "n": 4,
+      "tip": 0.125,
+      "root": 0.4947917
+    },
+    {
+      "k": "fixed",
+      "n": 8,
+      "tip": 0.125,
+      "root": 0.4986979
+    },
+    {
+      "k": "fixed",
+      "n": 16,
+      "tip": 0.125,
+      "root": 0.4996745
+    },
+    {
+      "k": 40,
+      "n": 1,
+      "tip": 0.1375,
+      "root": 0.4166667
+    },
+    {
+      "k": 40,
+      "n": 2,
+      "tip": 0.1375,
+      "root": 0.4791667
+    },
+    {
+      "k": 40,
+      "n": 4,
+      "tip": 0.1375,
+      "root": 0.4947917
+    },
+    {
+      "k": 40,
+      "n": 8,
+      "tip": 0.1375,
+      "root": 0.4986979
+    },
+    {
+      "k": 40,
+      "n": 16,
+      "tip": 0.1375,
+      "root": 0.4996745
+    },
+    {
+      "k": 4,
+      "n": 1,
+      "tip": 0.25,
+      "root": 0.4166667
+    },
+    {
+      "k": 4,
+      "n": 2,
+      "tip": 0.25,
+      "root": 0.4791667
+    },
+    {
+      "k": 4,
+      "n": 4,
+      "tip": 0.25,
+      "root": 0.4947917
+    },
+    {
+      "k": 4,
+      "n": 8,
+      "tip": 0.25,
+      "root": 0.4986979
+    },
+    {
+      "k": 4,
+      "n": 16,
+      "tip": 0.25,
+      "root": 0.4996745
+    }
+  ]
+}
