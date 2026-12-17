@@ -2,7 +2,7 @@
 
 Can an adult get from ordinary wheelchair use through toileting and back without a caregiver carrying their body weight? Can they stay on one seating system throughout?
 
-[30-day proposal](PROPOSAL.md) · [First experiments](EXPERIMENTS.md) · [Research loop](LOOP.md)
+[30-day proposal](PROPOSAL.md) · [First experiments](EXPERIMENTS.md) · [Research loop](LOOP.md) · [Two-worker protocol](coordination/README.md) · [Start prompts](coordination/START.md)
 
 We compare a rolling commode over a toilet (A), a daily wheelchair with a configurable seat and external dock (B), and an onboard collection module (C). Each comparison includes clothing, cleanup, interruption and recovery.
 
