@@ -1,0 +1,202 @@
+{
+  "external_A_B": {
+    "initial_clearance_mm": 10,
+    "grid": {
+      "cases": 125,
+      "contacts": 17,
+      "counts": {
+        "stale": {
+          "completion": 79,
+          "false_acceptance": 46,
+          "false_refusal": 0,
+          "correct_refusal": 0
+        },
+        "interval": {
+          "completion": 50,
+          "false_acceptance": 0,
+          "false_refusal": 29,
+          "correct_refusal": 46
+        }
+      },
+      "first_false_acceptance": {
+        "stale": {
+          "c": "0",
+          "r": "1",
+          "t": "1",
+          "minimum_normalized_clearance": "0",
+          "minimum_clearance_mm": "0",
+          "assumed_worst_normalized_clearance": "0"
+        },
+        "interval": null
+      },
+      "first_interaction": {
+        "c": "1/4",
+        "r": "3/4",
+        "t": "1",
+        "minimum_normalized_clearance": "0",
+        "minimum_clearance_mm": "0",
+        "assumed_worst_normalized_clearance": "-1/4"
+      },
+      "worst_case": {
+        "c": "1",
+        "r": "1",
+        "t": "1",
+        "minimum_normalized_clearance": "-1",
+        "minimum_clearance_mm": "-10",
+        "assumed_worst_normalized_clearance": "-1"
+      }
+    },
+    "rate_bound_challenge": {
+      "cases": 25,
+      "contacts": 3,
+      "counts": {
+        "stale": {
+          "completion": 6,
+          "false_acceptance": 19,
+          "false_refusal": 0,
+          "correct_refusal": 0
+        },
+        "interval": {
+          "completion": 6,
+          "false_acceptance": 4,
+          "false_refusal": 0,
+          "correct_refusal": 15
+        }
+      },
+      "first_false_acceptance": {
+        "stale": {
+          "c": "0",
+          "r": "2",
+          "t": "1/2",
+          "minimum_normalized_clearance": "0",
+          "minimum_clearance_mm": "0",
+          "assumed_worst_normalized_clearance": "1/2"
+        },
+        "interval": {
+          "c": "0",
+          "r": "2",
+          "t": "1/2",
+          "minimum_normalized_clearance": "0",
+          "minimum_clearance_mm": "0",
+          "assumed_worst_normalized_clearance": "1/2"
+        }
+      },
+      "first_interaction": {
+        "c": "1/2",
+        "r": "2",
+        "t": "1/4",
+        "minimum_normalized_clearance": "0",
+        "minimum_clearance_mm": "0",
+        "assumed_worst_normalized_clearance": "1/4"
+      },
+      "worst_case": {
+        "c": "1",
+        "r": "2",
+        "t": "1",
+        "minimum_normalized_clearance": "-2",
+        "minimum_clearance_mm": "-20",
+        "assumed_worst_normalized_clearance": "-1"
+      }
+    }
+  },
+  "internal_C": {
+    "initial_clearance_mm": 2,
+    "grid": {
+      "cases": 125,
+      "contacts": 17,
+      "counts": {
+        "stale": {
+          "completion": 79,
+          "false_acceptance": 46,
+          "false_refusal": 0,
+          "correct_refusal": 0
+        },
+        "interval": {
+          "completion": 50,
+          "false_acceptance": 0,
+          "false_refusal": 29,
+          "correct_refusal": 46
+        }
+      },
+      "first_false_acceptance": {
+        "stale": {
+          "c": "0",
+          "r": "1",
+          "t": "1",
+          "minimum_normalized_clearance": "0",
+          "minimum_clearance_mm": "0",
+          "assumed_worst_normalized_clearance": "0"
+        },
+        "interval": null
+      },
+      "first_interaction": {
+        "c": "1/4",
+        "r": "3/4",
+        "t": "1",
+        "minimum_normalized_clearance": "0",
+        "minimum_clearance_mm": "0",
+        "assumed_worst_normalized_clearance": "-1/4"
+      },
+      "worst_case": {
+        "c": "1",
+        "r": "1",
+        "t": "1",
+        "minimum_normalized_clearance": "-1",
+        "minimum_clearance_mm": "-2",
+        "assumed_worst_normalized_clearance": "-1"
+      }
+    },
+    "rate_bound_challenge": {
+      "cases": 25,
+      "contacts": 3,
+      "counts": {
+        "stale": {
+          "completion": 6,
+          "false_acceptance": 19,
+          "false_refusal": 0,
+          "correct_refusal": 0
+        },
+        "interval": {
+          "completion": 6,
+          "false_acceptance": 4,
+          "false_refusal": 0,
+          "correct_refusal": 15
+        }
+      },
+      "first_false_acceptance": {
+        "stale": {
+          "c": "0",
+          "r": "2",
+          "t": "1/2",
+          "minimum_normalized_clearance": "0",
+          "minimum_clearance_mm": "0",
+          "assumed_worst_normalized_clearance": "1/2"
+        },
+        "interval": {
+          "c": "0",
+          "r": "2",
+          "t": "1/2",
+          "minimum_normalized_clearance": "0",
+          "minimum_clearance_mm": "0",
+          "assumed_worst_normalized_clearance": "1/2"
+        }
+      },
+      "first_interaction": {
+        "c": "1/2",
+        "r": "2",
+        "t": "1/4",
+        "minimum_normalized_clearance": "0",
+        "minimum_clearance_mm": "0",
+        "assumed_worst_normalized_clearance": "1/4"
+      },
+      "worst_case": {
+        "c": "1",
+        "r": "2",
+        "t": "1",
+        "minimum_normalized_clearance": "-2",
+        "minimum_clearance_mm": "-4",
+        "assumed_worst_normalized_clearance": "-1"
+      }
+    }
+  }
+}
