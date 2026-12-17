@@ -1,3 +1,6 @@
+@font-face{font-family:"IBM Plex Sans Thai";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/IBMPlexSansThai-Regular.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans Thai";font-style:normal;font-weight:600;font-display:swap;src:url("fonts/IBMPlexSansThai-SemiBold.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans Thai";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/IBMPlexSansThai-Bold.woff2") format("woff2")}
 *{box-sizing:border-box}
 :root{--ink:#173f41;--teal:#10685d;--muted:#496363;--line:#d9e3db;--paper:#fffcf5;--mint:#e7f3eb;scroll-padding-top:1.5rem}
 body{margin:0;background:var(--paper);color:var(--ink);font:normal 1.125rem/1.7 "IBM Plex Sans Thai","Noto Sans Thai","Leelawadee UI",Tahoma,Arial,sans-serif;overflow-wrap:break-word}
