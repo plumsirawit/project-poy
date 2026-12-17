@@ -2,3 +2,6 @@ reproduced.json
 .env*
 private/
 runs/
+
+__pycache__/
+*.py[cod]
