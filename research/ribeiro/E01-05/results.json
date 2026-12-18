@@ -1,0 +1,5905 @@
+{
+  "paths": [
+    {
+      "case": [
+        "-1/8",
+        "-1/8",
+        "0",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1",
+        "gap": "-1/32",
+        "boxes": 1
+      },
+      "final_gap": "-3/32",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "-1/8",
+        "0",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1",
+        "gap": "-1/32",
+        "boxes": 1
+      },
+      "final_gap": "-5/32",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "-1/8",
+        "1/32",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-3007/32800",
+        "boxes": 1
+      },
+      "final_gap": "-20419/131104",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "-1/8",
+        "1/32",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-3007/32800",
+        "boxes": 1
+      },
+      "final_gap": "-9157/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "-1/8",
+        "1/16",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1727/8224",
+        "boxes": 1
+      },
+      "final_gap": "-7107/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "-1/8",
+        "1/16",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1727/8224",
+        "boxes": 1
+      },
+      "final_gap": "-3269/8224",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "3/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "0",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "3/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "1/32",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-957/32800",
+        "boxes": 1
+      },
+      "final_gap": "4163/131104",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "1/32",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-957/32800",
+        "boxes": 1
+      },
+      "final_gap": "-957/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "1/16",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1213/8224",
+        "boxes": 1
+      },
+      "final_gap": "-957/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "1/16",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1213/8224",
+        "boxes": 1
+      },
+      "final_gap": "-1213/8224",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "0",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "5/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "0",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "3/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "1/32",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "603/524576",
+        "boxes": 5
+      },
+      "final_gap": "12357/131104",
+      "retained": true
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "1/32",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "603/524576",
+        "boxes": 5
+      },
+      "final_gap": "-957/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "1/16",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "final_gap": "1093/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "1/16",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "final_gap": "-1213/8224",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "-1/8",
+        "0",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "1/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "0",
+        "-1/8",
+        "0",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "-1/32",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "-1/8",
+        "1/32",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "603/524576",
+        "boxes": 5
+      },
+      "final_gap": "-4031/131104",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "-1/8",
+        "1/32",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "603/524576",
+        "boxes": 5
+      },
+      "final_gap": "-5057/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "-1/8",
+        "1/16",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "final_gap": "-3007/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "-1/8",
+        "1/16",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "final_gap": "-2241/8224",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "7/32",
+        "boxes": 1
+      },
+      "final_gap": "7/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "7/32",
+        "boxes": 1
+      },
+      "final_gap": "7/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "1/32",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3143/32800",
+        "boxes": 1
+      },
+      "final_gap": "20551/131104",
+      "retained": true
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "1/32",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3143/32800",
+        "boxes": 1
+      },
+      "final_gap": "3143/32800",
+      "retained": true
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "1/16",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-185/8224",
+        "boxes": 1
+      },
+      "final_gap": "3143/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "1/16",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-185/8224",
+        "boxes": 1
+      },
+      "final_gap": "-185/8224",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "1/8",
+        "0",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "1/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "0",
+        "1/8",
+        "0",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "-1/32",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "1/8",
+        "1/32",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "603/524576",
+        "boxes": 5
+      },
+      "final_gap": "-4031/131104",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "1/8",
+        "1/32",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "603/524576",
+        "boxes": 5
+      },
+      "final_gap": "-5057/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "1/8",
+        "1/16",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "final_gap": "-3007/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "0",
+        "1/8",
+        "1/16",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "final_gap": "-2241/8224",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "0",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "5/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "0",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "3/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "1/32",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "603/524576",
+        "boxes": 5
+      },
+      "final_gap": "12357/131104",
+      "retained": true
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "1/32",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "603/524576",
+        "boxes": 5
+      },
+      "final_gap": "-957/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "1/16",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "final_gap": "1093/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "1/16",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "final_gap": "-1213/8224",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "3/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "0",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "final_gap": "3/32",
+      "retained": true
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "1/32",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-957/32800",
+        "boxes": 1
+      },
+      "final_gap": "4163/131104",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "1/32",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-957/32800",
+        "boxes": 1
+      },
+      "final_gap": "-957/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "1/16",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1213/8224",
+        "boxes": 1
+      },
+      "final_gap": "-957/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "1/16",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1213/8224",
+        "boxes": 1
+      },
+      "final_gap": "-1213/8224",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "1/8",
+        "0",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1",
+        "gap": "-1/32",
+        "boxes": 1
+      },
+      "final_gap": "-3/32",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "1/8",
+        "0",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1",
+        "gap": "-1/32",
+        "boxes": 1
+      },
+      "final_gap": "-5/32",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "1/8",
+        "1/32",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-3007/32800",
+        "boxes": 1
+      },
+      "final_gap": "-20419/131104",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "1/8",
+        "1/32",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-3007/32800",
+        "boxes": 1
+      },
+      "final_gap": "-9157/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "1/8",
+        "1/16",
+        "1/2"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1727/8224",
+        "boxes": 1
+      },
+      "final_gap": "-7107/32800",
+      "retained": false
+    },
+    {
+      "case": [
+        "1/8",
+        "1/8",
+        "1/16",
+        "1"
+      ],
+      "sweep": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1727/8224",
+        "boxes": 1
+      },
+      "final_gap": "-3269/8224",
+      "retained": false
+    }
+  ],
+  "thresholds": [
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1213/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-957/32800",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "clear",
+          "lower_gap": "4163/131104",
+          "boxes": 1
+        },
+        {
+          "k": "3/128",
+          "verdict": "clear",
+          "lower_gap": "603/524576",
+          "boxes": 1
+        },
+        {
+          "k": "7/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-5897/419744",
+          "boxes": 1
+        },
+        {
+          "k": "13/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-54213/8394016",
+          "boxes": 1
+        },
+        {
+          "k": "25/1024",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-89197/33574432",
+          "boxes": 1
+        },
+        {
+          "k": "49/2048",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-101277/134294560",
+          "boxes": 1
+        },
+        {
+          "k": "97/4096",
+          "verdict": "clear",
+          "lower_gap": "21223/107434400",
+          "boxes": 1
+        },
+        {
+          "k": "195/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-598053/2148700448",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "97/4096",
+      "upper": "195/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "21223/107434400",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-598053/2148700448",
+        "boxes": 1
+      }
+    },
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-735/4112",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-2939/65600",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "clear",
+          "lower_gap": "12555/524416",
+          "boxes": 1
+        },
+        {
+          "k": "3/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-44355/4196608",
+          "boxes": 1
+        },
+        {
+          "k": "5/256",
+          "verdict": "clear",
+          "lower_gap": "223283/33567232",
+          "boxes": 1
+        },
+        {
+          "k": "11/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-528339/268559360",
+          "boxes": 1
+        },
+        {
+          "k": "21/1024",
+          "verdict": "clear",
+          "lower_gap": "5027475/2148386816",
+          "boxes": 1
+        },
+        {
+          "k": "43/2048",
+          "verdict": "clear",
+          "lower_gap": "3194605/17187442688",
+          "boxes": 1
+        },
+        {
+          "k": "87/4096",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-24498651/27500191744",
+          "boxes": 1
+        },
+        {
+          "k": "173/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-387779445/1100001984512",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "43/2048",
+      "upper": "173/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "3194605/17187442688",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-387779445/1100001984512",
+        "boxes": 1
+      }
+    },
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "0",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1213/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-957/32800",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "clear",
+          "lower_gap": "4163/131104",
+          "boxes": 1
+        },
+        {
+          "k": "3/128",
+          "verdict": "clear",
+          "lower_gap": "603/524576",
+          "boxes": 1
+        },
+        {
+          "k": "7/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-5897/419744",
+          "boxes": 1
+        },
+        {
+          "k": "13/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-54213/8394016",
+          "boxes": 1
+        },
+        {
+          "k": "25/1024",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-89197/33574432",
+          "boxes": 1
+        },
+        {
+          "k": "49/2048",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-101277/134294560",
+          "boxes": 1
+        },
+        {
+          "k": "97/4096",
+          "verdict": "clear",
+          "lower_gap": "21223/107434400",
+          "boxes": 1
+        },
+        {
+          "k": "195/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-598053/2148700448",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "97/4096",
+      "upper": "195/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "21223/107434400",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-598053/2148700448",
+        "boxes": 1
+      }
+    },
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "0",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-735/4112",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-2939/65600",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "clear",
+          "lower_gap": "12555/524416",
+          "boxes": 1
+        },
+        {
+          "k": "3/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-44355/4196608",
+          "boxes": 1
+        },
+        {
+          "k": "5/256",
+          "verdict": "clear",
+          "lower_gap": "223283/33567232",
+          "boxes": 1
+        },
+        {
+          "k": "11/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-528339/268559360",
+          "boxes": 1
+        },
+        {
+          "k": "21/1024",
+          "verdict": "clear",
+          "lower_gap": "5027475/2148386816",
+          "boxes": 1
+        },
+        {
+          "k": "43/2048",
+          "verdict": "clear",
+          "lower_gap": "3194605/17187442688",
+          "boxes": 1
+        },
+        {
+          "k": "87/4096",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-24498651/27500191744",
+          "boxes": 1
+        },
+        {
+          "k": "173/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-387779445/1100001984512",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "43/2048",
+      "upper": "173/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "3194605/17187442688",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-387779445/1100001984512",
+        "boxes": 1
+      }
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "5/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-221/4112",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "1093/32800",
+          "boxes": 1
+        },
+        {
+          "k": "3/64",
+          "verdict": "clear",
+          "lower_gap": "19331/67238464",
+          "boxes": 11
+        },
+        {
+          "k": "7/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-6477/262928",
+          "boxes": 1
+        },
+        {
+          "k": "13/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-10469/1051280",
+          "boxes": 1
+        },
+        {
+          "k": "25/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-10893/4204304",
+          "boxes": 1
+        },
+        {
+          "k": "49/1024",
+          "verdict": "contact",
+          "x": "17/32",
+          "gap": "-5147852545/35264308101632",
+          "boxes": 6
+        },
+        {
+          "k": "97/2048",
+          "verdict": "clear",
+          "lower_gap": "696286805023/1128381413921024",
+          "boxes": 19
+        },
+        {
+          "k": "195/4096",
+          "verdict": "clear",
+          "lower_gap": "606935/8609403392",
+          "boxes": 25
+        },
+        {
+          "k": "391/8192",
+          "verdict": "clear",
+          "lower_gap": "3142768648159/577768225369555456",
+          "boxes": 45
+        }
+      ],
+      "status": "bracketed",
+      "lower": "391/8192",
+      "upper": "49/1024",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "3142768648159/577768225369555456",
+        "boxes": 45
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "17/32",
+        "gap": "-5147852545/35264308101632",
+        "boxes": 6
+      }
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "5/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "1161/65600",
+          "boxes": 1
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-1959/105088",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "clear",
+          "lower_gap": "30209/4200704",
+          "boxes": 7
+        },
+        {
+          "k": "11/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-62419/33616384",
+          "boxes": 1
+        },
+        {
+          "k": "21/512",
+          "verdict": "clear",
+          "lower_gap": "8274404616403/4510941039296512",
+          "boxes": 9
+        },
+        {
+          "k": "43/1024",
+          "verdict": "clear",
+          "lower_gap": "1945877607421293/9239509198708932608",
+          "boxes": 19
+        },
+        {
+          "k": "87/2048",
+          "verdict": "contact",
+          "x": "9/16",
+          "gap": "-136170009355591/288734386554142720",
+          "boxes": 5
+        },
+        {
+          "k": "173/4096",
+          "verdict": "clear",
+          "lower_gap": "20377126745730427261975371/2539751223498395276608456884224",
+          "boxes": 65
+        },
+        {
+          "k": "347/8192",
+          "verdict": "contact",
+          "x": "17/32",
+          "gap": "-1820625519776169635/4730773446727718404096",
+          "boxes": 6
+        }
+      ],
+      "status": "bracketed",
+      "lower": "173/4096",
+      "upper": "347/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "20377126745730427261975371/2539751223498395276608456884224",
+        "boxes": 65
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "17/32",
+        "gap": "-1820625519776169635/4730773446727718404096",
+        "boxes": 6
+      }
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "0",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "603/524576",
+          "boxes": 5
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-695/26272",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-802239/268795456",
+          "boxes": 4
+        },
+        {
+          "k": "9/256",
+          "verdict": "clear",
+          "lower_gap": "11097/4199488",
+          "boxes": 11
+        },
+        {
+          "k": "19/512",
+          "verdict": "clear",
+          "lower_gap": "2487035/17200662784",
+          "boxes": 21
+        },
+        {
+          "k": "39/1024",
+          "verdict": "clear",
+          "lower_gap": "1398373638517/72155475775918336",
+          "boxes": 79
+        },
+        {
+          "k": "79/2048",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-84445239/68809347136",
+          "boxes": 4
+        },
+        {
+          "k": "157/4096",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-95832591/275232852544",
+          "boxes": 4
+        },
+        {
+          "k": "313/8192",
+          "verdict": "contact",
+          "x": "19/32",
+          "gap": "-15019493851/1127430016467200",
+          "boxes": 11
+        }
+      ],
+      "status": "bracketed",
+      "lower": "39/1024",
+      "upper": "313/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "1398373638517/72155475775918336",
+        "boxes": 79
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "19/32",
+        "gap": "-15019493851/1127430016467200",
+        "boxes": 11
+      }
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "0",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-239/2056",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "17/8200",
+          "boxes": 11
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-5243/105088",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-68245/4200704",
+          "boxes": 1
+        },
+        {
+          "k": "9/256",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-9569917593/2201412042752",
+          "boxes": 4
+        },
+        {
+          "k": "17/512",
+          "verdict": "clear",
+          "lower_gap": "1458013621807/4507266392784896",
+          "boxes": 23
+        },
+        {
+          "k": "35/1024",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-54418066107/140881995235328",
+          "boxes": 4
+        },
+        {
+          "k": "69/2048",
+          "verdict": "clear",
+          "lower_gap": "6890379924788643/73864947090596036608",
+          "boxes": 41
+        },
+        {
+          "k": "139/4096",
+          "verdict": "clear",
+          "lower_gap": "342197380209052251686457837/649718335615736697856183186227200",
+          "boxes": 215
+        },
+        {
+          "k": "279/8192",
+          "verdict": "contact",
+          "x": "19/32",
+          "gap": "-2190426568428906983/4727465684476522135552",
+          "boxes": 17
+        }
+      ],
+      "status": "bracketed",
+      "lower": "139/4096",
+      "upper": "279/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "342197380209052251686457837/649718335615736697856183186227200",
+        "boxes": 215
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "19/32",
+        "gap": "-2190426568428906983/4727465684476522135552",
+        "boxes": 17
+      }
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "1/32",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "12357/131104",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-21741/263440",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "1725/525088",
+          "boxes": 5
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-6477/262928",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-627753/538026112",
+          "boxes": 4
+        },
+        {
+          "k": "9/256",
+          "verdict": "clear",
+          "lower_gap": "147591/33622144",
+          "boxes": 11
+        },
+        {
+          "k": "19/512",
+          "verdict": "clear",
+          "lower_gap": "107682931/68850167360",
+          "boxes": 17
+        },
+        {
+          "k": "39/1024",
+          "verdict": "clear",
+          "lower_gap": "26626223943/141035665664128",
+          "boxes": 29
+        },
+        {
+          "k": "79/2048",
+          "verdict": "clear",
+          "lower_gap": "1335030981/282052722639872",
+          "boxes": 77
+        },
+        {
+          "k": "159/4096",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-164884617/550927093888",
+          "boxes": 4
+        },
+        {
+          "k": "317/8192",
+          "verdict": "contact",
+          "x": "19/32",
+          "gap": "-162105779883/2256692506178048",
+          "boxes": 13
+        }
+      ],
+      "status": "bracketed",
+      "lower": "79/2048",
+      "upper": "317/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "1335030981/282052722639872",
+        "boxes": 77
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "19/32",
+        "gap": "-162105779883/2256692506178048",
+        "boxes": 13
+      }
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "1/32",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "45331/524416",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-496041/4215040",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "10811433/34414821376",
+          "boxes": 13
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-218663/4206848",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-1959/105088",
+          "boxes": 1
+        },
+        {
+          "k": "9/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-62419/33616384",
+          "boxes": 1
+        },
+        {
+          "k": "17/512",
+          "verdict": "clear",
+          "lower_gap": "3797630340302030977711/4960193859050446629053136896",
+          "boxes": 119
+        },
+        {
+          "k": "35/1024",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-474426118107/140983497392128",
+          "boxes": 4
+        },
+        {
+          "k": "69/2048",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-1584402237501/1127825118593024",
+          "boxes": 4
+        },
+        {
+          "k": "137/4096",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-3828188021913/9022430922145792",
+          "boxes": 4
+        },
+        {
+          "k": "273/8192",
+          "verdict": "contact",
+          "x": "19/32",
+          "gap": "-1699311125487236561/4730472536534367076352",
+          "boxes": 15
+        }
+      ],
+      "status": "bracketed",
+      "lower": "17/512",
+      "upper": "273/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "3797630340302030977711/4960193859050446629053136896",
+        "boxes": 119
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "19/32",
+        "gap": "-1699311125487236561/4730472536534367076352",
+        "boxes": 15
+      }
+    },
+    {
+      "case": [
+        "0",
+        "-1/8",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "1/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-735/4112",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-991/16400",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-465113/134246528",
+          "boxes": 4
+        },
+        {
+          "k": "1/128",
+          "verdict": "clear",
+          "lower_gap": "13/104864",
+          "boxes": 1
+        },
+        {
+          "k": "3/256",
+          "verdict": "clear",
+          "lower_gap": "1179/4194880",
+          "boxes": 7
+        },
+        {
+          "k": "7/512",
+          "verdict": "clear",
+          "lower_gap": "11028867/68728963136",
+          "boxes": 15
+        },
+        {
+          "k": "15/1024",
+          "verdict": "clear",
+          "lower_gap": "13046408848191/9225089316899883008",
+          "boxes": 103
+        },
+        {
+          "k": "31/2048",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-228345497/137466630272",
+          "boxes": 4
+        },
+        {
+          "k": "61/4096",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-417344033/549862978688",
+          "boxes": 4
+        },
+        {
+          "k": "121/8192",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-677122697/2199444916352",
+          "boxes": 4
+        }
+      ],
+      "status": "bracketed",
+      "lower": "15/1024",
+      "upper": "121/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "13046408848191/9225089316899883008",
+        "boxes": 103
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "5/8",
+        "gap": "-677122697/2199444916352",
+        "boxes": 4
+      }
+    },
+    {
+      "case": [
+        "0",
+        "-1/8",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "1/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1727/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-4989/65600",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-3833/524416",
+          "boxes": 1
+        },
+        {
+          "k": "1/128",
+          "verdict": "clear",
+          "lower_gap": "6104111/1073778688",
+          "boxes": 5
+        },
+        {
+          "k": "3/256",
+          "verdict": "clear",
+          "lower_gap": "6593717/8590598144",
+          "boxes": 11
+        },
+        {
+          "k": "7/512",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-39645953431/17595076182016",
+          "boxes": 4
+        },
+        {
+          "k": "13/1024",
+          "verdict": "clear",
+          "lower_gap": "109085161839823/1844916482706767872",
+          "boxes": 23
+        },
+        {
+          "k": "27/2048",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-260711826979/1126071899521024",
+          "boxes": 4
+        },
+        {
+          "k": "53/4096",
+          "verdict": "clear",
+          "lower_gap": "13284979272028499/590387816225239465984",
+          "boxes": 37
+        },
+        {
+          "k": "107/8192",
+          "verdict": "clear",
+          "lower_gap": "452027086268002034795401/15848027996845575514760413184",
+          "boxes": 61
+        }
+      ],
+      "status": "bracketed",
+      "lower": "107/8192",
+      "upper": "27/2048",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "452027086268002034795401/15848027996845575514760413184",
+        "boxes": 61
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "5/8",
+        "gap": "-260711826979/1126071899521024",
+        "boxes": 4
+      }
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "7/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-185/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "3143/32800",
+          "boxes": 1
+        },
+        {
+          "k": "3/64",
+          "verdict": "clear",
+          "lower_gap": "947/26272",
+          "boxes": 1
+        },
+        {
+          "k": "7/128",
+          "verdict": "clear",
+          "lower_gap": "3479/525856",
+          "boxes": 1
+        },
+        {
+          "k": "15/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-16793/2104352",
+          "boxes": 1
+        },
+        {
+          "k": "29/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-1165/1683104",
+          "boxes": 1
+        },
+        {
+          "k": "57/1024",
+          "verdict": "clear",
+          "lower_gap": "99607/33658400",
+          "boxes": 1
+        },
+        {
+          "k": "115/2048",
+          "verdict": "clear",
+          "lower_gap": "152543/134640928",
+          "boxes": 1
+        },
+        {
+          "k": "231/4096",
+          "verdict": "clear",
+          "lower_gap": "118615/538578464",
+          "boxes": 1
+        },
+        {
+          "k": "463/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-508441/2154343456",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "231/4096",
+      "upper": "463/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "118615/538578464",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-508441/2154343456",
+        "boxes": 1
+      }
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "7/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-221/4112",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "5261/65600",
+          "boxes": 1
+        },
+        {
+          "k": "3/64",
+          "verdict": "clear",
+          "lower_gap": "1325/105088",
+          "boxes": 1
+        },
+        {
+          "k": "7/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-87199/4206848",
+          "boxes": 1
+        },
+        {
+          "k": "13/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-137893/33640960",
+          "boxes": 1
+        },
+        {
+          "k": "25/512",
+          "verdict": "clear",
+          "lower_gap": "1142231/269075456",
+          "boxes": 1
+        },
+        {
+          "k": "51/1024",
+          "verdict": "clear",
+          "lower_gap": "151957/2152810496",
+          "boxes": 1
+        },
+        {
+          "k": "103/2048",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-34701559/17223323648",
+          "boxes": 1
+        },
+        {
+          "k": "205/4096",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-133961173/137783222272",
+          "boxes": 1
+        },
+        {
+          "k": "409/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-99395765/220450471936",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "51/1024",
+      "upper": "409/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "151957/2152810496",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-99395765/220450471936",
+        "boxes": 1
+      }
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "7/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-185/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "3143/32800",
+          "boxes": 1
+        },
+        {
+          "k": "3/64",
+          "verdict": "clear",
+          "lower_gap": "947/26272",
+          "boxes": 1
+        },
+        {
+          "k": "7/128",
+          "verdict": "clear",
+          "lower_gap": "3479/525856",
+          "boxes": 1
+        },
+        {
+          "k": "15/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-16793/2104352",
+          "boxes": 1
+        },
+        {
+          "k": "29/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-1165/1683104",
+          "boxes": 1
+        },
+        {
+          "k": "57/1024",
+          "verdict": "clear",
+          "lower_gap": "99607/33658400",
+          "boxes": 1
+        },
+        {
+          "k": "115/2048",
+          "verdict": "clear",
+          "lower_gap": "152543/134640928",
+          "boxes": 1
+        },
+        {
+          "k": "231/4096",
+          "verdict": "clear",
+          "lower_gap": "118615/538578464",
+          "boxes": 1
+        },
+        {
+          "k": "463/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-508441/2154343456",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "231/4096",
+      "upper": "463/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "118615/538578464",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-508441/2154343456",
+        "boxes": 1
+      }
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "7/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-221/4112",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "5261/65600",
+          "boxes": 1
+        },
+        {
+          "k": "3/64",
+          "verdict": "clear",
+          "lower_gap": "1325/105088",
+          "boxes": 1
+        },
+        {
+          "k": "7/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-87199/4206848",
+          "boxes": 1
+        },
+        {
+          "k": "13/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-137893/33640960",
+          "boxes": 1
+        },
+        {
+          "k": "25/512",
+          "verdict": "clear",
+          "lower_gap": "1142231/269075456",
+          "boxes": 1
+        },
+        {
+          "k": "51/1024",
+          "verdict": "clear",
+          "lower_gap": "151957/2152810496",
+          "boxes": 1
+        },
+        {
+          "k": "103/2048",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-34701559/17223323648",
+          "boxes": 1
+        },
+        {
+          "k": "205/4096",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-133961173/137783222272",
+          "boxes": 1
+        },
+        {
+          "k": "409/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-99395765/220450471936",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "51/1024",
+      "upper": "409/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "151957/2152810496",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-99395765/220450471936",
+        "boxes": 1
+      }
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "1/32",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "20551/131104",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-27017/526880",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "947/26272",
+          "boxes": 1
+        },
+        {
+          "k": "3/64",
+          "verdict": "clear",
+          "lower_gap": "1101871/538549024",
+          "boxes": 9
+        },
+        {
+          "k": "7/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-185/8224",
+          "boxes": 1
+        },
+        {
+          "k": "13/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-16793/2104352",
+          "boxes": 1
+        },
+        {
+          "k": "25/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-1165/1683104",
+          "boxes": 1
+        },
+        {
+          "k": "49/1024",
+          "verdict": "clear",
+          "lower_gap": "14036455/2206031588384",
+          "boxes": 15
+        },
+        {
+          "k": "99/2048",
+          "verdict": "contact",
+          "x": "35/64",
+          "gap": "-2372764177/141186120164128",
+          "boxes": 32
+        },
+        {
+          "k": "197/4096",
+          "verdict": "clear",
+          "lower_gap": "350395247/35296501625632",
+          "boxes": 21
+        },
+        {
+          "k": "395/8192",
+          "verdict": "clear",
+          "lower_gap": "330641027/28237199785120",
+          "boxes": 33
+        }
+      ],
+      "status": "bracketed",
+      "lower": "395/8192",
+      "upper": "99/2048",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "330641027/28237199785120",
+        "boxes": 33
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "35/64",
+        "gap": "-2372764177/141186120164128",
+        "boxes": 32
+      }
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "1/32",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "78107/524416",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-364321/4215040",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "1325/105088",
+          "boxes": 1
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-87199/4206848",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "clear",
+          "lower_gap": "1142231/269075456",
+          "boxes": 7
+        },
+        {
+          "k": "11/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-137893/33640960",
+          "boxes": 1
+        },
+        {
+          "k": "21/512",
+          "verdict": "clear",
+          "lower_gap": "151957/2152810496",
+          "boxes": 11
+        },
+        {
+          "k": "43/1024",
+          "verdict": "contact",
+          "x": "9/16",
+          "gap": "-32741604369107/36119320375328768",
+          "boxes": 5
+        },
+        {
+          "k": "85/2048",
+          "verdict": "clear",
+          "lower_gap": "151957/2152810496",
+          "boxes": 23
+        },
+        {
+          "k": "171/4096",
+          "verdict": "contact",
+          "x": "17/32",
+          "gap": "-105495564538432019/591764813449353232384",
+          "boxes": 6
+        },
+        {
+          "k": "341/8192",
+          "verdict": "clear",
+          "lower_gap": "282165883769866291052083/79425152774555713018750042112",
+          "boxes": 39
+        }
+      ],
+      "status": "bracketed",
+      "lower": "341/8192",
+      "upper": "171/4096",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "282165883769866291052083/79425152774555713018750042112",
+        "boxes": 39
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "17/32",
+        "gap": "-105495564538432019/591764813449353232384",
+        "boxes": 6
+      }
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "1/32",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3143/32800",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-10513/131872",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "3479/525856",
+          "boxes": 5
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-185/8224",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "clear",
+          "lower_gap": "244864303/8824120671008",
+          "boxes": 53
+        },
+        {
+          "k": "11/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-16793/2104352",
+          "boxes": 1
+        },
+        {
+          "k": "21/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-1165/1683104",
+          "boxes": 1
+        },
+        {
+          "k": "41/1024",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-19718953/8617909792",
+          "boxes": 4
+        },
+        {
+          "k": "81/2048",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-19928377/34469851168",
+          "boxes": 4
+        },
+        {
+          "k": "161/4096",
+          "verdict": "contact",
+          "x": "19/32",
+          "gap": "-3172286153/35296607728160",
+          "boxes": 13
+        },
+        {
+          "k": "321/8192",
+          "verdict": "clear",
+          "lower_gap": "1908819565063/36143570995316768",
+          "boxes": 77
+        }
+      ],
+      "status": "bracketed",
+      "lower": "321/8192",
+      "upper": "161/4096",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "1908819565063/36143570995316768",
+        "boxes": 77
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "19/32",
+        "gap": "-3172286153/35296607728160",
+        "boxes": 13
+      }
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "1/32",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "5261/65600",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-62657/527488",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "413505721663/282169758973952",
+          "boxes": 17
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-221/4112",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-87199/4206848",
+          "boxes": 1
+        },
+        {
+          "k": "9/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-137893/33640960",
+          "boxes": 1
+        },
+        {
+          "k": "17/512",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-35185366289/17637333794816",
+          "boxes": 4
+        },
+        {
+          "k": "33/1024",
+          "verdict": "clear",
+          "lower_gap": "151957/2152810496",
+          "boxes": 37
+        },
+        {
+          "k": "67/2048",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-62181582491/1128737379713024",
+          "boxes": 4
+        },
+        {
+          "k": "133/4096",
+          "verdict": "clear",
+          "lower_gap": "1835229761407965778531/38782541051771343836545024",
+          "boxes": 59
+        },
+        {
+          "k": "267/8192",
+          "verdict": "clear",
+          "lower_gap": "18043774819814776542488653/20333152852027027463489969979392",
+          "boxes": 165
+        }
+      ],
+      "status": "bracketed",
+      "lower": "267/8192",
+      "upper": "67/2048",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "18043774819814776542488653/20333152852027027463489969979392",
+        "boxes": 165
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "5/8",
+        "gap": "-62181582491/1128737379713024",
+        "boxes": 4
+      }
+    },
+    {
+      "case": [
+        "0",
+        "1/8",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "1/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-735/4112",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-991/16400",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-465113/134246528",
+          "boxes": 4
+        },
+        {
+          "k": "1/128",
+          "verdict": "clear",
+          "lower_gap": "13/104864",
+          "boxes": 1
+        },
+        {
+          "k": "3/256",
+          "verdict": "clear",
+          "lower_gap": "1179/4194880",
+          "boxes": 7
+        },
+        {
+          "k": "7/512",
+          "verdict": "clear",
+          "lower_gap": "11028867/68728963136",
+          "boxes": 15
+        },
+        {
+          "k": "15/1024",
+          "verdict": "clear",
+          "lower_gap": "13046408848191/9225089316899883008",
+          "boxes": 103
+        },
+        {
+          "k": "31/2048",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-228345497/137466630272",
+          "boxes": 4
+        },
+        {
+          "k": "61/4096",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-417344033/549862978688",
+          "boxes": 4
+        },
+        {
+          "k": "121/8192",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-677122697/2199444916352",
+          "boxes": 4
+        }
+      ],
+      "status": "bracketed",
+      "lower": "15/1024",
+      "upper": "121/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "13046408848191/9225089316899883008",
+        "boxes": 103
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "5/8",
+        "gap": "-677122697/2199444916352",
+        "boxes": 4
+      }
+    },
+    {
+      "case": [
+        "0",
+        "1/8",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "1/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1727/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-4989/65600",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-3833/524416",
+          "boxes": 1
+        },
+        {
+          "k": "1/128",
+          "verdict": "clear",
+          "lower_gap": "6104111/1073778688",
+          "boxes": 5
+        },
+        {
+          "k": "3/256",
+          "verdict": "clear",
+          "lower_gap": "6593717/8590598144",
+          "boxes": 11
+        },
+        {
+          "k": "7/512",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-39645953431/17595076182016",
+          "boxes": 4
+        },
+        {
+          "k": "13/1024",
+          "verdict": "clear",
+          "lower_gap": "109085161839823/1844916482706767872",
+          "boxes": 23
+        },
+        {
+          "k": "27/2048",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-260711826979/1126071899521024",
+          "boxes": 4
+        },
+        {
+          "k": "53/4096",
+          "verdict": "clear",
+          "lower_gap": "13284979272028499/590387816225239465984",
+          "boxes": 37
+        },
+        {
+          "k": "107/8192",
+          "verdict": "clear",
+          "lower_gap": "452027086268002034795401/15848027996845575514760413184",
+          "boxes": 61
+        }
+      ],
+      "status": "bracketed",
+      "lower": "107/8192",
+      "upper": "27/2048",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "452027086268002034795401/15848027996845575514760413184",
+        "boxes": 61
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "5/8",
+        "gap": "-260711826979/1126071899521024",
+        "boxes": 4
+      }
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "5/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-221/4112",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "1093/32800",
+          "boxes": 1
+        },
+        {
+          "k": "3/64",
+          "verdict": "clear",
+          "lower_gap": "19331/67238464",
+          "boxes": 11
+        },
+        {
+          "k": "7/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-6477/262928",
+          "boxes": 1
+        },
+        {
+          "k": "13/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-10469/1051280",
+          "boxes": 1
+        },
+        {
+          "k": "25/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-10893/4204304",
+          "boxes": 1
+        },
+        {
+          "k": "49/1024",
+          "verdict": "contact",
+          "x": "17/32",
+          "gap": "-5147852545/35264308101632",
+          "boxes": 6
+        },
+        {
+          "k": "97/2048",
+          "verdict": "clear",
+          "lower_gap": "696286805023/1128381413921024",
+          "boxes": 19
+        },
+        {
+          "k": "195/4096",
+          "verdict": "clear",
+          "lower_gap": "606935/8609403392",
+          "boxes": 25
+        },
+        {
+          "k": "391/8192",
+          "verdict": "clear",
+          "lower_gap": "3142768648159/577768225369555456",
+          "boxes": 45
+        }
+      ],
+      "status": "bracketed",
+      "lower": "391/8192",
+      "upper": "49/1024",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "3142768648159/577768225369555456",
+        "boxes": 45
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "17/32",
+        "gap": "-5147852545/35264308101632",
+        "boxes": 6
+      }
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "5/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "1161/65600",
+          "boxes": 1
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-1959/105088",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "clear",
+          "lower_gap": "30209/4200704",
+          "boxes": 7
+        },
+        {
+          "k": "11/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-62419/33616384",
+          "boxes": 1
+        },
+        {
+          "k": "21/512",
+          "verdict": "clear",
+          "lower_gap": "8274404616403/4510941039296512",
+          "boxes": 9
+        },
+        {
+          "k": "43/1024",
+          "verdict": "clear",
+          "lower_gap": "1945877607421293/9239509198708932608",
+          "boxes": 19
+        },
+        {
+          "k": "87/2048",
+          "verdict": "contact",
+          "x": "9/16",
+          "gap": "-136170009355591/288734386554142720",
+          "boxes": 5
+        },
+        {
+          "k": "173/4096",
+          "verdict": "clear",
+          "lower_gap": "20377126745730427261975371/2539751223498395276608456884224",
+          "boxes": 65
+        },
+        {
+          "k": "347/8192",
+          "verdict": "contact",
+          "x": "17/32",
+          "gap": "-1820625519776169635/4730773446727718404096",
+          "boxes": 6
+        }
+      ],
+      "status": "bracketed",
+      "lower": "173/4096",
+      "upper": "347/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "20377126745730427261975371/2539751223498395276608456884224",
+        "boxes": 65
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "17/32",
+        "gap": "-1820625519776169635/4730773446727718404096",
+        "boxes": 6
+      }
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "0",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-699/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "603/524576",
+          "boxes": 5
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-695/26272",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-802239/268795456",
+          "boxes": 4
+        },
+        {
+          "k": "9/256",
+          "verdict": "clear",
+          "lower_gap": "11097/4199488",
+          "boxes": 11
+        },
+        {
+          "k": "19/512",
+          "verdict": "clear",
+          "lower_gap": "2487035/17200662784",
+          "boxes": 21
+        },
+        {
+          "k": "39/1024",
+          "verdict": "clear",
+          "lower_gap": "1398373638517/72155475775918336",
+          "boxes": 79
+        },
+        {
+          "k": "79/2048",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-84445239/68809347136",
+          "boxes": 4
+        },
+        {
+          "k": "157/4096",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-95832591/275232852544",
+          "boxes": 4
+        },
+        {
+          "k": "313/8192",
+          "verdict": "contact",
+          "x": "19/32",
+          "gap": "-15019493851/1127430016467200",
+          "boxes": 11
+        }
+      ],
+      "status": "bracketed",
+      "lower": "39/1024",
+      "upper": "313/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "1398373638517/72155475775918336",
+        "boxes": 79
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "19/32",
+        "gap": "-15019493851/1127430016467200",
+        "boxes": 11
+      }
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "0",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-239/2056",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "17/8200",
+          "boxes": 11
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-5243/105088",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-68245/4200704",
+          "boxes": 1
+        },
+        {
+          "k": "9/256",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-9569917593/2201412042752",
+          "boxes": 4
+        },
+        {
+          "k": "17/512",
+          "verdict": "clear",
+          "lower_gap": "1458013621807/4507266392784896",
+          "boxes": 23
+        },
+        {
+          "k": "35/1024",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-54418066107/140881995235328",
+          "boxes": 4
+        },
+        {
+          "k": "69/2048",
+          "verdict": "clear",
+          "lower_gap": "6890379924788643/73864947090596036608",
+          "boxes": 41
+        },
+        {
+          "k": "139/4096",
+          "verdict": "clear",
+          "lower_gap": "342197380209052251686457837/649718335615736697856183186227200",
+          "boxes": 215
+        },
+        {
+          "k": "279/8192",
+          "verdict": "contact",
+          "x": "19/32",
+          "gap": "-2190426568428906983/4727465684476522135552",
+          "boxes": 17
+        }
+      ],
+      "status": "bracketed",
+      "lower": "139/4096",
+      "upper": "279/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "342197380209052251686457837/649718335615736697856183186227200",
+        "boxes": 215
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "19/32",
+        "gap": "-2190426568428906983/4727465684476522135552",
+        "boxes": 17
+      }
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "1/32",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "12357/131104",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-21741/263440",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "1725/525088",
+          "boxes": 5
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-6477/262928",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-627753/538026112",
+          "boxes": 4
+        },
+        {
+          "k": "9/256",
+          "verdict": "clear",
+          "lower_gap": "147591/33622144",
+          "boxes": 11
+        },
+        {
+          "k": "19/512",
+          "verdict": "clear",
+          "lower_gap": "107682931/68850167360",
+          "boxes": 17
+        },
+        {
+          "k": "39/1024",
+          "verdict": "clear",
+          "lower_gap": "26626223943/141035665664128",
+          "boxes": 29
+        },
+        {
+          "k": "79/2048",
+          "verdict": "clear",
+          "lower_gap": "1335030981/282052722639872",
+          "boxes": 77
+        },
+        {
+          "k": "159/4096",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-164884617/550927093888",
+          "boxes": 4
+        },
+        {
+          "k": "317/8192",
+          "verdict": "contact",
+          "x": "19/32",
+          "gap": "-162105779883/2256692506178048",
+          "boxes": 13
+        }
+      ],
+      "status": "bracketed",
+      "lower": "79/2048",
+      "upper": "317/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "1335030981/282052722639872",
+        "boxes": 77
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "19/32",
+        "gap": "-162105779883/2256692506178048",
+        "boxes": 13
+      }
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "1/32",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "45331/524416",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-496041/4215040",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "clear",
+          "lower_gap": "10811433/34414821376",
+          "boxes": 13
+        },
+        {
+          "k": "3/64",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-218663/4206848",
+          "boxes": 1
+        },
+        {
+          "k": "5/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-1959/105088",
+          "boxes": 1
+        },
+        {
+          "k": "9/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-62419/33616384",
+          "boxes": 1
+        },
+        {
+          "k": "17/512",
+          "verdict": "clear",
+          "lower_gap": "3797630340302030977711/4960193859050446629053136896",
+          "boxes": 119
+        },
+        {
+          "k": "35/1024",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-474426118107/140983497392128",
+          "boxes": 4
+        },
+        {
+          "k": "69/2048",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-1584402237501/1127825118593024",
+          "boxes": 4
+        },
+        {
+          "k": "137/4096",
+          "verdict": "contact",
+          "x": "5/8",
+          "gap": "-3828188021913/9022430922145792",
+          "boxes": 4
+        },
+        {
+          "k": "273/8192",
+          "verdict": "contact",
+          "x": "19/32",
+          "gap": "-1699311125487236561/4730472536534367076352",
+          "boxes": 15
+        }
+      ],
+      "status": "bracketed",
+      "lower": "17/512",
+      "upper": "273/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "3797630340302030977711/4960193859050446629053136896",
+        "boxes": 119
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "19/32",
+        "gap": "-1699311125487236561/4730472536534367076352",
+        "boxes": 15
+      }
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1213/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-957/32800",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "clear",
+          "lower_gap": "4163/131104",
+          "boxes": 1
+        },
+        {
+          "k": "3/128",
+          "verdict": "clear",
+          "lower_gap": "603/524576",
+          "boxes": 1
+        },
+        {
+          "k": "7/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-5897/419744",
+          "boxes": 1
+        },
+        {
+          "k": "13/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-54213/8394016",
+          "boxes": 1
+        },
+        {
+          "k": "25/1024",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-89197/33574432",
+          "boxes": 1
+        },
+        {
+          "k": "49/2048",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-101277/134294560",
+          "boxes": 1
+        },
+        {
+          "k": "97/4096",
+          "verdict": "clear",
+          "lower_gap": "21223/107434400",
+          "boxes": 1
+        },
+        {
+          "k": "195/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-598053/2148700448",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "97/4096",
+      "upper": "195/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "21223/107434400",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-598053/2148700448",
+        "boxes": 1
+      }
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-735/4112",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-2939/65600",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "clear",
+          "lower_gap": "12555/524416",
+          "boxes": 1
+        },
+        {
+          "k": "3/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-44355/4196608",
+          "boxes": 1
+        },
+        {
+          "k": "5/256",
+          "verdict": "clear",
+          "lower_gap": "223283/33567232",
+          "boxes": 1
+        },
+        {
+          "k": "11/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-528339/268559360",
+          "boxes": 1
+        },
+        {
+          "k": "21/1024",
+          "verdict": "clear",
+          "lower_gap": "5027475/2148386816",
+          "boxes": 1
+        },
+        {
+          "k": "43/2048",
+          "verdict": "clear",
+          "lower_gap": "3194605/17187442688",
+          "boxes": 1
+        },
+        {
+          "k": "87/4096",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-24498651/27500191744",
+          "boxes": 1
+        },
+        {
+          "k": "173/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-387779445/1100001984512",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "43/2048",
+      "upper": "173/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "3194605/17187442688",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-387779445/1100001984512",
+        "boxes": 1
+      }
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "0",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "alpha": "0",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-1213/8224",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-957/32800",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "clear",
+          "lower_gap": "4163/131104",
+          "boxes": 1
+        },
+        {
+          "k": "3/128",
+          "verdict": "clear",
+          "lower_gap": "603/524576",
+          "boxes": 1
+        },
+        {
+          "k": "7/256",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-5897/419744",
+          "boxes": 1
+        },
+        {
+          "k": "13/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-54213/8394016",
+          "boxes": 1
+        },
+        {
+          "k": "25/1024",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-89197/33574432",
+          "boxes": 1
+        },
+        {
+          "k": "49/2048",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-101277/134294560",
+          "boxes": 1
+        },
+        {
+          "k": "97/4096",
+          "verdict": "clear",
+          "lower_gap": "21223/107434400",
+          "boxes": 1
+        },
+        {
+          "k": "195/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-598053/2148700448",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "97/4096",
+      "upper": "195/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "21223/107434400",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-598053/2148700448",
+        "boxes": 1
+      }
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "0",
+        "1"
+      ],
+      "sampled_contacts": [
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "alpha": "1/2",
+      "at_zero": {
+        "verdict": "clear",
+        "lower_gap": "3/32",
+        "boxes": 1
+      },
+      "at_limit": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-735/4112",
+        "boxes": 1
+      },
+      "probes": [
+        {
+          "k": "1/32",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-2939/65600",
+          "boxes": 1
+        },
+        {
+          "k": "1/64",
+          "verdict": "clear",
+          "lower_gap": "12555/524416",
+          "boxes": 1
+        },
+        {
+          "k": "3/128",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-44355/4196608",
+          "boxes": 1
+        },
+        {
+          "k": "5/256",
+          "verdict": "clear",
+          "lower_gap": "223283/33567232",
+          "boxes": 1
+        },
+        {
+          "k": "11/512",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-528339/268559360",
+          "boxes": 1
+        },
+        {
+          "k": "21/1024",
+          "verdict": "clear",
+          "lower_gap": "5027475/2148386816",
+          "boxes": 1
+        },
+        {
+          "k": "43/2048",
+          "verdict": "clear",
+          "lower_gap": "3194605/17187442688",
+          "boxes": 1
+        },
+        {
+          "k": "87/4096",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-24498651/27500191744",
+          "boxes": 1
+        },
+        {
+          "k": "173/8192",
+          "verdict": "contact",
+          "x": "1/2",
+          "gap": "-387779445/1100001984512",
+          "boxes": 1
+        }
+      ],
+      "status": "bracketed",
+      "lower": "43/2048",
+      "upper": "173/8192",
+      "clear": {
+        "verdict": "clear",
+        "lower_gap": "3194605/17187442688",
+        "boxes": 1
+      },
+      "witness": {
+        "verdict": "contact",
+        "x": "1/2",
+        "gap": "-387779445/1100001984512",
+        "boxes": 1
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "shift_bounds": [
+        "21/8192",
+        "23/8192"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "-1/8",
+        "0",
+        "0",
+        "1"
+      ],
+      "shift_bounds": [
+        "21/8192",
+        "23/8192"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "0",
+        "1/2"
+      ],
+      "shift_bounds": [
+        "11/2048",
+        "23/4096"
+      ],
+      "sampled_agreement": false,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "0",
+        "1"
+      ],
+      "shift_bounds": [
+        "33/8192",
+        "35/8192"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "-1/8",
+        "1/8",
+        "1/32",
+        "1/2"
+      ],
+      "shift_bounds": [
+        "43/8192",
+        "45/8192"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "0",
+        "-1/8",
+        "0",
+        "1/2"
+      ],
+      "shift_bounds": [
+        "3/2048",
+        "7/4096"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "shift_bounds": [
+        "53/8192",
+        "55/8192"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "shift_bounds": [
+        "53/8192",
+        "55/8192"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "1/32",
+        "1/2"
+      ],
+      "shift_bounds": [
+        "53/8192",
+        "55/8192"
+      ],
+      "sampled_agreement": false,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "0",
+        "0",
+        "1/32",
+        "1"
+      ],
+      "shift_bounds": [
+        "53/8192",
+        "55/8192"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "0",
+        "1/8",
+        "0",
+        "1/2"
+      ],
+      "shift_bounds": [
+        "3/2048",
+        "7/4096"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "0",
+        "1/2"
+      ],
+      "shift_bounds": [
+        "11/2048",
+        "23/4096"
+      ],
+      "sampled_agreement": false,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "0",
+        "1"
+      ],
+      "shift_bounds": [
+        "33/8192",
+        "35/8192"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "1/8",
+        "-1/8",
+        "1/32",
+        "1/2"
+      ],
+      "shift_bounds": [
+        "43/8192",
+        "45/8192"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "0",
+        "1/2"
+      ],
+      "shift_bounds": [
+        "21/8192",
+        "23/8192"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "case": [
+        "1/8",
+        "0",
+        "0",
+        "1"
+      ],
+      "shift_bounds": [
+        "21/8192",
+        "23/8192"
+      ],
+      "sampled_agreement": true,
+      "sampled_contacts": [
+        [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      ]
+    }
+  ],
+  "recovery": [
+    {
+      "scenario": "A daily start",
+      "old": 1,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 1,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 1,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 1,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 1,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 1,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 1,
+      "current": null,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 1,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 1,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 2,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 2,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 2,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 2,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 2,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 2,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 2,
+      "current": null,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 2,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": 2,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": null,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": null,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": null,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": null,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": null,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": null,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": null,
+      "current": null,
+      "rule": "any",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": null,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A daily start",
+      "old": null,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 1,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 1,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 1,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 1,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 1,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 1,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 1,
+      "current": null,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 1,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 1,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 2,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 2,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 2,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 2,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 2,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 2,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 2,
+      "current": null,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 2,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": 2,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": null,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": null,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": null,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": null,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": null,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": null,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": null,
+      "current": null,
+      "rule": "any",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": null,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "A commode start",
+      "old": null,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 1,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 1,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 1,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 1,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 1,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 1,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 1,
+      "current": null,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 1,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 1,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 2,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 2,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 2,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 2,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 2,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 2,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 2,
+      "current": null,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 2,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": 2,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": null,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": null,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": null,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": null,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": null,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": null,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": null,
+      "current": null,
+      "rule": "any",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": null,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "B jam",
+      "old": null,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 1,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 1,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 1,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "1: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 1,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 1,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 1,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 1,
+      "current": null,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 1,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 1,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 2,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 2,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 2,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 2,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 2,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 2,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 2,
+      "current": null,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 2,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": 2,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: old acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": null,
+      "current": 1,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": null,
+      "current": 1,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": null,
+      "current": 1,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "1: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": null,
+      "current": 2,
+      "rule": "any",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": null,
+      "current": 2,
+      "rule": "current",
+      "suppressed": true,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: suppressed"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": null,
+      "current": 2,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2: current acknowledgment",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": null,
+      "current": null,
+      "rule": "any",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": null,
+      "current": null,
+      "rule": "current",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    },
+    {
+      "scenario": "C full",
+      "old": null,
+      "current": null,
+      "rule": "arrival",
+      "suppressed": false,
+      "trace": [
+        "0: new hold/current alert",
+        "2 end: escalate"
+      ]
+    }
+  ]
+}
