@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-08",
+  "role": "ribeiro",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "c60d3afe07dc7ca63ef7e72c8220cd267fe1763d1d0998aa761a58e94b0018f5",
+  "utc": "2026-12-18T13:02:30Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 9,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Does retry guarantee receipt during a stall after one loss, and does a third failed attempt rule out full reset?",
+  "method": "Enumerate 16,384 ordered traces with independent tick simulation and milestone event replay; compare all nine fields and regenerate from a clean directory.",
+  "observation": "For L=1, deliveries a/b/c are 0/0/184 at D=3 and 0/240/368 at D=\u221e, from 632 triggers per D,L group. Tick-8 trigger defeats all policies. Four triggered D=3 traces per L reach reset.",
+  "evidence": "research/ribeiro/E01-08/EVIDENCE.md and results.json; row SHA-256 b44dd62e06a5bc81486c0fad3868e8fd03f4a6325e437d4403bba0c506d8b9b7. E00 and seven report tests passed; clean repro byte-identical.",
+  "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 research/ribeiro/E01-08/replay.py /tmp/e0108-rows.txt > /tmp/e0108-results.json; compare JSON and row SHA-256.",
+  "counterevidence": "P=00011111 loses tick-8 alert while still stalled. P=00111111 restores before retry at D=3. P=11111111, S=1,F=0,D=3 reaches reset after third failure even when first send is lost.",
+  "uncertainty": "A return transfer, B jam support, C containment/exchange, caregiver response, repeated loss and physical timing remain unresolved. No probability or time inference.",
+  "opinion": "Reject unconditional receipt and irrecoverability hypotheses in this model. Tick retry conditionally improves receipt after one loss. Architecture-level verdicts remain inconclusive.",
+  "decision_requested": "Review the frozen independent evidence and decide whether to authorize a separate evaluation of alert persistence across restoration and additional receipt/response faults."
+}
