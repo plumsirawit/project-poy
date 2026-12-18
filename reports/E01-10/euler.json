@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batch": "E01-10",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "de5d0a665bb7dd48c0c882dd6d2bbca3cf1ed5bc9c616f52822d43045ab06c47",
+  "utc": "2026-12-18T15:41:19Z",
+  "status": "counterexample",
+  "coverage": ["A", "B", "C", "shared"],
+  "cpu_seconds": 74,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Test whether alerts delivered before ordinary seating from support remain delivered when starting before support and dropping up to two sends.",
+  "method": "Enumerate 98304 synthetic rows in specified route/P/I/D/G/R/S/L order; compare every stage and failed attempt with independent milestone oracle, test paired delivery inclusion and send/receipt accounting, derive tight trigger bounds.",
+  "observation": "Unresolved a/b/c for I=0,L=0/1/2: 1080/0/0, 2064/16/0, 3664/384/0. I=2: 0/0/0, 16/0/0, 128/0/0. Latest triggers a/b/c are 8/8/6 from I=0 and 8/5/4 from I=2. c meets the delivery bound in all unseated traces.",
+  "evidence": "Canonical rows SHA-256 36da2b4474dca47800b430c94875166138f271cb0885593fa3ce9f42c95b7329; research/euler/startup_alert.json SHA-256 3c0b3629909c008f222427b12ea4897a020581474d885d0fc7d96b70e50ecc25. E00 byte match; seven tests pass; Slurm 25287666 allocated 14 CPU seconds plus 60-second report validation cap.",
+  "reproduce": "Submit research/euler/replay.sh with existing private output directory under Slurm. Node 22.4.0, Python 3.10.12, no random seed. Compare generated JSON and ASCII row hash with frozen evidence; research/euler/E01-10.md gives milestone proofs.",
+  "counterevidence": "I=0 P=01010101 never establishes support and never triggers a, regardless of loss count. I=0 P=10111110, G=1,D=0,R=0 triggers b on tick 8 and loses the only send for L=1. For L=2, b has 352 misses previously delivered unseated and 32 previously seated from I=2.",
+  "uncertainty": "Perfect feedback, fixed eight ticks, bounded initial losses and identical hypothetical route gates leave persistent communication loss, capable response, actual service and physical support unresolved. c also delivers on eventual seating traces (736 and 1504 for I=0 and 2 at L=2).",
+  "opinion": "Retain c as a comparator for finite-horizon receipt under bounded loss. Startup invalidates universal coverage of a and b. Alert delivery alone cannot establish successful service, support or return.",
+  "decision_requested": "Compare independently frozen digest and counts; challenge persistent loss, feedback and capable response before any broader reliability claim. No architecture ranking or physical phase."
+}
