@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-04",
+  "role": "ribeiro",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "fda37b9ce09f4409b06f6f34fcdbc356fbe649e5a1ec64e65b77a5894f4cfdcd",
+  "utc": "2026-12-18T06:03:06Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 31,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "A continuously clear sweep and positive final stop gaps exclude contact throughout stop, including yaw overshoot and coupled clearance loss.",
+  "method": "Exact rational transformed-corner intervals with dyadic refinement to depth 16 on 324 tuples. Paired fault traces remove responder availability during a hold after alert acknowledgement for A both starts, B and C.",
+  "observation": "44 missed stops, 228 both contact, 52 both clear, zero unresolved cases. Added misses versus zero overshoot are 6 per group at k=1/32 and 16 at k=1/16. No paired verdict changes at fixed k from alpha=0 to 1/2. All four unavailable-responder traces acknowledge alerts without help.",
+  "evidence": "research/ribeiro/E01-04/evidence.json SHA-256 e1d0e42957fcaecbfc072815a998b006f4d2cf40de7dbfe238fe1c6565159577; METHOD.md documents exact first witness, full pair counts, traces and clean replay.",
+  "reproduce": "With PYTHONDONTWRITEBYTECODE=1 run python3 research/ribeiro/E01-04/run.py and compare stdout with evidence.json. Clean replay matched byte for byte; E00 198 checks and seven report tests passed.",
+  "counterevidence": "First missed tuple (-1/8,0,0,1/2,1/32,0): sweep and final gaps 3/32 and 11/32, stop midpoint gaps -957/32800 and 7243/32800. No misses at k=0. Coupling shifts no paired classifications on this grid.",
+  "uncertainty": "902 ambiguous leaf records including cached sweep duplicates, zero unresolved whole cases. Model uncertainty remains in loaded stop trajectories, clearance loss, support, contact forces, hold endurance and actual responder capability. No physical data.",
+  "opinion": "Reject sweep-plus-final authorization for the specified model. A, B and C remain inconclusive for physical progression. Delivery and acknowledgement alone cannot ensure assistance.",
+  "decision_requested": "Compare frozen per-case verdicts and exact witness with independent peer evidence; resolve conflicts before any new batch. Seek separately authorized loaded stop motion/clearance and recovery evidence."
+}
