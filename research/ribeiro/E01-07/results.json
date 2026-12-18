@@ -1,0 +1,293 @@
+{
+  "counts": {
+    "0": {
+      "absence_ticks": 13392,
+      "absence_traces": 3872,
+      "consecutive1_ticks": 0,
+      "consecutive1_traces": 0,
+      "consecutive2_ticks": 0,
+      "consecutive2_traces": 0,
+      "consecutive3_ticks": 0,
+      "consecutive3_traces": 0,
+      "cumulative1_ticks": 0,
+      "cumulative1_traces": 0,
+      "cumulative2_ticks": 0,
+      "cumulative2_traces": 0,
+      "cumulative3_ticks": 0,
+      "cumulative3_traces": 0,
+      "failed_ticks": 0,
+      "failed_traces": 0,
+      "final_reset": 316,
+      "final_route": 2112,
+      "final_seating": 1296,
+      "final_support": 2824,
+      "traces": 4096
+    },
+    "2": {
+      "absence_ticks": 14264,
+      "absence_traces": 4032,
+      "consecutive1_insufficient_followup_ticks": 2392,
+      "consecutive1_insufficient_followup_traces": 1640,
+      "consecutive1_recoverable_alert_traces": 2272,
+      "consecutive1_recovered_alert_ticks": 1272,
+      "consecutive1_recovered_traces": 632,
+      "consecutive1_ticks": 3664,
+      "consecutive1_traces": 2272,
+      "consecutive2_insufficient_followup_ticks": 400,
+      "consecutive2_insufficient_followup_traces": 400,
+      "consecutive2_recoverable_alert_traces": 848,
+      "consecutive2_recovered_alert_ticks": 448,
+      "consecutive2_recovered_traces": 448,
+      "consecutive2_ticks": 848,
+      "consecutive2_traces": 848,
+      "consecutive3_ticks": 0,
+      "consecutive3_traces": 0,
+      "cumulative1_insufficient_followup_ticks": 2392,
+      "cumulative1_insufficient_followup_traces": 1640,
+      "cumulative1_recoverable_alert_traces": 2272,
+      "cumulative1_recovered_alert_ticks": 1272,
+      "cumulative1_recovered_traces": 632,
+      "cumulative1_ticks": 3664,
+      "cumulative1_traces": 2272,
+      "cumulative2_insufficient_followup_ticks": 664,
+      "cumulative2_insufficient_followup_traces": 664,
+      "cumulative2_recoverable_alert_traces": 1296,
+      "cumulative2_recovered_alert_ticks": 632,
+      "cumulative2_recovered_traces": 632,
+      "cumulative2_ticks": 1296,
+      "cumulative2_traces": 1296,
+      "cumulative3_ticks": 0,
+      "cumulative3_traces": 0,
+      "failed_ticks": 3664,
+      "failed_traces": 2272,
+      "final_reset": 32,
+      "final_route": 632,
+      "final_seating": 240,
+      "final_support": 2824,
+      "traces": 4096
+    },
+    "inf": {
+      "absence_ticks": 14336,
+      "absence_traces": 4064,
+      "consecutive1_ticks": 4608,
+      "consecutive1_traces": 2272,
+      "consecutive2_missed_permanent": 1280,
+      "consecutive2_ticks": 1544,
+      "consecutive2_traces": 992,
+      "consecutive3_missed_permanent": 1912,
+      "consecutive3_ticks": 504,
+      "consecutive3_traces": 360,
+      "cumulative1_ticks": 4608,
+      "cumulative1_traces": 2272,
+      "cumulative2_missed_permanent": 976,
+      "cumulative2_ticks": 2240,
+      "cumulative2_traces": 1296,
+      "cumulative3_missed_permanent": 1640,
+      "cumulative3_ticks": 944,
+      "cumulative3_traces": 632,
+      "failed_ticks": 4608,
+      "failed_traces": 2272,
+      "final_reset": 0,
+      "final_route": 0,
+      "final_seating": 0,
+      "final_support": 2824,
+      "traces": 4096
+    }
+  },
+  "delays": [
+    0,
+    2,
+    "inf"
+  ],
+  "prefix_checks": {
+    "first_divergences": 632,
+    "identical_failed_prefix_ticks": 3664,
+    "identical_full_traces": 3464,
+    "identical_prefix_ticks": 31512
+  },
+  "routes": [
+    "A daily",
+    "A commode",
+    "B jam",
+    "C full"
+  ],
+  "sha256": "f48a98619618284f2b142d4c16cd9b077450053100a83b9d5d4f7b2eb314fa9a",
+  "witnesses": {
+    "consecutive1_finite": {
+      "delay": 2,
+      "failed_ticks": [
+        3
+      ],
+      "fault": 0,
+      "flags": "0011111010000000000000000000010000000000000000000",
+      "presence": "11100000",
+      "service": 0,
+      "stages": "12222222",
+      "tick": 3
+    },
+    "consecutive1_recovery": {
+      "delay": 2,
+      "failed_ticks": [
+        3,
+        4
+      ],
+      "fault": 0,
+      "flags": "0000111011000000100000000000011000000100000000000",
+      "presence": "11111000",
+      "service": 0,
+      "stages": "12223333",
+      "tick": 5
+    },
+    "consecutive2_finite": {
+      "delay": 2,
+      "failed_ticks": [
+        3,
+        4
+      ],
+      "fault": 0,
+      "flags": "0001111011000000100000000000011000000100000000000",
+      "presence": "11110000",
+      "service": 0,
+      "stages": "12222222",
+      "tick": 4
+    },
+    "consecutive2_miss": {
+      "delay": "inf",
+      "failed_ticks": [
+        3
+      ],
+      "fault": 0,
+      "flags": "0011111010000000000000000000010000000000000000000",
+      "presence": "11100000",
+      "service": 0,
+      "stages": "12222222",
+      "tick": 3
+    },
+    "consecutive2_recovery": {
+      "delay": 2,
+      "failed_ticks": [
+        3,
+        4
+      ],
+      "fault": 0,
+      "flags": "0000111011000000100000000000011000000100000000000",
+      "presence": "11111000",
+      "service": 0,
+      "stages": "12223333",
+      "tick": 5
+    },
+    "consecutive3_miss": {
+      "delay": "inf",
+      "failed_ticks": [
+        3
+      ],
+      "fault": 0,
+      "flags": "0011111010000000000000000000010000000000000000000",
+      "presence": "11100000",
+      "service": 0,
+      "stages": "12222222",
+      "tick": 3
+    },
+    "cumulative1_finite": {
+      "delay": 2,
+      "failed_ticks": [
+        3
+      ],
+      "fault": 0,
+      "flags": "0011111010000000000000000000010000000000000000000",
+      "presence": "11100000",
+      "service": 0,
+      "stages": "12222222",
+      "tick": 3
+    },
+    "cumulative1_recovery": {
+      "delay": 2,
+      "failed_ticks": [
+        3,
+        4
+      ],
+      "fault": 0,
+      "flags": "0000111011000000100000000000011000000100000000000",
+      "presence": "11111000",
+      "service": 0,
+      "stages": "12223333",
+      "tick": 5
+    },
+    "cumulative2_finite": {
+      "delay": 2,
+      "failed_ticks": [
+        3,
+        4
+      ],
+      "fault": 0,
+      "flags": "0001111011000000100000000000011000000100000000000",
+      "presence": "11110000",
+      "service": 0,
+      "stages": "12222222",
+      "tick": 4
+    },
+    "cumulative2_miss": {
+      "delay": "inf",
+      "failed_ticks": [
+        3
+      ],
+      "fault": 0,
+      "flags": "0011111010000000000000000000010000000000000000000",
+      "presence": "11100000",
+      "service": 0,
+      "stages": "12222222",
+      "tick": 3
+    },
+    "cumulative2_recovery": {
+      "delay": 2,
+      "failed_ticks": [
+        3,
+        4
+      ],
+      "fault": 0,
+      "flags": "0000111011000000100000000000011000000100000000000",
+      "presence": "11111000",
+      "service": 0,
+      "stages": "12223333",
+      "tick": 5
+    },
+    "cumulative3_miss": {
+      "delay": "inf",
+      "failed_ticks": [
+        3
+      ],
+      "fault": 0,
+      "flags": "0011111010000000000000000000010000000000000000000",
+      "presence": "11100000",
+      "service": 0,
+      "stages": "12222222",
+      "tick": 3
+    },
+    "first_divergence": {
+      "delay": 2,
+      "failed_ticks": [
+        3,
+        4
+      ],
+      "fault": 0,
+      "flags": "0000111011000000100000000000011000000100000000000",
+      "presence": "11111000",
+      "service": 0,
+      "stages": "12223333",
+      "tick": 5
+    },
+    "two_failures": {
+      "delay": 2,
+      "failed_ticks": [
+        3,
+        4
+      ],
+      "fault": 0,
+      "flags": "0001111011000000100000000000011000000100000000000",
+      "presence": "11110000",
+      "service": 0,
+      "stages": "12222222",
+      "tick": 4
+    }
+  }
+}
