@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batch": "E01-09",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "264a19c8704ae119cdfb57212a872c474bd777cb48a58dbd50c34ad35253cde9",
+  "utc": "2026-12-18T14:41:00Z",
+  "status": "counterexample",
+  "coverage": ["A", "B", "C", "shared"],
+  "cpu_seconds": 69,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Retry until ordinary seating and include failed returns in the trigger count to close the stage-3 alert gap. A residual final-stage-3 miss falsifies universal delivery.",
+  "method": "Enumerate 32768 deterministic synthetic traces in route/P/D/G/R/S/L order. Compare every stage and mask with independent present-event oracle; check paired delivery inclusion, loss independence, monotone stages, single trigger and accounting.",
+  "observation": "Final stage 3: D=3,L=1 delivers a/b/c 792/1864/1864 of 1864; D=0,L=0 delivers 0/0/1304 of 2104; D=0,L=1 delivers 0/0/1024. For c's 1080 misses at D=0,L=1, 736 R=0 never trigger, 280 R=0 trigger at tick 8, and 64 R=1 never trigger. All paired inclusions hold.",
+  "evidence": "Canonical SHA-256 4113d45f06e4fa310b6199afb11f70dc1334c4d5acef9148846dfd6155a8382b; return_alert.txt SHA-256 3a84c872fef5ab7fd7cb402deff0027562ba603d720d0d037d9e00292a5245db. E00 byte match; seven tests pass. Slurm 25274674 allocated 9 CPU seconds, measured 3.101; report includes 60-second validation cap.",
+  "reproduce": "Submit research/euler/replay.sh with an existing private output directory under Slurm. Compare E00 and return_alert.txt; Node 22.4.0, Python 3.10.12; no random seed. Counts are dimensionless ticks and traces.",
+  "counterevidence": "P=11110000,G=1,R=0,S=0: D=3,L=1 b delivers on tick 4 while a cancels; D=0,L=0 c delivers on tick 4 while b never triggers. P=00001111,D=0,G=1,R=0,L=1 ends at 3 with c triggering too late to retry. P=00000001 ends at 3 without trigger even with R=1.",
+  "uncertainty": "With R=1 a final-3 trace may lack any present return opportunity; R=0 blocks return even with presence. No trigger can reflect too few failed attempts; lost tick-8 sends reflect service horizon. Perfect feedback, one loss, abstract G/R support and fixed eight ticks omit persistent loss, physical timing and real transfer/containment mechanics. Routes identical by hypothesis.",
+  "opinion": "Continue receipt-aware retries through supported return and count both failure stages, while retaining an independent absence signal. These rules improve coverage within the model but residual horizon and service misses preclude universal delivery.",
+  "decision_requested": "Compare independent digest, paired counts and witnesses. Examine absence escalation and sustained loss or imperfect feedback before any claim of reliable alert service. No architecture ranking or physical phase."
+}
