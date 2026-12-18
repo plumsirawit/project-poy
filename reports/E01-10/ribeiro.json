@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-10",
+  "role": "ribeiro",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "5034af784dc4920c85553ff75dadb2643d0c4e22cf13f6f0dee9ecd57d460884",
+  "utc": "2026-12-18T16:02:48Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 20,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Post-support delivery under cumulative or first absence survives startup with up to two lost sends.",
+  "method": "Exhaustive 98,304 synthetic rows with independent event-list replay, paired starts, policy and loss inclusion checks, E00 regression and clean-directory reproduction.",
+  "observation": "Below-4 undelivered at I=0,L=2: a 3664, b 384, c 0; at I=2,L=2: a 128, b 0, c 0. c trigger bound 6 from startup and 4 from support; b bound 8 and 5 respectively.",
+  "evidence": "research/ribeiro/E01-10/results.json and METHOD.md; ASCII row SHA-256 36da2b4474dca47800b430c94875166138f271cb0885593fa3ce9f42c95b7329; all independent replay comparisons agree.",
+  "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 research/ribeiro/E01-10/run.py; append --rows to regenerate canonical ASCII rows for sha256sum.",
+  "counterevidence": "Startup alternating presence prevents support and can suppress a indefinitely. P=10111110,I=0,D=0,G=1,R=S=0,L=2 gives b trigger tick 8 and only one send. Seating cutoff can suppress delivery even on a reset-completed trace.",
+  "uncertainty": "All gates and ticks are hypothetical, equal across routes. Delivery assumes perfect feedback after bounded losses and does not establish capable response, supported return or service. No empirical measurements.",
+  "opinion": "Retain c for further synthetic challenge; reject unrestricted transfer of the post-support b guarantee to startup. No route ranking or physical qualification.",
+  "decision_requested": "Review independently frozen evidence and consider a future challenge to bounded loss, feedback and responder capability assumptions."
+}
