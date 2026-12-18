@@ -1,0 +1,160 @@
+{
+  "external_A_B": {
+    "initial_mm": 10,
+    "cases": 625,
+    "counts": {
+      "completion": 115,
+      "false_acceptance_sweep": 115,
+      "false_acceptance_after_sweep": 20,
+      "false_refusal": 0,
+      "correct_refusal": 375
+    },
+    "first_witnesses": {
+      "completion": {
+        "c": "0",
+        "r": "0",
+        "a": "0",
+        "L": "0",
+        "start": "1",
+        "end": "1",
+        "sweep_min": "1",
+        "sweep_min_u": "0",
+        "stop_min": "1",
+        "stop_min_u": "0",
+        "minimum_mm": "10"
+      },
+      "false_acceptance_sweep": {
+        "c": "0",
+        "r": "0",
+        "a": "1",
+        "L": "0",
+        "start": "1",
+        "end": "1",
+        "sweep_min": "0",
+        "sweep_min_u": "1/2",
+        "stop_min": "0",
+        "stop_min_u": "1/2",
+        "minimum_mm": "0"
+      },
+      "false_acceptance_after_sweep": {
+        "c": "0",
+        "r": "1/2",
+        "a": "0",
+        "L": "1",
+        "start": "1",
+        "end": "1/2",
+        "sweep_min": "1/2",
+        "sweep_min_u": "1",
+        "stop_min": "0",
+        "stop_min_u": "2",
+        "minimum_mm": "0"
+      },
+      "false_refusal": null,
+      "correct_refusal": {
+        "c": "0",
+        "r": "1",
+        "a": "0",
+        "L": "0",
+        "start": "1",
+        "end": "0",
+        "sweep_min": "0",
+        "sweep_min_u": "1",
+        "stop_min": "0",
+        "stop_min_u": "1",
+        "minimum_mm": "0"
+      }
+    },
+    "worst": {
+      "c": "1",
+      "r": "1",
+      "a": "0",
+      "L": "1",
+      "start": "0",
+      "end": "-1",
+      "sweep_min": "-1",
+      "sweep_min_u": "1",
+      "stop_min": "-2",
+      "stop_min_u": "2",
+      "minimum_mm": "-20"
+    }
+  },
+  "internal_C": {
+    "initial_mm": 2,
+    "cases": 625,
+    "counts": {
+      "completion": 115,
+      "false_acceptance_sweep": 115,
+      "false_acceptance_after_sweep": 20,
+      "false_refusal": 0,
+      "correct_refusal": 375
+    },
+    "first_witnesses": {
+      "completion": {
+        "c": "0",
+        "r": "0",
+        "a": "0",
+        "L": "0",
+        "start": "1",
+        "end": "1",
+        "sweep_min": "1",
+        "sweep_min_u": "0",
+        "stop_min": "1",
+        "stop_min_u": "0",
+        "minimum_mm": "2"
+      },
+      "false_acceptance_sweep": {
+        "c": "0",
+        "r": "0",
+        "a": "1",
+        "L": "0",
+        "start": "1",
+        "end": "1",
+        "sweep_min": "0",
+        "sweep_min_u": "1/2",
+        "stop_min": "0",
+        "stop_min_u": "1/2",
+        "minimum_mm": "0"
+      },
+      "false_acceptance_after_sweep": {
+        "c": "0",
+        "r": "1/2",
+        "a": "0",
+        "L": "1",
+        "start": "1",
+        "end": "1/2",
+        "sweep_min": "1/2",
+        "sweep_min_u": "1",
+        "stop_min": "0",
+        "stop_min_u": "2",
+        "minimum_mm": "0"
+      },
+      "false_refusal": null,
+      "correct_refusal": {
+        "c": "0",
+        "r": "1",
+        "a": "0",
+        "L": "0",
+        "start": "1",
+        "end": "0",
+        "sweep_min": "0",
+        "sweep_min_u": "1",
+        "stop_min": "0",
+        "stop_min_u": "1",
+        "minimum_mm": "0"
+      }
+    },
+    "worst": {
+      "c": "1",
+      "r": "1",
+      "a": "0",
+      "L": "1",
+      "start": "0",
+      "end": "-1",
+      "sweep_min": "-1",
+      "sweep_min_u": "1",
+      "stop_min": "-2",
+      "stop_min_u": "2",
+      "minimum_mm": "-4"
+    }
+  }
+}
