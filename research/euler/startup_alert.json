@@ -1,0 +1,424 @@
+{
+  "groups": {
+    "I=0,L=0,a": {
+      "deliveries": 14760,
+      "deliveries_final_ge4": 496,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "never_triggered": 1080,
+      "rows": 16384,
+      "sends": 14760,
+      "unresolved": 1080
+    },
+    "I=0,L=0,b": {
+      "deliveries": 16032,
+      "deliveries_final_ge4": 688,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "rows": 16384,
+      "sends": 16032
+    },
+    "I=0,L=0,c": {
+      "deliveries": 16256,
+      "deliveries_final_ge4": 912,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "rows": 16384,
+      "sends": 16256
+    },
+    "I=0,L=1,a": {
+      "deliveries": 13696,
+      "deliveries_final_ge4": 416,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 984,
+      "latest_unresolved_trigger": 8,
+      "never_triggered": 1080,
+      "rows": 16384,
+      "sends": 28456,
+      "unresolved": 2064
+    },
+    "I=0,L=1,b": {
+      "deliveries": 15904,
+      "deliveries_final_ge4": 576,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 16,
+      "latest_unresolved_trigger": 8,
+      "rows": 16384,
+      "sends": 31936,
+      "unresolved": 16
+    },
+    "I=0,L=1,c": {
+      "deliveries": 16192,
+      "deliveries_final_ge4": 848,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "rows": 16384,
+      "sends": 32448
+    },
+    "I=0,L=2,a": {
+      "deliveries": 11960,
+      "deliveries_final_ge4": 280,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 2584,
+      "latest_unresolved_trigger": 8,
+      "never_triggered": 1080,
+      "rows": 16384,
+      "sends": 40416,
+      "unresolved": 3664
+    },
+    "I=0,L=2,b": {
+      "deliveries": 15352,
+      "deliveries_final_ge4": 392,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 384,
+      "latest_unresolved_trigger": 8,
+      "rows": 16384,
+      "sends": 47288,
+      "unresolved": 384
+    },
+    "I=0,L=2,c": {
+      "deliveries": 16080,
+      "deliveries_final_ge4": 736,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "rows": 16384,
+      "sends": 48528
+    },
+    "I=2,L=0,a": {
+      "deliveries": 15232,
+      "deliveries_final_ge4": 1568,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "rows": 16384,
+      "sends": 15232
+    },
+    "I=2,L=0,b": {
+      "deliveries": 15360,
+      "deliveries_final_ge4": 1696,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "rows": 16384,
+      "sends": 15360
+    },
+    "I=2,L=0,c": {
+      "deliveries": 15872,
+      "deliveries_final_ge4": 2208,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "rows": 16384,
+      "sends": 15872
+    },
+    "I=2,L=1,a": {
+      "deliveries": 15024,
+      "deliveries_final_ge4": 1376,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "insufficient_sends": 16,
+      "latest_unresolved_trigger": 8,
+      "rows": 16384,
+      "sends": 30256,
+      "unresolved": 16
+    },
+    "I=2,L=1,b": {
+      "deliveries": 15104,
+      "deliveries_final_ge4": 1440,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "rows": 16384,
+      "sends": 30464
+    },
+    "I=2,L=1,c": {
+      "deliveries": 15616,
+      "deliveries_final_ge4": 1952,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "rows": 16384,
+      "sends": 31488
+    },
+    "I=2,L=2,a": {
+      "deliveries": 14472,
+      "deliveries_final_ge4": 936,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "insufficient_sends": 128,
+      "latest_unresolved_trigger": 8,
+      "rows": 16384,
+      "sends": 44728,
+      "unresolved": 128
+    },
+    "I=2,L=2,b": {
+      "deliveries": 14688,
+      "deliveries_final_ge4": 1024,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "rows": 16384,
+      "sends": 45152
+    },
+    "I=2,L=2,c": {
+      "deliveries": 15168,
+      "deliveries_final_ge4": 1504,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "rows": 16384,
+      "sends": 46656
+    }
+  },
+  "latest_trigger": {
+    "I=0,a": 8,
+    "I=0,b": 8,
+    "I=0,c": 6,
+    "I=2,a": 8,
+    "I=2,b": 5,
+    "I=2,c": 4
+  },
+  "rows": 98304,
+  "sha256": "36da2b4474dca47800b430c94875166138f271cb0885593fa3ce9f42c95b7329",
+  "startup": {
+    "L=0,a": {
+      "previously_delivered_unseated": 928,
+      "previously_seated": 152
+    },
+    "L=1,a": {
+      "also_unresolved": 16,
+      "previously_delivered_unseated": 1792,
+      "previously_seated": 256
+    },
+    "L=1,b": {
+      "previously_delivered_unseated": 16
+    },
+    "L=2,a": {
+      "also_unresolved": 128,
+      "previously_delivered_unseated": 3088,
+      "previously_seated": 448
+    },
+    "L=2,b": {
+      "previously_delivered_unseated": 352,
+      "previously_seated": 32
+    }
+  },
+  "witnesses": {
+    "I=0,a,L=0,never_triggered": [
+      "A daily",
+      "01010101",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "01010101000000000000000000000000001000000010000000100000100000001000000010000000"
+    ],
+    "I=0,a,L=1,insufficient_sends": [
+      "A daily",
+      "01010100",
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      "01010100000000010000000100000000001000000011000000010000100000001100000001000000"
+    ],
+    "I=0,a,L=1,never_triggered": [
+      "A daily",
+      "01010101",
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      "01010101000000000000000000000000001000000011000000010000100000001100000001000000"
+    ],
+    "I=0,a,L=2,insufficient_sends": [
+      "A daily",
+      "01010100",
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      "01010100000000010000000100000000001000000011100000001000100000001110000000100000"
+    ],
+    "I=0,a,L=2,never_triggered": [
+      "A daily",
+      "01010101",
+      0,
+      0,
+      0,
+      0,
+      0,
+      2,
+      "01010101000000000000000000000000001000000011100000001000100000001110000000100000"
+    ],
+    "I=0,a,latest_trigger": [
+      "A daily",
+      "01010100",
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      "01010100000000010000000100000001001000000010000000100000100000001000000010000000"
+    ],
+    "I=0,b,L=1,insufficient_sends": [
+      "A daily",
+      "10111110",
+      0,
+      0,
+      1,
+      0,
+      0,
+      1,
+      "10123333000000000000000000000000000000010000000100000000010000000110000000100000"
+    ],
+    "I=0,b,L=2,insufficient_sends": [
+      "A daily",
+      "01111100",
+      0,
+      0,
+      1,
+      0,
+      0,
+      2,
+      "01233333000000010000000100000000000000100000001100000000100000001110000000100000"
+    ],
+    "I=0,b,latest_trigger": [
+      "A daily",
+      "10111110",
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      "10123333000000000000000000000000000000010000000100000001010000000100000001000000"
+    ],
+    "I=0,c,latest_trigger": [
+      "A daily",
+      "11111000",
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      "12333333000000100000001000000010000000100000001000000010000001000000010000000100"
+    ],
+    "I=2,a,L=1,insufficient_sends": [
+      "A daily",
+      "01010100",
+      2,
+      0,
+      1,
+      0,
+      0,
+      1,
+      "23333333000000010000000100000000001000000011000000010000100000001100000001000000"
+    ],
+    "I=2,a,L=2,insufficient_sends": [
+      "A daily",
+      "01010100",
+      2,
+      0,
+      1,
+      0,
+      0,
+      2,
+      "23333333000000010000000100000000001000000011100000001000100000001110000000100000"
+    ],
+    "I=2,a,latest_trigger": [
+      "A daily",
+      "01010100",
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      "23333333000000010000000100000001001000000010000000100000100000001000000010000000"
+    ],
+    "I=2,b,latest_trigger": [
+      "A daily",
+      "01110000",
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      "23333333000001000000010000000100000010000000100000001000100000001000000010000000"
+    ],
+    "I=2,c,latest_trigger": [
+      "A daily",
+      "11100000",
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      "33333333000010000000100000001000000010000000100000001000000100000001000000010000"
+    ]
+  }
+}
