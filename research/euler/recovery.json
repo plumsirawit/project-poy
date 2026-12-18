@@ -1,0 +1,223 @@
+{
+  "A_daily": {
+    "responder=False,service=False": {
+      "path": [
+        "daily_seat",
+        "transfer_to_commode",
+        "interrupted_use",
+        "hold_unproven_support"
+      ],
+      "restored_seating": false,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=False,service=True": {
+      "path": [
+        "daily_seat",
+        "transfer_to_commode",
+        "interrupted_use",
+        "hold_unproven_support"
+      ],
+      "restored_seating": false,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=True,service=False": {
+      "path": [
+        "daily_seat",
+        "transfer_to_commode",
+        "interrupted_use",
+        "hold_unproven_support",
+        "responder_available",
+        "return_transfer",
+        "personal_cleanup_redress",
+        "daily_seat_restored",
+        "reset_blocked"
+      ],
+      "restored_seating": true,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=True,service=True": {
+      "path": [
+        "daily_seat",
+        "transfer_to_commode",
+        "interrupted_use",
+        "hold_unproven_support",
+        "responder_available",
+        "return_transfer",
+        "personal_cleanup_redress",
+        "daily_seat_restored",
+        "dispose_clean_reset",
+        "complete"
+      ],
+      "restored_seating": true,
+      "completed_reset": true,
+      "physical_recovery_verified": false
+    }
+  },
+  "A_commode": {
+    "responder=False,service=False": {
+      "path": [
+        "commode_seat",
+        "interrupted_use",
+        "hold_unproven_support"
+      ],
+      "restored_seating": false,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=False,service=True": {
+      "path": [
+        "commode_seat",
+        "interrupted_use",
+        "hold_unproven_support"
+      ],
+      "restored_seating": false,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=True,service=False": {
+      "path": [
+        "commode_seat",
+        "interrupted_use",
+        "hold_unproven_support",
+        "responder_available",
+        "return_transfer",
+        "personal_cleanup_redress",
+        "daily_seat_restored",
+        "reset_blocked"
+      ],
+      "restored_seating": true,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=True,service=True": {
+      "path": [
+        "commode_seat",
+        "interrupted_use",
+        "hold_unproven_support",
+        "responder_available",
+        "return_transfer",
+        "personal_cleanup_redress",
+        "daily_seat_restored",
+        "dispose_clean_reset",
+        "complete"
+      ],
+      "restored_seating": true,
+      "completed_reset": true,
+      "physical_recovery_verified": false
+    }
+  },
+  "B": {
+    "responder=False,service=False": {
+      "path": [
+        "daily_seat",
+        "configure_seat",
+        "jam",
+        "hold_unproven_support"
+      ],
+      "restored_seating": false,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=False,service=True": {
+      "path": [
+        "daily_seat",
+        "configure_seat",
+        "jam",
+        "hold_unproven_support"
+      ],
+      "restored_seating": false,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=True,service=False": {
+      "path": [
+        "daily_seat",
+        "configure_seat",
+        "jam",
+        "hold_unproven_support",
+        "responder_available",
+        "restore_seat",
+        "personal_cleanup_redress",
+        "daily_seat_restored",
+        "reset_blocked"
+      ],
+      "restored_seating": true,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=True,service=True": {
+      "path": [
+        "daily_seat",
+        "configure_seat",
+        "jam",
+        "hold_unproven_support",
+        "responder_available",
+        "restore_seat",
+        "personal_cleanup_redress",
+        "daily_seat_restored",
+        "dispose_clean_reset",
+        "complete"
+      ],
+      "restored_seating": true,
+      "completed_reset": true,
+      "physical_recovery_verified": false
+    }
+  },
+  "C": {
+    "responder=False,service=False": {
+      "path": [
+        "daily_seat",
+        "prepare_collection",
+        "full_collection",
+        "hold_unproven_support"
+      ],
+      "restored_seating": false,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=False,service=True": {
+      "path": [
+        "daily_seat",
+        "prepare_collection",
+        "full_collection",
+        "hold_unproven_support"
+      ],
+      "restored_seating": false,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=True,service=False": {
+      "path": [
+        "daily_seat",
+        "prepare_collection",
+        "full_collection",
+        "hold_unproven_support",
+        "responder_available",
+        "service_hold_unproven_containment"
+      ],
+      "restored_seating": false,
+      "completed_reset": false,
+      "physical_recovery_verified": false
+    },
+    "responder=True,service=True": {
+      "path": [
+        "daily_seat",
+        "prepare_collection",
+        "full_collection",
+        "hold_unproven_support",
+        "responder_available",
+        "seal_and_service",
+        "personal_cleanup_redress",
+        "daily_seat_restored",
+        "dispose_clean_reset",
+        "complete"
+      ],
+      "restored_seating": true,
+      "completed_reset": true,
+      "physical_recovery_verified": false
+    }
+  }
+}
