@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-02",
+  "role": "ribeiro",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "e49bfc0ac32c0a2c075b137c2c90db2a928d281f8ee7a020c88f2e123a5b2337",
+  "utc": "2026-12-18T00:34:04Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 14,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Positive gaps at both sweep endpoints imply positive clearance through stopping.",
+  "method": "625 cases per D=10 and 2 mm; exact rational 4/7/16/64 subdivisions per segment with boundaries, continuous quadratic/linear oracle, conservative chord enclosure, binary64 diagnostics and clean replay.",
+  "observation": "Per fixture: endpoint false accepts 135/625 (115 sweep, 20 after); 115 correct accepts, 375 correct refusals, 0 false refusals. At n=7, samples miss 20 sweep contacts; enclosure refuses all. At n=4,16,64 no sample misses.",
+  "evidence": "research/ribeiro/E01-02/evidence.md and results.json; first sweep tuple (0,0,1,0), first after-sweep (0,1/2,0,1), both minimum 0 mm. Results SHA256 4ddf95a30828e8216a885a57a245ca8be905cffb85074c2a7190e6bceaa94c6a.",
+  "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 research/ribeiro/E01-02/sweep.py; repeat float_probe.py; compare results with archived JSON. E00 byte comparison and 7 coordination tests passed; clean replay matched.",
+  "counterevidence": "No false refusal by enclosure in grid; no binary64 sample sign disagreement at any n. Adjacent binary64 time above 1/2 yields direct zero despite exact positive gap. Non-nested n=7 misses tangencies sampled at n=4.",
+  "uncertainty": "Synthetic normalized losses and stopping duration unvalidated; require time-synchronized loaded geometry, drift, transient displacement and residual travel. B jam may remove support, A chair change and clothing assistance remain, C full-state service unavailable.",
+  "opinion": "Reject endpoint-only authorization within this scalar model. Exact enclosure is conservative under stipulated curvature. A, B and C remain inconclusive; no architecture ranking.",
+  "decision_requested": "Retain counterexamples and consider a separately approved coupled swept geometry, support continuity and recovery model; retain all architecture unknowns."
+}
