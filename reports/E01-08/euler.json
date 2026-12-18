@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batch": "E01-08",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "3a6e8e463286e7eabdd1e90a0a65733fe21b436648ee66b2943ab1704e3ba8d6",
+  "utc": "2026-12-18T13:41:48Z",
+  "status": "counterexample",
+  "coverage": ["A", "B", "C", "shared"],
+  "cpu_seconds": 70,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Retry guarantees delivery of a stall alert after one lost send; third failure indicates inability to reach reset.",
+  "method": "Explore 16384 synthetic route/presence/delay/service/fault/loss traces; check stage and trigger invariants, loss independence and independent eligible-event oracle for all masks.",
+  "observation": "Per D,L stratum 632 triggers and 2824 final support. Loss-free delivery 632 for each policy. Under loss D=3 a/b/c deliver 0/0/184, D=inf 0/240/368. D=3 has 240 restored, 64 seated, 4 reset, all reset traces triggered; D=inf has zero restored. Full counts in research/euler/retry.txt.",
+  "evidence": "Canonical SHA-256 b44dd62e06a5bc81486c0fad3868e8fd03f4a6325e437d4403bba0c506d8b9b7; retry.txt SHA-256 fc4e8b8b7e75ef59cebfafd0dda99c92210a324bdf2057fbb85cf8a91bd8cb4d. E00 byte match; seven tests passed. Slurm job 25268707, 10 allocated seconds and 1.970 measured CPU seconds; conservative reported allocation includes 60-second validation cap.",
+  "reproduce": "Submit research/euler/replay.sh under Slurm with an existing private output directory. Compare E00 and retry.txt checksums. Node 22.4.0 and Python 3.10.12.",
+  "counterevidence": "P=11111111, D=3, S=1, F=0, L=1 reaches reset after three failures with no delivery under any policy. P=00011111 triggers at tick 8 so c cannot retry within the horizon. P=11111000 permits c delivery at tick 6 while a/b miss it. Fourth attempt restores for D=3 and fails for D=inf.",
+  "uncertainty": "Only initial send loss and perfect feedback modeled. Finite horizon does not establish permanence, time or probability. A return transfer, B jam support, C containment/exchange remain unresolved; shared dynamics cannot rank architectures.",
+  "opinion": "Keep absence separate and use stall escalation with receipt tracking. Tick-based retries improve the opportunity to deliver, but cannot guarantee delivery at cutoff or when restoration precedes retry.",
+  "decision_requested": "Compare independent canonical digest, delivery counts and minimal counterexamples; review sensitivity to receipt error and sustained communication loss."
+}
