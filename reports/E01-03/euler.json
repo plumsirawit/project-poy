@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-03",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "fcc479b990fcb9b41b543754598cb992f74e0bb20498ff11cc40e85d816b263e",
+  "utc": "2026-12-18T04:41:25Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 3,
+  "gpu_seconds": 0,
+  "model_turns": 2,
+  "hypothesis": "Positive clearance at three sampled times can conceal contact under coupled lateral offset and yaw.",
+  "method": "Use rational half-angle geometry and two wall polynomials. Sturm variation counts certify interior roots including tangencies; endpoints explicitly include contact. Enumerate the exact 162-case grid and check the projection with rational transformed corners.",
+  "observation": "69 completions, 24 false accepts first during sweep, zero first during stop, 57 correct refusals first during sweep, 12 first during stop, zero false refusals and zero unresolved.",
+  "evidence": "fcc479b990fcb9b41b543754598cb992f74e0bb20498ff11cc40e85d816b263e:research/euler/geometry.json SHA-256 2fc125f2d70eed3ebe15f4b47023fdb60147fc89684d029249aac829895a34ef; recovery.json SHA-256 5aab83a5bc1bb32c12d6cadff7363075d5e6b49cd110e967b8cb4d7a86456be6.",
+  "reproduce": "Submit research/euler/replay.sh via one-CPU Slurm from root with a private output directory; E00 and archived outputs are compared and four checkpoint and seven reporting tests run.",
+  "counterevidence": "First false accept (b,d,h,L,e)=(-1/8,0,1/32,0,1/32) has three gaps 3/32 but midpoint gap -957/32800. A root lies in [2087/8192,4175/16384]. Stop wall derivatives have constant sign on the grid, so no stop-only false acceptance is possible.",
+  "uncertainty": "The exact model omits loaded deformation, variable rate, vertical clearance, finite channel entry and discontinuous support. Recovery traces assume physical confirmation and do not establish support, containment or caregiver effort.",
+  "opinion": "Reject three-point authorization in the stated geometry. Equal endpoint checks cannot bound interior clearance, and conditional return to daily seating still leaves disposal and reset. Architecture advancement remains inconclusive.",
+  "decision_requested": "Review a coupled pose-dependent compliance and nonmonotone stopping model; challenge its certified bounds with analytic fixtures and failed support or unavailable service in recovery."
+}
