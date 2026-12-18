@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batch": "E01-06",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "88adf686b380e6ef8428d4a9f308cb55345b63c129bdb724a7d8a6da87523844",
+  "utc": "2026-12-18T09:41:18Z",
+  "status": "counterexample",
+  "coverage": ["A", "B", "C", "shared"],
+  "cpu_seconds": 69,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Permanent cancellation at first confirmed arrival permits a later unattended hold without escalation.",
+  "method": "Exhaustive enumeration of four routes and 512 bit tuples per route, independent transition table assertions, transition invariants, and earliest violating prefix extraction.",
+  "observation": "Per route, first-arrival, previous-absence and current-absence missed hold traces/ticks are 448/1018, 448/628 and 0/0; presence escalations 0/0, 448/628 and 0/0. Final seating or better is 34/512, reset 6/512. Unmet support/seating/reset 244/478/506.",
+  "evidence": "research/euler/arrivals.txt SHA-256 ce85c15f5d7777cf4c4838d9bf80b74a8eaa9ad1f1ca7eb8a4ba1928a7c6a370; README documents route dependencies. E00 byte match; seven protocol tests pass. Slurm 25249883, 9 allocated seconds, 1.007 CPU seconds; conservative budget includes 60-second report validation cap.",
+  "reproduce": "Submit research/euler/replay.sh via one CPU Slurm with an existing private output directory; compare E00 and arrivals.txt checksum. Node 22.4.0, Python 3.10.12.",
+  "counterevidence": "Presence prefix 10 (full tuple 100000000) gives stages 1,0 and an unattended unalerted tick 2 for first arrival and previous absence. Prefix 01 gives stale escalation during presence at tick 2. Current absence has no counterexample within the defined predicate.",
+  "uncertainty": "Perfect current presence and stage knowledge are assumed. Signaling delivery, support during transfer, daily seating suitability, jam release, containment, cleaning and real response time are unresolved. Synthetic counts supply no physical ranking.",
+  "opinion": "Reject permanent cancellation at first arrival and the one-tick-stale rule for the modeled unattended-hold predicate. Current absence satisfies the predicate by construction; preserve separate support, seating and reset obligations.",
+  "decision_requested": "Independently verify counts and shortest witnesses, then assess explicit delayed or lost presence observation and escalation delivery under separate recovery and service dependencies."
+}
