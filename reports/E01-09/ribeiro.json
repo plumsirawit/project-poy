@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-09",
+  "role": "ribeiro",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "bed1e4db93aba2c82a6875a0bd615236a8ad44ac2f7da293665375802f35487c",
+  "utc": "2026-12-18T15:02:34Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 14,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Retry until ordinary seating and combined stage-2/3 failure counting improve final-stage-3 delivery and may close its gap.",
+  "method": "Exhaustive 32,768-row eight-tick primary replay and independent present-tick milestone oracle; paired a/b/c delivery, split by D,L, final stage, R and last-tick trigger. Clean isolated rerun.",
+  "observation": "Delivery a/b/c: 18432/20016/22344; final-3 delivery 2656/3728/6056 of 7936. Paired inclusion holds in every row. Policy c leaves 1880 final-3 misses.",
+  "evidence": "research/ribeiro/E01-09/results.json and README.md; ASCII row SHA-256 4113d45f06e4fa310b6199afb11f70dc1334c4d5acef9148846dfd6155a8382b. E00 and report tests pass.",
+  "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 research/ribeiro/E01-09/replay.py --rows /tmp/E01-09.rows; compare output to results.json and hash the ASCII rows.",
+  "counterevidence": "c leaves 1600 never-triggered final-3 traces (256 no return opportunity, 1344 blocked return below threshold), and 280 last-tick loss misses. Stage-3 cancellation discards 1072 final-3 retries under a.",
+  "uncertainty": "Eight synthetic ticks, static gates, verified initial support, perfect feedback and one loss. Equal route counts are by construction. Return opportunity, actual supported return/restoration, service and feedback require independent evidence.",
+  "opinion": "Reject complete closure within this slice. b removes cancellation misses and c adds post-restoration failure coverage, but residual no-opportunity, threshold and service-limit gaps remain. No route ranking.",
+  "decision_requested": "Review residual final-3 gaps and separate absence flag semantics before authorizing any further computational batch; retain all routes as unresolved."
+}
