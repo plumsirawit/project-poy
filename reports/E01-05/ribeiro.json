@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-05",
+  "role": "ribeiro",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "31fa9702c17175ef6c26503994c95bd76b72e61ee6ef219134cfd1cc53b3a2dc",
+  "utc": "2026-12-18T08:02:52Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 10,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Clearance loss can lower the first continuous stop-contact threshold even when sampled verdicts agree; acknowledgment alone can suppress escalation despite no arrival.",
+  "method": "Exact rational independent corner enclosures with bounded adaptive refinement and direct point witnesses; paired bisection; enumerated timed event replay checked against Boolean expectations.",
+  "observation": "16 of 54 paths retained; all 32 thresholds bracketed at width 1/8192. All 16 paired shifts strictly positive, including 13 with agreeing sampled verdict vectors. Suppression counts 32/36 any ACK, 24/36 current ACK, 0/36 confirmed arrival.",
+  "evidence": "research/ribeiro/E01-05/results.json SHA-256 8aadc713c8610fe907092298acb06bcde690a71bb37a1b52751323bcd375d6bd; METHOD.md gives proofs, direct witnesses, counterexamples and obligations.",
+  "reproduce": "Run research/ribeiro/E01-05/run.py with Python 3.12.3 on one CPU; compare output to archived results.json. Clean extraction rerun was byte-identical; E00 198 checks and seven report tests passed. See METHOD.md.",
+  "counterevidence": "30 sweep contacts and eight additional nonpositive final gaps excluded; three retained pairs disagree in sampled verdicts. No unknown thresholds. Both stale-only and current-only ACK traces suppress escalation without arrival under the affected rules.",
+  "uncertainty": "Synthetic dimensionless coefficient and path assumptions; sample grid chosen explicitly for illustration. Physical residual motion, loaded clearance, support, seating and service reset unresolved. No peer implementation inspected.",
+  "opinion": "Reject sampled verdict agreement as evidence of equal stop thresholds and ACK-only cancellation as sufficient recovery. All three architecture decisions remain inconclusive.",
+  "decision_requested": "Review independent frozen evidence and compare peer bounds and traces before selecting the next falsifier. Independently measure clearance loss and residual motion, and verify arrival/support/seating/reset before any architecture progression."
+}
