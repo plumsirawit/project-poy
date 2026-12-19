@@ -40,7 +40,7 @@ Next, freeze a swept rigid-geometry model tied to hypothetical coupled pose, sup
 
 ## Replay
 
-From the repository root on Euler, supply a private output directory to `sbatch research/euler/replay.sh <directory>` and route scheduler output to that directory. Node 22.4.0 and Python 3.10.12 passed four E01-02 and seven reporting tests. Two one-CPU jobs allocated 5 and 6 wall seconds and used 0.640 and 1.466 aggregate CPU seconds respectively (total 2.106; requested maximum 240). No seeds, GPU or paid compute.
+From the repository root on Euler, supply a private output directory to `sbatch research/euler/E01-02/replay.sh <directory>` and route scheduler output to that directory. Node 22.4.0 and Python 3.10.12 passed four E01-02 and seven reporting tests. Two one-CPU jobs allocated 5 and 6 wall seconds and used 0.640 and 1.466 aggregate CPU seconds respectively (total 2.106; requested maximum 240). No seeds, GPU or paid compute.
 
 | Artifact | SHA-256 |
 |---|---|

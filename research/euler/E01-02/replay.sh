@@ -12,13 +12,13 @@ node --version
 python3 --version
 node pilot.js > "$out/e00.json"
 cmp results.json "$out/e00.json"
-python3 -m unittest discover -s research/euler -v
+python3 -m unittest discover -s research/euler/E01-02 -v
 python3 -m unittest discover -s coordination -v
-python3 research/euler/sweep.py > "$out/sweep.json"
-python3 research/euler/recovery.py > "$out/recovery.json"
+python3 research/euler/E01-02/sweep.py > "$out/sweep.json"
+python3 research/euler/E01-02/recovery.py > "$out/recovery.json"
 for name in sweep recovery; do
-    if [[ -f "research/euler/$name.json" ]]; then
-        cmp "research/euler/$name.json" "$out/$name.json"
+    if [[ -f "research/euler/E01-02/$name.json" ]]; then
+        cmp "research/euler/E01-02/$name.json" "$out/$name.json"
     fi
 done
 sha256sum "$out"/{e00,sweep,recovery}.json
