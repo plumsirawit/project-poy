@@ -1,0 +1,172 @@
+{
+  "routes": {
+    "A daily start": {
+      "traces": 512,
+      "unattended_ticks": 1266,
+      "unattended_traces": 488,
+      "final_unmet_support": 244,
+      "final_unmet_seating": 478,
+      "final_unmet_reset": 506,
+      "final_seated_or_better": 34,
+      "final_reset": 6,
+      "first_arrival": {
+        "miss_traces": 448,
+        "miss_ticks": 1018,
+        "present_alert_traces": 0,
+        "present_alert_ticks": 0
+      },
+      "previous_absence": {
+        "miss_traces": 448,
+        "miss_ticks": 628,
+        "present_alert_traces": 448,
+        "present_alert_ticks": 628
+      },
+      "current_absence": {
+        "miss_traces": 0,
+        "miss_ticks": 0,
+        "present_alert_traces": 0,
+        "present_alert_ticks": 0
+      }
+    },
+    "A commode start": {
+      "traces": 512,
+      "unattended_ticks": 1266,
+      "unattended_traces": 488,
+      "final_unmet_support": 244,
+      "final_unmet_seating": 478,
+      "final_unmet_reset": 506,
+      "final_seated_or_better": 34,
+      "final_reset": 6,
+      "first_arrival": {
+        "miss_traces": 448,
+        "miss_ticks": 1018,
+        "present_alert_traces": 0,
+        "present_alert_ticks": 0
+      },
+      "previous_absence": {
+        "miss_traces": 448,
+        "miss_ticks": 628,
+        "present_alert_traces": 448,
+        "present_alert_ticks": 628
+      },
+      "current_absence": {
+        "miss_traces": 0,
+        "miss_ticks": 0,
+        "present_alert_traces": 0,
+        "present_alert_ticks": 0
+      }
+    },
+    "B jam": {
+      "traces": 512,
+      "unattended_ticks": 1266,
+      "unattended_traces": 488,
+      "final_unmet_support": 244,
+      "final_unmet_seating": 478,
+      "final_unmet_reset": 506,
+      "final_seated_or_better": 34,
+      "final_reset": 6,
+      "first_arrival": {
+        "miss_traces": 448,
+        "miss_ticks": 1018,
+        "present_alert_traces": 0,
+        "present_alert_ticks": 0
+      },
+      "previous_absence": {
+        "miss_traces": 448,
+        "miss_ticks": 628,
+        "present_alert_traces": 448,
+        "present_alert_ticks": 628
+      },
+      "current_absence": {
+        "miss_traces": 0,
+        "miss_ticks": 0,
+        "present_alert_traces": 0,
+        "present_alert_ticks": 0
+      }
+    },
+    "C full": {
+      "traces": 512,
+      "unattended_ticks": 1266,
+      "unattended_traces": 488,
+      "final_unmet_support": 244,
+      "final_unmet_seating": 478,
+      "final_unmet_reset": 506,
+      "final_seated_or_better": 34,
+      "final_reset": 6,
+      "first_arrival": {
+        "miss_traces": 448,
+        "miss_ticks": 1018,
+        "present_alert_traces": 0,
+        "present_alert_ticks": 0
+      },
+      "previous_absence": {
+        "miss_traces": 448,
+        "miss_ticks": 628,
+        "present_alert_traces": 448,
+        "present_alert_ticks": 628
+      },
+      "current_absence": {
+        "miss_traces": 0,
+        "miss_ticks": 0,
+        "present_alert_traces": 0,
+        "present_alert_ticks": 0
+      }
+    }
+  },
+  "shortest_witnesses": [
+    {
+      "rule": "previous_absence",
+      "kind": "present_alert",
+      "route": "A daily start",
+      "presence": "010000",
+      "R": 0,
+      "S": 0,
+      "F": 0,
+      "tick": 2,
+      "stages": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rule": "first_arrival",
+      "kind": "miss",
+      "route": "A daily start",
+      "presence": "100000",
+      "R": 0,
+      "S": 0,
+      "F": 0,
+      "tick": 2,
+      "stages": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rule": "previous_absence",
+      "kind": "miss",
+      "route": "A daily start",
+      "presence": "100000",
+      "R": 0,
+      "S": 0,
+      "F": 0,
+      "tick": 2,
+      "stages": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

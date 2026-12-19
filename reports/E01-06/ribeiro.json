@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-06",
+  "role": "ribeiro",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "49f9ddb284d75edfd8be6c052940674ce6ee1c129b1cc6bd20a62ec9b6673e98",
+  "utc": "2026-12-18T10:02:06Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 8,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "A single responder arrival can leave a later interrupted hold silently unattended under permanent cancellation.",
+  "method": "Independent milestone-event replay of 2048 ordered synthetic traces, scoring ticks 2\u20136. Compare permanent first-arrival cancellation, previous absence and current absence. Regressions include fault-before-transition and late departure.",
+  "observation": "Missed hold traces/ticks: first arrival 1792/4072, previous absence 1792/2512, current absence 0/0. Presence alerts: previous absence 1792/2512, others zero. Per route 34/512 seated or better, 6/512 reset.",
+  "evidence": "research/ribeiro/E01-06/EVIDENCE.md, METHOD.md, summary.json and outcomes.csv (SHA-256 4b527a247c21ad0dd022b9fef5d3c3d44d69fb11a1890063fbb2d79f2d62922b).",
+  "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 research/ribeiro/E01-06/replay.py <existing-empty-output-directory>; compare both archived outputs byte-for-byte. E00 and report helper regressions passed.",
+  "counterevidence": "Shortest missed escalation at tick 2, P=100000 and R=S=F=0. Previous absence also alerts during presence at tick 2 of P=010000. Current absence has zero scored misses by construction. Peer conflicts unassessed.",
+  "uncertainty": "Synthetic ticks have no physical duration. Actual support, transfer availability, jam access, containment, cleanup, presence sensing and alert delivery are unresolved. Identical route transitions preclude architectural ranking.",
+  "opinion": "Reject permanent first-arrival cancellation within the model. Previous absence reduces missed ticks but retains missed holds and presence alerts. Current absence warrants further computational study.",
+  "decision_requested": "Review the counterexample and decide whether to refine presence sensing, support, alert delivery and cleanup obligations."
+}
