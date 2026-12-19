@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-02",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "94d22495f2346ae3783b5afb31ec716cb824c98d3ec97b967036b59be21d0e60",
+  "utc": "2026-12-18T00:40:45Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 3,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Positive clearance at both sweep endpoints can conceal contact during the sweep or subsequent stopping.",
+  "method": "Enumerate 625 exact rational cases for each 10 mm and 2 mm fixture. Compare endpoints with exact quadratic minimum and linear stopping endpoint; independently verify by completing the square. Explore recovery graphs under responder and service availability.",
+  "observation": "Per fixture: 115 completions, 115 false acceptances first contacting in sweep, 20 first contacting after sweep, 375 correct refusals and zero false refusals. Every route reaches a conditional hold without help; C reaches service hold with help but no service.",
+  "evidence": "94d22495f2346ae3783b5afb31ec716cb824c98d3ec97b967036b59be21d0e60:research/euler/sweep.json SHA-256 7cbe739648990430caf074d83f93ae9ea76c10840cde55af8526de68312a8131; recovery.json SHA-256 ca2901c376ff3f8de8ff53eee3af09f4047d557cedeb4ab19362983307b505f3.",
+  "reproduce": "From root submit research/euler/replay.sh on Euler Slurm with a private output directory argument. E00 and both archived results are compared, and four E01-02 and seven reporting tests run.",
+  "counterevidence": "First sweep witness (c,r,a,L)=(0,0,1,0) has both endpoints D and touches at u=1/2. First stopping witness (0,1/2,0,1) has endpoint D/2 and touches at u=2. Worst through-stop margin is -2D at (1,1,0,1).",
+  "uncertainty": "Exact arithmetic controls numerical error for the specified polynomial. Its curvature and drift are hypothetical, and real pose, deformation and residual stop travel may depart from the model. Enabled recovery edges assume safe stopping, support and confirmation.",
+  "opinion": "Reject endpoint-only authorization. Even a verified continuous clearance calculation cannot establish recovery or architecture ranking. Model uncertainty and missing caregiver/service obligations dominate further resolution.",
+  "decision_requested": "Keep A, B and C inconclusive for advancement. Review a coupled swept pose, compliance and stopping envelope with adversarial violations plus finite recovery graphs with unavailable help and service."
+}

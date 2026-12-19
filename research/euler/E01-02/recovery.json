@@ -1,0 +1,406 @@
+{
+  "A_daily": {
+    "graph": {
+      "start": "transfer_to_commode",
+      "goal": "complete",
+      "edges": [
+        [
+          "transfer_to_commode",
+          "interrupted_commode_use",
+          "fault"
+        ],
+        [
+          "interrupted_commode_use",
+          "hold",
+          "stop_and_alert"
+        ],
+        [
+          "hold",
+          "assisted_recovery",
+          "responder_available"
+        ],
+        [
+          "assisted_recovery",
+          "return_transfer",
+          "physical_recovery_confirmed"
+        ],
+        [
+          "return_transfer",
+          "wash_dry_redress",
+          "support_confirmed"
+        ],
+        [
+          "wash_dry_redress",
+          "daily_seating",
+          "return_confirmed"
+        ],
+        [
+          "daily_seating",
+          "clean_dispose_reset",
+          "service_available"
+        ],
+        [
+          "clean_dispose_reset",
+          "complete",
+          "reset_confirmed"
+        ]
+      ],
+      "obligations": "Transfer onto and back from commode, caregiver support unknown"
+    },
+    "scenarios": {
+      "help=False,service=False": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "transfer_to_commode",
+            "interrupted_commode_use",
+            "hold"
+          ]
+        ]
+      },
+      "help=False,service=True": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "transfer_to_commode",
+            "interrupted_commode_use",
+            "hold"
+          ]
+        ]
+      },
+      "help=True,service=False": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "transfer_to_commode",
+            "interrupted_commode_use",
+            "hold",
+            "assisted_recovery",
+            "return_transfer",
+            "wash_dry_redress",
+            "daily_seating"
+          ]
+        ]
+      },
+      "help=True,service=True": {
+        "completion_path": [
+          "transfer_to_commode",
+          "interrupted_commode_use",
+          "hold",
+          "assisted_recovery",
+          "return_transfer",
+          "wash_dry_redress",
+          "daily_seating",
+          "clean_dispose_reset",
+          "complete"
+        ],
+        "blocked_paths": []
+      }
+    }
+  },
+  "A_commode": {
+    "graph": {
+      "start": "start_on_commode",
+      "goal": "complete",
+      "edges": [
+        [
+          "start_on_commode",
+          "interrupted_commode_use",
+          "fault"
+        ],
+        [
+          "interrupted_commode_use",
+          "hold",
+          "stop_and_alert"
+        ],
+        [
+          "hold",
+          "assisted_recovery",
+          "responder_available"
+        ],
+        [
+          "assisted_recovery",
+          "return_transfer",
+          "physical_recovery_confirmed"
+        ],
+        [
+          "return_transfer",
+          "wash_dry_redress",
+          "support_confirmed"
+        ],
+        [
+          "wash_dry_redress",
+          "daily_seating",
+          "return_confirmed"
+        ],
+        [
+          "daily_seating",
+          "clean_dispose_reset",
+          "service_available"
+        ],
+        [
+          "clean_dispose_reset",
+          "complete",
+          "reset_confirmed"
+        ]
+      ],
+      "obligations": "Prior seating assumption and return transfer, support unknown"
+    },
+    "scenarios": {
+      "help=False,service=False": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "start_on_commode",
+            "interrupted_commode_use",
+            "hold"
+          ]
+        ]
+      },
+      "help=False,service=True": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "start_on_commode",
+            "interrupted_commode_use",
+            "hold"
+          ]
+        ]
+      },
+      "help=True,service=False": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "start_on_commode",
+            "interrupted_commode_use",
+            "hold",
+            "assisted_recovery",
+            "return_transfer",
+            "wash_dry_redress",
+            "daily_seating"
+          ]
+        ]
+      },
+      "help=True,service=True": {
+        "completion_path": [
+          "start_on_commode",
+          "interrupted_commode_use",
+          "hold",
+          "assisted_recovery",
+          "return_transfer",
+          "wash_dry_redress",
+          "daily_seating",
+          "clean_dispose_reset",
+          "complete"
+        ],
+        "blocked_paths": []
+      }
+    }
+  },
+  "B": {
+    "graph": {
+      "start": "configure_seat",
+      "goal": "complete",
+      "edges": [
+        [
+          "configure_seat",
+          "support_loss",
+          "fault"
+        ],
+        [
+          "support_loss",
+          "hold",
+          "stop_and_alert"
+        ],
+        [
+          "hold",
+          "assisted_recovery",
+          "responder_available"
+        ],
+        [
+          "assisted_recovery",
+          "restore_seat",
+          "physical_recovery_confirmed"
+        ],
+        [
+          "restore_seat",
+          "wash_dry_redress",
+          "support_confirmed"
+        ],
+        [
+          "wash_dry_redress",
+          "daily_seating",
+          "return_confirmed"
+        ],
+        [
+          "daily_seating",
+          "clean_dispose_reset",
+          "service_available"
+        ],
+        [
+          "clean_dispose_reset",
+          "complete",
+          "reset_confirmed"
+        ]
+      ],
+      "obligations": "Support continuity, rescue transfer or lift and safe reclosure unknown"
+    },
+    "scenarios": {
+      "help=False,service=False": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "configure_seat",
+            "support_loss",
+            "hold"
+          ]
+        ]
+      },
+      "help=False,service=True": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "configure_seat",
+            "support_loss",
+            "hold"
+          ]
+        ]
+      },
+      "help=True,service=False": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "configure_seat",
+            "support_loss",
+            "hold",
+            "assisted_recovery",
+            "restore_seat",
+            "wash_dry_redress",
+            "daily_seating"
+          ]
+        ]
+      },
+      "help=True,service=True": {
+        "completion_path": [
+          "configure_seat",
+          "support_loss",
+          "hold",
+          "assisted_recovery",
+          "restore_seat",
+          "wash_dry_redress",
+          "daily_seating",
+          "clean_dispose_reset",
+          "complete"
+        ],
+        "blocked_paths": []
+      }
+    }
+  },
+  "C": {
+    "graph": {
+      "start": "prepare_collection",
+      "goal": "complete",
+      "edges": [
+        [
+          "prepare_collection",
+          "service_unavailable",
+          "fault"
+        ],
+        [
+          "service_unavailable",
+          "hold",
+          "stop_and_alert"
+        ],
+        [
+          "hold",
+          "assisted_recovery",
+          "responder_available"
+        ],
+        [
+          "assisted_recovery",
+          "seal_and_service",
+          "service_and_recovery_confirmed"
+        ],
+        [
+          "seal_and_service",
+          "wash_dry_redress",
+          "support_confirmed"
+        ],
+        [
+          "wash_dry_redress",
+          "daily_seating",
+          "return_confirmed"
+        ],
+        [
+          "daily_seating",
+          "clean_dispose_reset",
+          "service_available"
+        ],
+        [
+          "clean_dispose_reset",
+          "complete",
+          "reset_confirmed"
+        ],
+        [
+          "assisted_recovery",
+          "service_hold",
+          "service_missing"
+        ],
+        [
+          "service_hold",
+          "seal_and_service",
+          "service_available"
+        ]
+      ],
+      "obligations": "Containment during hold, access to alternate service and reset unknown"
+    },
+    "scenarios": {
+      "help=False,service=False": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "prepare_collection",
+            "service_unavailable",
+            "hold"
+          ]
+        ]
+      },
+      "help=False,service=True": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "prepare_collection",
+            "service_unavailable",
+            "hold"
+          ]
+        ]
+      },
+      "help=True,service=False": {
+        "completion_path": null,
+        "blocked_paths": [
+          [
+            "prepare_collection",
+            "service_unavailable",
+            "hold",
+            "assisted_recovery",
+            "service_hold"
+          ]
+        ]
+      },
+      "help=True,service=True": {
+        "completion_path": [
+          "prepare_collection",
+          "service_unavailable",
+          "hold",
+          "assisted_recovery",
+          "seal_and_service",
+          "wash_dry_redress",
+          "daily_seating",
+          "clean_dispose_reset",
+          "complete"
+        ],
+        "blocked_paths": []
+      }
+    }
+  }
+}
