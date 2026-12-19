@@ -1,0 +1,14 @@
+# E01-02 independent Ribeiro method
+
+Base: 36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2.
+The owner-defined grid is frozen before execution. Each fixture has 625 cases in ascending (c,r,a,L) order, each coordinate 0, 1/4, 1/2, 3/4, 1. D = 10 mm external (A/B), D = 2 mm internal (C). No random seeds or tuning. These are synthetic normalized time and clearance loss parameters. Contact means gap <= 0.
+
+Hypothesis to challenge: strict positive endpoint gaps at u=0 and u=1 imply strict positive clearance until u=1+L. A single endpoint acceptance with continuous minimum <=0 falsifies this. A secondary hypothesis is that finer samples suffice to certify clearance; a missed contact at any resolution defeats that rule at that resolution.
+
+For each n = 4,7,16,64, sample u=i/n and u=1+Li/n for i=0,...,n, including both boundaries and retaining duplicate boundary samples. Compute exact rational values and native binary64 values using the original expressions. Compare sample classifications to an independent continuous oracle obtained by completing the square on the sweep and monotonicity after it. Classify first contact on the sweep if its minimum is nonpositive, otherwise after the sweep if the stopping minimum is nonpositive. Preserve first lexicographic witnesses and minima in normalized and physical units.
+
+The sweep polynomial has curvature 8a. On a cell [x,y], its chord exceeds the true gap by 4a(u-x)(y-u), at most a/n². The stopping segment is linear and has zero interpolation error. Therefore min(sweep sample minimum - a/n², stopping sample minimum) <= continuous minimum <= min(all samples). With exact fractions, strict positive lower bound certifies clearance; a nonpositive upper bound certifies contact; otherwise the result remains unresolved and authorization is refused. This enclosure applies under the given equation and parameter bounds. It requires no assumption that a finer grid actually samples an isolated tangency. Binary64 is a diagnostic, never the certificate.
+
+Report confusion counts, enclosure outcomes, maximum sample overestimate, first witnesses and every per-case binary64 sign mismatch (aggregated by case, with first mismatching sample). Preserve numerical uncertainty separately from equation error. Test the containment inequalities on the entire grid and verify normalized sign invariance for both positive D. E00 must reproduce byte-for-byte before this experiment; the coordination test suite must pass. A clean replay must reproduce the result byte-for-byte.
+
+Local single logical CPU, no GPU, no external computation or spend. Allocation 1440 aggregate CPU seconds including retries. Run bounded processes and stop on failed regressions. Python 3.12.3, Node 20.19.6. Scheduler supplies measured resource metadata and tested commit.

@@ -1,0 +1,46 @@
+{
+  "adjacent_tangency_probe": [
+    {
+      "exact": "1/81129638414606681695789005144064",
+      "exact_positive": true,
+      "original": 1.1102230246251565e-16,
+      "original_positive": true,
+      "squared": 1.232595164407831e-32,
+      "u_hex": "0x1.fffffffffffffp-2"
+    },
+    {
+      "exact": "0",
+      "exact_positive": false,
+      "original": 0.0,
+      "original_positive": false,
+      "squared": 0.0,
+      "u_hex": "0x1.0000000000000p-1"
+    },
+    {
+      "exact": "1/20282409603651670423947251286016",
+      "exact_positive": true,
+      "original": 0.0,
+      "original_positive": false,
+      "squared": 4.930380657631324e-32,
+      "u_hex": "0x1.0000000000001p-1"
+    }
+  ],
+  "expanded_grid_disagreements": {
+    "4": {
+      "count": 0,
+      "first": null
+    },
+    "7": {
+      "count": 0,
+      "first": null
+    },
+    "16": {
+      "count": 0,
+      "first": null
+    },
+    "64": {
+      "count": 0,
+      "first": null
+    }
+  }
+}

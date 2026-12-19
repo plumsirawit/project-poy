@@ -1,0 +1,601 @@
+{
+  "fixtures": [
+    {
+      "D_mm": 10,
+      "cases": 625,
+      "endpoint": {
+        "correct_accept": 115,
+        "correct_refuse": 375,
+        "false_accept": 135
+      },
+      "endpoint_false_accept_phases": {
+        "after_sweep": 20,
+        "sweep": 115
+      },
+      "first_endpoint_false_accept": {
+        "after_sweep": {
+          "c_r_a_L": [
+            "0",
+            "1/2",
+            "0",
+            "1"
+          ],
+          "continuous_min": {
+            "mm": "0",
+            "normalized": "0"
+          },
+          "endpoint_gaps": [
+            {
+              "mm": "10",
+              "normalized": "1"
+            },
+            {
+              "mm": "5",
+              "normalized": "1/2"
+            }
+          ],
+          "first_contact_phase": "after_sweep",
+          "stop_min": {
+            "mm": "0",
+            "normalized": "0"
+          },
+          "stop_min_u": "2",
+          "sweep_min": {
+            "mm": "5",
+            "normalized": "1/2"
+          },
+          "sweep_min_u": "1"
+        },
+        "sweep": {
+          "c_r_a_L": [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "continuous_min": {
+            "mm": "0",
+            "normalized": "0"
+          },
+          "endpoint_gaps": [
+            {
+              "mm": "10",
+              "normalized": "1"
+            },
+            {
+              "mm": "10",
+              "normalized": "1"
+            }
+          ],
+          "first_contact_phase": "sweep",
+          "stop_min": {
+            "mm": "10",
+            "normalized": "1"
+          },
+          "stop_min_u": "1",
+          "sweep_min": {
+            "mm": "0",
+            "normalized": "0"
+          },
+          "sweep_min_u": "1/2"
+        }
+      },
+      "subdivisions": {
+        "4": {
+          "binary64_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "enclosure": {
+            "certified_clear": 115,
+            "certified_contact": 510
+          },
+          "exact_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "first_sample_false_accept": null,
+          "first_unresolved": null,
+          "float_decision_disagreements": [],
+          "float_mismatches": [],
+          "max_overestimate": {
+            "mm": "5/8",
+            "normalized": "1/16"
+          },
+          "sample_false_accept_phases": {}
+        },
+        "7": {
+          "binary64_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 490,
+            "false_accept": 20
+          },
+          "enclosure": {
+            "certified_clear": 115,
+            "certified_contact": 490,
+            "unresolved_contact": 20
+          },
+          "exact_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 490,
+            "false_accept": 20
+          },
+          "first_sample_false_accept": {
+            "c_r_a_L": [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            "continuous_min": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "enclosure_lower": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "endpoint_gaps": [
+              {
+                "mm": "10",
+                "normalized": "1"
+              },
+              {
+                "mm": "10",
+                "normalized": "1"
+              }
+            ],
+            "first_contact_phase": "sweep",
+            "sample_min": {
+              "mm": "10/49",
+              "normalized": "1/49"
+            },
+            "stop_min": {
+              "mm": "10",
+              "normalized": "1"
+            },
+            "stop_min_u": "1",
+            "sweep_min": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "sweep_min_u": "1/2"
+          },
+          "first_unresolved": {
+            "c_r_a_L": [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            "continuous_min": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "enclosure_lower": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "endpoint_gaps": [
+              {
+                "mm": "10",
+                "normalized": "1"
+              },
+              {
+                "mm": "10",
+                "normalized": "1"
+              }
+            ],
+            "first_contact_phase": "sweep",
+            "sample_min": {
+              "mm": "10/49",
+              "normalized": "1/49"
+            },
+            "stop_min": {
+              "mm": "10",
+              "normalized": "1"
+            },
+            "stop_min_u": "1",
+            "sweep_min": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "sweep_min_u": "1/2"
+          },
+          "float_decision_disagreements": [],
+          "float_mismatches": [],
+          "max_overestimate": {
+            "mm": "10/49",
+            "normalized": "1/49"
+          },
+          "sample_false_accept_phases": {
+            "sweep": 20
+          }
+        },
+        "16": {
+          "binary64_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "enclosure": {
+            "certified_clear": 115,
+            "certified_contact": 510
+          },
+          "exact_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "first_sample_false_accept": null,
+          "first_unresolved": null,
+          "float_decision_disagreements": [],
+          "float_mismatches": [],
+          "max_overestimate": {
+            "mm": "5/128",
+            "normalized": "1/256"
+          },
+          "sample_false_accept_phases": {}
+        },
+        "64": {
+          "binary64_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "enclosure": {
+            "certified_clear": 115,
+            "certified_contact": 510
+          },
+          "exact_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "first_sample_false_accept": null,
+          "first_unresolved": null,
+          "float_decision_disagreements": [],
+          "float_mismatches": [],
+          "max_overestimate": {
+            "mm": "5/6144",
+            "normalized": "1/12288"
+          },
+          "sample_false_accept_phases": {}
+        }
+      },
+      "truth": {
+        "after_sweep": 20,
+        "clear": 115,
+        "sweep": 490
+      },
+      "worst": {
+        "c_r_a_L": [
+          "1",
+          "1",
+          "0",
+          "1"
+        ],
+        "continuous_min": {
+          "mm": "-20",
+          "normalized": "-2"
+        },
+        "endpoint_gaps": [
+          {
+            "mm": "0",
+            "normalized": "0"
+          },
+          {
+            "mm": "-10",
+            "normalized": "-1"
+          }
+        ],
+        "first_contact_phase": "sweep",
+        "stop_min": {
+          "mm": "-20",
+          "normalized": "-2"
+        },
+        "stop_min_u": "2",
+        "sweep_min": {
+          "mm": "-10",
+          "normalized": "-1"
+        },
+        "sweep_min_u": "1"
+      }
+    },
+    {
+      "D_mm": 2,
+      "cases": 625,
+      "endpoint": {
+        "correct_accept": 115,
+        "correct_refuse": 375,
+        "false_accept": 135
+      },
+      "endpoint_false_accept_phases": {
+        "after_sweep": 20,
+        "sweep": 115
+      },
+      "first_endpoint_false_accept": {
+        "after_sweep": {
+          "c_r_a_L": [
+            "0",
+            "1/2",
+            "0",
+            "1"
+          ],
+          "continuous_min": {
+            "mm": "0",
+            "normalized": "0"
+          },
+          "endpoint_gaps": [
+            {
+              "mm": "2",
+              "normalized": "1"
+            },
+            {
+              "mm": "1",
+              "normalized": "1/2"
+            }
+          ],
+          "first_contact_phase": "after_sweep",
+          "stop_min": {
+            "mm": "0",
+            "normalized": "0"
+          },
+          "stop_min_u": "2",
+          "sweep_min": {
+            "mm": "1",
+            "normalized": "1/2"
+          },
+          "sweep_min_u": "1"
+        },
+        "sweep": {
+          "c_r_a_L": [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          "continuous_min": {
+            "mm": "0",
+            "normalized": "0"
+          },
+          "endpoint_gaps": [
+            {
+              "mm": "2",
+              "normalized": "1"
+            },
+            {
+              "mm": "2",
+              "normalized": "1"
+            }
+          ],
+          "first_contact_phase": "sweep",
+          "stop_min": {
+            "mm": "2",
+            "normalized": "1"
+          },
+          "stop_min_u": "1",
+          "sweep_min": {
+            "mm": "0",
+            "normalized": "0"
+          },
+          "sweep_min_u": "1/2"
+        }
+      },
+      "subdivisions": {
+        "4": {
+          "binary64_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "enclosure": {
+            "certified_clear": 115,
+            "certified_contact": 510
+          },
+          "exact_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "first_sample_false_accept": null,
+          "first_unresolved": null,
+          "float_decision_disagreements": [],
+          "float_mismatches": [],
+          "max_overestimate": {
+            "mm": "1/8",
+            "normalized": "1/16"
+          },
+          "sample_false_accept_phases": {}
+        },
+        "7": {
+          "binary64_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 490,
+            "false_accept": 20
+          },
+          "enclosure": {
+            "certified_clear": 115,
+            "certified_contact": 490,
+            "unresolved_contact": 20
+          },
+          "exact_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 490,
+            "false_accept": 20
+          },
+          "first_sample_false_accept": {
+            "c_r_a_L": [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            "continuous_min": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "enclosure_lower": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "endpoint_gaps": [
+              {
+                "mm": "2",
+                "normalized": "1"
+              },
+              {
+                "mm": "2",
+                "normalized": "1"
+              }
+            ],
+            "first_contact_phase": "sweep",
+            "sample_min": {
+              "mm": "2/49",
+              "normalized": "1/49"
+            },
+            "stop_min": {
+              "mm": "2",
+              "normalized": "1"
+            },
+            "stop_min_u": "1",
+            "sweep_min": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "sweep_min_u": "1/2"
+          },
+          "first_unresolved": {
+            "c_r_a_L": [
+              "0",
+              "0",
+              "1",
+              "0"
+            ],
+            "continuous_min": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "enclosure_lower": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "endpoint_gaps": [
+              {
+                "mm": "2",
+                "normalized": "1"
+              },
+              {
+                "mm": "2",
+                "normalized": "1"
+              }
+            ],
+            "first_contact_phase": "sweep",
+            "sample_min": {
+              "mm": "2/49",
+              "normalized": "1/49"
+            },
+            "stop_min": {
+              "mm": "2",
+              "normalized": "1"
+            },
+            "stop_min_u": "1",
+            "sweep_min": {
+              "mm": "0",
+              "normalized": "0"
+            },
+            "sweep_min_u": "1/2"
+          },
+          "float_decision_disagreements": [],
+          "float_mismatches": [],
+          "max_overestimate": {
+            "mm": "2/49",
+            "normalized": "1/49"
+          },
+          "sample_false_accept_phases": {
+            "sweep": 20
+          }
+        },
+        "16": {
+          "binary64_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "enclosure": {
+            "certified_clear": 115,
+            "certified_contact": 510
+          },
+          "exact_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "first_sample_false_accept": null,
+          "first_unresolved": null,
+          "float_decision_disagreements": [],
+          "float_mismatches": [],
+          "max_overestimate": {
+            "mm": "1/128",
+            "normalized": "1/256"
+          },
+          "sample_false_accept_phases": {}
+        },
+        "64": {
+          "binary64_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "enclosure": {
+            "certified_clear": 115,
+            "certified_contact": 510
+          },
+          "exact_sample": {
+            "correct_accept": 115,
+            "correct_refuse": 510
+          },
+          "first_sample_false_accept": null,
+          "first_unresolved": null,
+          "float_decision_disagreements": [],
+          "float_mismatches": [],
+          "max_overestimate": {
+            "mm": "1/6144",
+            "normalized": "1/12288"
+          },
+          "sample_false_accept_phases": {}
+        }
+      },
+      "truth": {
+        "after_sweep": 20,
+        "clear": 115,
+        "sweep": 490
+      },
+      "worst": {
+        "c_r_a_L": [
+          "1",
+          "1",
+          "0",
+          "1"
+        ],
+        "continuous_min": {
+          "mm": "-4",
+          "normalized": "-2"
+        },
+        "endpoint_gaps": [
+          {
+            "mm": "0",
+            "normalized": "0"
+          },
+          {
+            "mm": "-2",
+            "normalized": "-1"
+          }
+        ],
+        "first_contact_phase": "sweep",
+        "stop_min": {
+          "mm": "-4",
+          "normalized": "-2"
+        },
+        "stop_min_u": "2",
+        "sweep_min": {
+          "mm": "-2",
+          "normalized": "-1"
+        },
+        "sweep_min_u": "1"
+      }
+    }
+  ],
+  "scope": "synthetic only"
+}
