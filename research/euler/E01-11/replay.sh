@@ -14,5 +14,5 @@ python3 --version
 node pilot.js > "$out/e00.json"
 cmp results.json "$out/e00.json"
 python3 -m unittest discover -s coordination -v
-python3 research/euler/backup.py "$out/rows.txt" > "$out/backup.json"
+python3 research/euler/E01-11/backup.py "$out/rows.txt" > "$out/backup.json"
 sha256sum "$out/rows.txt" "$out/backup.json"
