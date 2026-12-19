@@ -1,0 +1,3380 @@
+{
+  "obligations": {
+    "A_daily": [
+      "transfer support",
+      "return transfer to daily seat",
+      "commode reset"
+    ],
+    "A_commode": [
+      "commode support",
+      "daily seating suitability or transfer",
+      "commode reset"
+    ],
+    "B_jam": [
+      "support during jam",
+      "restore daily seat configuration",
+      "dock reset"
+    ],
+    "C_full": [
+      "support and containment",
+      "restore daily seating",
+      "collection service/reset"
+    ]
+  },
+  "cases": 108,
+  "suppressed": {
+    "any_ack": 32,
+    "current_id": 24,
+    "confirmed_arrival": 0
+  },
+  "rows": [
+    {
+      "route": "A_daily",
+      "rule": "any_ack",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "any_ack",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "any_ack",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "any_ack",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "any_ack",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "any_ack",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "any_ack",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "any_ack",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "any_ack",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "current_id",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "current_id",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "current_id",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "current_id",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "current_id",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "current_id",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "current_id",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "current_id",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "current_id",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          true
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          true
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          true
+        ],
+        [
+          2,
+          true,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_daily",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "any_ack",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "any_ack",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "any_ack",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "any_ack",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "any_ack",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "any_ack",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "any_ack",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "any_ack",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "any_ack",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "current_id",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "current_id",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "current_id",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "current_id",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "current_id",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "current_id",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "current_id",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "current_id",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "current_id",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          true
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          true
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          true
+        ],
+        [
+          2,
+          true,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "A_commode",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "any_ack",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "any_ack",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "any_ack",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "any_ack",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "any_ack",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "any_ack",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "any_ack",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "any_ack",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "any_ack",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "current_id",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "current_id",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "current_id",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "current_id",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "current_id",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "current_id",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "current_id",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "current_id",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "current_id",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          true
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          true
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          true
+        ],
+        [
+          2,
+          true,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "B_jam",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "any_ack",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "any_ack",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "any_ack",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "any_ack",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "any_ack",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "any_ack",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "any_ack",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "any_ack",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "any_ack",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "current_id",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          true,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "current_id",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "current_id",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "current_id",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "current_id",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "current_id",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "current_id",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          false,
+          false,
+          true
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "current_id",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          false,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": false,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "current_id",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          true
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "confirmed_arrival",
+      "old": 1,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          true,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          true
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "confirmed_arrival",
+      "old": 2,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          true,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": 1,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          true
+        ],
+        [
+          2,
+          true,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": 2,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          true
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    },
+    {
+      "route": "C_full",
+      "rule": "confirmed_arrival",
+      "old": null,
+      "current": null,
+      "states": [
+        [
+          0,
+          true,
+          false,
+          false
+        ],
+        [
+          1,
+          true,
+          false,
+          false
+        ],
+        [
+          2,
+          true,
+          false,
+          false
+        ]
+      ],
+      "escalation_emitted": true,
+      "responder_arrived": false,
+      "support_verified": false,
+      "daily_seating_restored": false,
+      "reset_complete": false
+    }
+  ]
+}

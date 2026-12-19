@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batch": "E01-05",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "46d1a0e28a136ece1affec104eca175d009650e2935c8d6d39825f50c917f9b7",
+  "utc": "2026-12-18T07:41:12Z",
+  "status": "counterexample",
+  "coverage": ["A", "B", "C", "shared"],
+  "cpu_seconds": 68,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Pose-dependent clearance loss lowers the first stop-contact threshold despite agreement on coarse sampled verdicts.",
+  "method": "Exact rational two-wall numerator polynomials, Sturm roots including tangencies, monotone threshold bisection and finite-state enumeration of nine independently timed acknowledgment pairs per route and rule.",
+  "observation": "16 of 54 paths retain strict continuous sweep and final clearance. All 32 thresholds bracketed to width 1/8192; all 16 paired shifts have positive lower bounds. Any acknowledgment suppresses 32/36 escalations, current ID 24/36, confirmed arrival 0/36. E00 byte match and ten tests pass.",
+  "evidence": "research/euler/thresholds.json SHA-256 65d08edbd583df319ab8a00e5244cab9985a90280c6a8ae53909f0bf0bf687b3; recovery.json a589dced218d893d25b81e9b05fee6cd06fb8eaed8355194bf9f9646bd4d2f13. Slurm 25242408, 8 allocated seconds, 2.102 measured CPU; reported 68 CPU seconds conservatively includes 60-second validation cap.",
+  "reproduce": "Submit research/euler/replay.sh via one CPU Slurm with an existing private output directory. Compare E00 and evidence checksums. Node 22.4.0, Python 3.10.12; deterministic exact arithmetic.",
+  "counterevidence": "(-1/8,0,0,1/2) shifts threshold from (194/8192,195/8192] to (172/8192,173/8192]. Old tick 1/current never suppresses any-ack escalation; old never/current tick 2 suppresses both acknowledgment rules despite nobody arriving.",
+  "uncertainty": "No unknown threshold in the synthetic grid. Physical geometry, loss, support, seating and reset remain unresolved. Escalation does not establish responder arrival. No architecture ranking or empirical risk estimate.",
+  "opinion": "Reject coarse sampled agreement as evidence of alpha insensitivity and reject acknowledgment alone as a basis for canceling escalation in this model. A/B/C remain unranked.",
+  "decision_requested": "Independently verify threshold brackets and paired shift certificates, and assess a recovery model that preserves assistance escalation and separate support, seating and reset obligations."
+}
