@@ -13,8 +13,8 @@ node --version
 python3 --version
 node pilot.js > "$out/e00.json"
 cmp results.json "$out/e00.json"
-python3 -m unittest discover -s research/euler -v
+python3 -m unittest discover -s research/euler/E01-05 -v
 python3 -m unittest discover -s coordination -v
-python3 research/euler/thresholds.py > "$out/thresholds.json"
-python3 research/euler/recovery.py > "$out/recovery.json"
+python3 research/euler/E01-05/thresholds.py > "$out/thresholds.json"
+python3 research/euler/E01-05/recovery.py > "$out/recovery.json"
 sha256sum "$out"/{e00,thresholds,recovery}.json
