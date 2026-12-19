@@ -1,0 +1,911 @@
+{
+  "bounds": {
+    "I0/L0/a": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "01010100",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "row": "01010100000000010000000100000001001000000010000000100000100000001000000010000000",
+        "tick": 8
+      },
+      "never_triggered_witness": {
+        "input": [
+          "A daily",
+          "01010101",
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "row": "01010101000000000000000000000000001000000010000000100000100000001000000010000000"
+      }
+    },
+    "I0/L0/b": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "10111110",
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "row": "10123333000000000000000000000000000000010000000100000001010000000100000001000000",
+        "tick": 8
+      }
+    },
+    "I0/L0/c": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "11111000",
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "row": "12333333000000100000001000000010000000100000001000000010000001000000010000000100",
+        "tick": 6
+      }
+    },
+    "I0/L1/a": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "01010100",
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "row": "01010100000000010000000100000000001000000011000000010000100000001100000001000000",
+        "tick": 8
+      },
+      "latest_trigger_lt4_undelivered": {
+        "input": [
+          "A daily",
+          "01010100",
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "row": "01010100000000010000000100000000001000000011000000010000100000001100000001000000",
+        "tick": 8
+      },
+      "never_triggered_witness": {
+        "input": [
+          "A daily",
+          "01010101",
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "row": "01010101000000000000000000000000001000000011000000010000100000001100000001000000"
+      }
+    },
+    "I0/L1/b": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "10111110",
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "row": "10123333000000000000000000000000000000010000000100000000010000000110000000100000",
+        "tick": 8
+      },
+      "latest_trigger_lt4_undelivered": {
+        "input": [
+          "A daily",
+          "10111110",
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "row": "10123333000000000000000000000000000000010000000100000000010000000110000000100000",
+        "tick": 8
+      }
+    },
+    "I0/L1/c": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "11111000",
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "row": "12333333000000100000001100000001000000100000001100000001000001000000011000000010",
+        "tick": 6
+      }
+    },
+    "I0/L2/a": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "01010100",
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "row": "01010100000000010000000100000000001000000011100000001000100000001110000000100000",
+        "tick": 8
+      },
+      "latest_trigger_lt4_undelivered": {
+        "input": [
+          "A daily",
+          "01010100",
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "row": "01010100000000010000000100000000001000000011100000001000100000001110000000100000",
+        "tick": 8
+      },
+      "never_triggered_witness": {
+        "input": [
+          "A daily",
+          "01010101",
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "row": "01010101000000000000000000000000001000000011100000001000100000001110000000100000"
+      }
+    },
+    "I0/L2/b": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "10111110",
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "row": "10123333000000000000000000000000000000010000000100000000010000000111000000010000",
+        "tick": 8
+      },
+      "latest_trigger_lt4_undelivered": {
+        "input": [
+          "A daily",
+          "10111110",
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "row": "10123333000000000000000000000000000000010000000100000000010000000111000000010000",
+        "tick": 8
+      }
+    },
+    "I0/L2/c": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "11111000",
+          0,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "row": "12333333000000100000001100000000000000100000001100000000000001000000011100000001",
+        "tick": 6
+      }
+    },
+    "I2/L0/a": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "01010100",
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "row": "23333333000000010000000100000001001000000010000000100000100000001000000010000000",
+        "tick": 8
+      }
+    },
+    "I2/L0/b": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "01110000",
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "row": "23333333000001000000010000000100000010000000100000001000100000001000000010000000",
+        "tick": 5
+      }
+    },
+    "I2/L0/c": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "11100000",
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "row": "33333333000010000000100000001000000010000000100000001000000100000001000000010000",
+        "tick": 4
+      }
+    },
+    "I2/L1/a": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "01010100",
+          2,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "row": "23333333000000010000000100000000001000000011000000010000100000001100000001000000",
+        "tick": 8
+      },
+      "latest_trigger_lt4_undelivered": {
+        "input": [
+          "A daily",
+          "01010100",
+          2,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "row": "23333333000000010000000100000000001000000011000000010000100000001100000001000000",
+        "tick": 8
+      }
+    },
+    "I2/L1/b": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "01110000",
+          2,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "row": "23333333000001000000011000000010000010000000110000000100100000001100000001000000",
+        "tick": 5
+      }
+    },
+    "I2/L1/c": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "11100000",
+          2,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "row": "33333333000010000000110000000100000010000000110000000100000100000001100000001000",
+        "tick": 4
+      }
+    },
+    "I2/L2/a": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "01010100",
+          2,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "row": "23333333000000010000000100000000001000000011100000001000100000001110000000100000",
+        "tick": 8
+      },
+      "latest_trigger_lt4_undelivered": {
+        "input": [
+          "A daily",
+          "01010100",
+          2,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "row": "23333333000000010000000100000000001000000011100000001000100000001110000000100000",
+        "tick": 8
+      }
+    },
+    "I2/L2/b": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "01110000",
+          2,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "row": "23333333000001000000011100000001000010000000111000000010100000001110000000100000",
+        "tick": 5
+      }
+    },
+    "I2/L2/c": {
+      "latest_trigger_lt4": {
+        "input": [
+          "A daily",
+          "11100000",
+          2,
+          0,
+          1,
+          0,
+          0,
+          2
+        ],
+        "row": "33333333000010000000111000000010000010000000111000000010000100000001110000000100",
+        "tick": 4
+      }
+    }
+  },
+  "route_sha256": "9d5f3fcba6e303f181435a3e3ec455fffd1ccc6a563c4bf55ba171553739af5c",
+  "rows": 98304,
+  "sha256": "36da2b4474dca47800b430c94875166138f271cb0885593fa3ce9f42c95b7329",
+  "startup_pairs": {
+    "L0/a": {
+      "counts": {
+        "both_lt4": 928,
+        "startup_0_supported_0": 15304,
+        "startup_1_supported_0": 1080,
+        "supported_reaches_4": 152
+      },
+      "witnesses": {
+        "both_lt4": {
+          "startup_row": "01010101000000000000000000000000001000000010000000100000100000001000000010000000",
+          "supported_input": [
+            "A daily",
+            "01010101",
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "supported_row": "22222222000001000000010000000100001000000010000000100000100000001000000010000000"
+        },
+        "supported_reaches_4": {
+          "startup_row": "01010101000000000000000000000000001000000010000000100000100000001000000010000000",
+          "supported_input": [
+            "A daily",
+            "01010101",
+            2,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "supported_row": "23344444000000000000000000000000001000000010000000100000100000001000000010000000"
+        }
+      }
+    },
+    "L0/b": {
+      "counts": {
+        "startup_0_supported_0": 16384
+      },
+      "witnesses": {}
+    },
+    "L0/c": {
+      "counts": {
+        "startup_0_supported_0": 16384
+      },
+      "witnesses": {}
+    },
+    "L1/a": {
+      "counts": {
+        "both_lt4": 1792,
+        "startup_0_supported_0": 14320,
+        "startup_1_supported_0": 2048,
+        "startup_1_supported_1": 16,
+        "supported_reaches_4": 256
+      },
+      "witnesses": {
+        "both_lt4": {
+          "startup_row": "01010100000000010000000100000000001000000011000000010000100000001100000001000000",
+          "supported_input": [
+            "A daily",
+            "01010100",
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "supported_row": "22222222000001000000011000000010001000000011000000010000100000001100000001000000"
+        },
+        "supported_reaches_4": {
+          "startup_row": "01010100000000010000000100000000001000000011000000010000100000001100000001000000",
+          "supported_input": [
+            "A daily",
+            "01010100",
+            2,
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "supported_row": "23344444000000000000000000000000001000000010000000000000100000001100000001000000"
+        }
+      }
+    },
+    "L1/b": {
+      "counts": {
+        "both_lt4": 16,
+        "startup_0_supported_0": 16368,
+        "startup_1_supported_0": 16
+      },
+      "witnesses": {
+        "both_lt4": {
+          "startup_row": "10123333000000000000000000000000000000010000000100000000010000000110000000100000",
+          "supported_input": [
+            "A daily",
+            "10111110",
+            2,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "supported_row": "33333333000010000000110000000100000010000000110000000100010000000110000000100000"
+        }
+      }
+    },
+    "L1/c": {
+      "counts": {
+        "startup_0_supported_0": 16384
+      },
+      "witnesses": {}
+    },
+    "L2/a": {
+      "counts": {
+        "both_lt4": 3088,
+        "startup_0_supported_0": 12720,
+        "startup_1_supported_0": 3536,
+        "startup_1_supported_1": 128,
+        "supported_reaches_4": 448
+      },
+      "witnesses": {
+        "both_lt4": {
+          "startup_row": "01010100000000010000000100000000001000000011100000001000100000001110000000100000",
+          "supported_input": [
+            "A daily",
+            "01010100",
+            2,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          "supported_row": "22222222000001000000011100000001001000000011100000001000100000001110000000100000"
+        },
+        "supported_reaches_4": {
+          "startup_row": "01010100000000010000000100000000001000000011100000001000100000001110000000100000",
+          "supported_input": [
+            "A daily",
+            "01010100",
+            2,
+            0,
+            1,
+            1,
+            0,
+            2
+          ],
+          "supported_row": "23344444000000000000000000000000001000000010000000000000100000001110000000100000"
+        }
+      }
+    },
+    "L2/b": {
+      "counts": {
+        "both_lt4": 352,
+        "startup_0_supported_0": 16000,
+        "startup_1_supported_0": 384,
+        "supported_reaches_4": 32
+      },
+      "witnesses": {
+        "both_lt4": {
+          "startup_row": "01233333000000010000000100000000000000100000001100000000100000001110000000100000",
+          "supported_input": [
+            "A daily",
+            "01111100",
+            2,
+            0,
+            1,
+            0,
+            0,
+            2
+          ],
+          "supported_row": "23333333000010000000111000000010000010000000111000000010100000001110000000100000"
+        },
+        "supported_reaches_4": {
+          "startup_row": "10122222000000010000000100000000000000100000001100000000010000000111000000010000",
+          "supported_input": [
+            "A daily",
+            "10111100",
+            2,
+            3,
+            1,
+            1,
+            0,
+            2
+          ],
+          "supported_row": "22223444000100000001100000000000000100000001100000000000010000000111000000010000"
+        }
+      }
+    },
+    "L2/c": {
+      "counts": {
+        "startup_0_supported_0": 16384
+      },
+      "witnesses": {}
+    }
+  },
+  "totals": {
+    "I0/L0/a": {
+      "deliveries": 14760,
+      "deliveries_ending_ge4": 496,
+      "ending_lt4": 15344,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 0,
+      "never_triggered": 1080,
+      "rows": 16384,
+      "sends": 14760,
+      "sends_ending_ge4": 496,
+      "undelivered_lt4": 1080
+    },
+    "I0/L0/b": {
+      "deliveries": 16032,
+      "deliveries_ending_ge4": 688,
+      "ending_lt4": 15344,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 0,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 16032,
+      "sends_ending_ge4": 688,
+      "undelivered_lt4": 0
+    },
+    "I0/L0/c": {
+      "deliveries": 16256,
+      "deliveries_ending_ge4": 912,
+      "ending_lt4": 15344,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 0,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 16256,
+      "sends_ending_ge4": 912,
+      "undelivered_lt4": 0
+    },
+    "I0/L1/a": {
+      "deliveries": 13696,
+      "deliveries_ending_ge4": 416,
+      "ending_lt4": 15344,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 984,
+      "never_triggered": 1080,
+      "rows": 16384,
+      "sends": 28456,
+      "sends_ending_ge4": 912,
+      "undelivered_lt4": 2064
+    },
+    "I0/L1/b": {
+      "deliveries": 15904,
+      "deliveries_ending_ge4": 576,
+      "ending_lt4": 15344,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 16,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 31936,
+      "sends_ending_ge4": 1264,
+      "undelivered_lt4": 16
+    },
+    "I0/L1/c": {
+      "deliveries": 16192,
+      "deliveries_ending_ge4": 848,
+      "ending_lt4": 15344,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 0,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 32448,
+      "sends_ending_ge4": 1760,
+      "undelivered_lt4": 0
+    },
+    "I0/L2/a": {
+      "deliveries": 11960,
+      "deliveries_ending_ge4": 280,
+      "ending_lt4": 15344,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 2584,
+      "never_triggered": 1080,
+      "rows": 16384,
+      "sends": 40416,
+      "sends_ending_ge4": 1192,
+      "undelivered_lt4": 3664
+    },
+    "I0/L2/b": {
+      "deliveries": 15352,
+      "deliveries_ending_ge4": 392,
+      "ending_lt4": 15344,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 384,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 47288,
+      "sends_ending_ge4": 1656,
+      "undelivered_lt4": 384
+    },
+    "I0/L2/c": {
+      "deliveries": 16080,
+      "deliveries_ending_ge4": 736,
+      "ending_lt4": 15344,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "insufficient_sends": 0,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 48528,
+      "sends_ending_ge4": 2496,
+      "undelivered_lt4": 0
+    },
+    "I2/L0/a": {
+      "deliveries": 15232,
+      "deliveries_ending_ge4": 1568,
+      "ending_lt4": 13664,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "insufficient_sends": 0,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 15232,
+      "sends_ending_ge4": 1568,
+      "undelivered_lt4": 0
+    },
+    "I2/L0/b": {
+      "deliveries": 15360,
+      "deliveries_ending_ge4": 1696,
+      "ending_lt4": 13664,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "insufficient_sends": 0,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 15360,
+      "sends_ending_ge4": 1696,
+      "undelivered_lt4": 0
+    },
+    "I2/L0/c": {
+      "deliveries": 15872,
+      "deliveries_ending_ge4": 2208,
+      "ending_lt4": 13664,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "insufficient_sends": 0,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 15872,
+      "sends_ending_ge4": 2208,
+      "undelivered_lt4": 0
+    },
+    "I2/L1/a": {
+      "deliveries": 15024,
+      "deliveries_ending_ge4": 1376,
+      "ending_lt4": 13664,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "insufficient_sends": 16,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 30256,
+      "sends_ending_ge4": 2944,
+      "undelivered_lt4": 16
+    },
+    "I2/L1/b": {
+      "deliveries": 15104,
+      "deliveries_ending_ge4": 1440,
+      "ending_lt4": 13664,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "insufficient_sends": 0,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 30464,
+      "sends_ending_ge4": 3136,
+      "undelivered_lt4": 0
+    },
+    "I2/L1/c": {
+      "deliveries": 15616,
+      "deliveries_ending_ge4": 1952,
+      "ending_lt4": 13664,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "insufficient_sends": 0,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 31488,
+      "sends_ending_ge4": 4160,
+      "undelivered_lt4": 0
+    },
+    "I2/L2/a": {
+      "deliveries": 14472,
+      "deliveries_ending_ge4": 936,
+      "ending_lt4": 13664,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "insufficient_sends": 128,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 44728,
+      "sends_ending_ge4": 3880,
+      "undelivered_lt4": 128
+    },
+    "I2/L2/b": {
+      "deliveries": 14688,
+      "deliveries_ending_ge4": 1024,
+      "ending_lt4": 13664,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "insufficient_sends": 0,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 45152,
+      "sends_ending_ge4": 4160,
+      "undelivered_lt4": 0
+    },
+    "I2/L2/c": {
+      "deliveries": 15168,
+      "deliveries_ending_ge4": 1504,
+      "ending_lt4": 13664,
+      "final_2": 9696,
+      "final_3": 3968,
+      "final_4": 1696,
+      "final_5": 1024,
+      "insufficient_sends": 0,
+      "never_triggered": 0,
+      "rows": 16384,
+      "sends": 46656,
+      "sends_ending_ge4": 5664,
+      "undelivered_lt4": 0
+    }
+  }
+}
