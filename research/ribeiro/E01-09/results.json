@@ -1,0 +1,1070 @@
+{
+  "rows": 32768,
+  "sha256": "4113d45f06e4fa310b6199afb11f70dc1334c4d5acef9148846dfd6155a8382b",
+  "tables": [
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 0,
+      "final": 2,
+      "traces": 4112,
+      "triggered": 3504,
+      "sends": 3504,
+      "delivered": 3504,
+      "never_triggered": 608,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 0,
+      "final": 3,
+      "traces": 2104,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 2104,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 0,
+      "final": 4,
+      "traces": 1100,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 1100,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 0,
+      "final": 5,
+      "traces": 876,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 876,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 1,
+      "final": 2,
+      "traces": 4112,
+      "triggered": 3504,
+      "sends": 6672,
+      "delivered": 3168,
+      "never_triggered": 608,
+      "triggered_undelivered": 336
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 1,
+      "final": 3,
+      "traces": 2104,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 2104,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 1,
+      "final": 4,
+      "traces": 1100,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 1100,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 1,
+      "final": 5,
+      "traces": 876,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 876,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "a",
+      "D": 3,
+      "L": 0,
+      "final": 2,
+      "traces": 5584,
+      "triggered": 4400,
+      "sends": 4400,
+      "delivered": 4400,
+      "never_triggered": 1184,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "a",
+      "D": 3,
+      "L": 0,
+      "final": 3,
+      "traces": 1864,
+      "triggered": 1864,
+      "sends": 1864,
+      "delivered": 1864,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "a",
+      "D": 3,
+      "L": 0,
+      "final": 4,
+      "traces": 596,
+      "triggered": 596,
+      "sends": 596,
+      "delivered": 596,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "a",
+      "D": 3,
+      "L": 0,
+      "final": 5,
+      "traces": 148,
+      "triggered": 148,
+      "sends": 148,
+      "delivered": 148,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "a",
+      "D": 3,
+      "L": 1,
+      "final": 2,
+      "traces": 5584,
+      "triggered": 4400,
+      "sends": 8128,
+      "delivered": 3728,
+      "never_triggered": 1184,
+      "triggered_undelivered": 672
+    },
+    {
+      "policy": "a",
+      "D": 3,
+      "L": 1,
+      "final": 3,
+      "traces": 1864,
+      "triggered": 1864,
+      "sends": 2656,
+      "delivered": 792,
+      "never_triggered": 0,
+      "triggered_undelivered": 1072
+    },
+    {
+      "policy": "a",
+      "D": 3,
+      "L": 1,
+      "final": 4,
+      "traces": 596,
+      "triggered": 596,
+      "sends": 796,
+      "delivered": 200,
+      "never_triggered": 0,
+      "triggered_undelivered": 396
+    },
+    {
+      "policy": "a",
+      "D": 3,
+      "L": 1,
+      "final": 5,
+      "traces": 148,
+      "triggered": 148,
+      "sends": 180,
+      "delivered": 32,
+      "never_triggered": 0,
+      "triggered_undelivered": 116
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 0,
+      "final": 2,
+      "traces": 4112,
+      "triggered": 3504,
+      "sends": 3504,
+      "delivered": 3504,
+      "never_triggered": 608,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 0,
+      "final": 3,
+      "traces": 2104,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 2104,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 0,
+      "final": 4,
+      "traces": 1100,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 1100,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 0,
+      "final": 5,
+      "traces": 876,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 876,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 1,
+      "final": 2,
+      "traces": 4112,
+      "triggered": 3504,
+      "sends": 6672,
+      "delivered": 3168,
+      "never_triggered": 608,
+      "triggered_undelivered": 336
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 1,
+      "final": 3,
+      "traces": 2104,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 2104,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 1,
+      "final": 4,
+      "traces": 1100,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 1100,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 1,
+      "final": 5,
+      "traces": 876,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 876,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 3,
+      "L": 0,
+      "final": 2,
+      "traces": 5584,
+      "triggered": 4400,
+      "sends": 4400,
+      "delivered": 4400,
+      "never_triggered": 1184,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 3,
+      "L": 0,
+      "final": 3,
+      "traces": 1864,
+      "triggered": 1864,
+      "sends": 1864,
+      "delivered": 1864,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 3,
+      "L": 0,
+      "final": 4,
+      "traces": 596,
+      "triggered": 596,
+      "sends": 596,
+      "delivered": 596,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 3,
+      "L": 0,
+      "final": 5,
+      "traces": 148,
+      "triggered": 148,
+      "sends": 148,
+      "delivered": 148,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 3,
+      "L": 1,
+      "final": 2,
+      "traces": 5584,
+      "triggered": 4400,
+      "sends": 8128,
+      "delivered": 3728,
+      "never_triggered": 1184,
+      "triggered_undelivered": 672
+    },
+    {
+      "policy": "b",
+      "D": 3,
+      "L": 1,
+      "final": 3,
+      "traces": 1864,
+      "triggered": 1864,
+      "sends": 3728,
+      "delivered": 1864,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 3,
+      "L": 1,
+      "final": 4,
+      "traces": 596,
+      "triggered": 596,
+      "sends": 1192,
+      "delivered": 596,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "b",
+      "D": 3,
+      "L": 1,
+      "final": 5,
+      "traces": 148,
+      "triggered": 148,
+      "sends": 296,
+      "delivered": 148,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 0,
+      "final": 2,
+      "traces": 4112,
+      "triggered": 3504,
+      "sends": 3504,
+      "delivered": 3504,
+      "never_triggered": 608,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 0,
+      "final": 3,
+      "traces": 2104,
+      "triggered": 1304,
+      "sends": 1304,
+      "delivered": 1304,
+      "never_triggered": 800,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 0,
+      "final": 4,
+      "traces": 1100,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 1100,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 0,
+      "final": 5,
+      "traces": 876,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 876,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 1,
+      "final": 2,
+      "traces": 4112,
+      "triggered": 3504,
+      "sends": 6672,
+      "delivered": 3168,
+      "never_triggered": 608,
+      "triggered_undelivered": 336
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 1,
+      "final": 3,
+      "traces": 2104,
+      "triggered": 1304,
+      "sends": 2328,
+      "delivered": 1024,
+      "never_triggered": 800,
+      "triggered_undelivered": 280
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 1,
+      "final": 4,
+      "traces": 1100,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 1100,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 1,
+      "final": 5,
+      "traces": 876,
+      "triggered": 0,
+      "sends": 0,
+      "delivered": 0,
+      "never_triggered": 876,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 3,
+      "L": 0,
+      "final": 2,
+      "traces": 5584,
+      "triggered": 4400,
+      "sends": 4400,
+      "delivered": 4400,
+      "never_triggered": 1184,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 3,
+      "L": 0,
+      "final": 3,
+      "traces": 1864,
+      "triggered": 1864,
+      "sends": 1864,
+      "delivered": 1864,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 3,
+      "L": 0,
+      "final": 4,
+      "traces": 596,
+      "triggered": 596,
+      "sends": 596,
+      "delivered": 596,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 3,
+      "L": 0,
+      "final": 5,
+      "traces": 148,
+      "triggered": 148,
+      "sends": 148,
+      "delivered": 148,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 3,
+      "L": 1,
+      "final": 2,
+      "traces": 5584,
+      "triggered": 4400,
+      "sends": 8128,
+      "delivered": 3728,
+      "never_triggered": 1184,
+      "triggered_undelivered": 672
+    },
+    {
+      "policy": "c",
+      "D": 3,
+      "L": 1,
+      "final": 3,
+      "traces": 1864,
+      "triggered": 1864,
+      "sends": 3728,
+      "delivered": 1864,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 3,
+      "L": 1,
+      "final": 4,
+      "traces": 596,
+      "triggered": 596,
+      "sends": 1192,
+      "delivered": 596,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    },
+    {
+      "policy": "c",
+      "D": 3,
+      "L": 1,
+      "final": 5,
+      "traces": 148,
+      "triggered": 148,
+      "sends": 296,
+      "delivered": 148,
+      "never_triggered": 0,
+      "triggered_undelivered": 0
+    }
+  ],
+  "final3_misses": [
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 0,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 0,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 1,
+      "reason": "never_triggered",
+      "traces": 1976
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 0,
+      "R": 1,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 1,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 1,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 1,
+      "reason": "never_triggered",
+      "traces": 1976
+    },
+    {
+      "policy": "a",
+      "D": 0,
+      "L": 1,
+      "R": 1,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    },
+    {
+      "policy": "a",
+      "D": 3,
+      "L": 1,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "cancelled",
+      "traces": 280
+    },
+    {
+      "policy": "a",
+      "D": 3,
+      "L": 1,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 1,
+      "reason": "cancelled",
+      "traces": 512
+    },
+    {
+      "policy": "a",
+      "D": 3,
+      "L": 1,
+      "R": 1,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "cancelled",
+      "traces": 280
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 0,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 0,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 1,
+      "reason": "never_triggered",
+      "traces": 1976
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 0,
+      "R": 1,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 1,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 1,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 1,
+      "reason": "never_triggered",
+      "traces": 1976
+    },
+    {
+      "policy": "b",
+      "D": 0,
+      "L": 1,
+      "R": 1,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 0,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 0,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 1,
+      "reason": "never_triggered",
+      "traces": 672
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 0,
+      "R": 1,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 1,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 1,
+      "R": 0,
+      "last_tick_trigger": 0,
+      "return_opportunity": 1,
+      "reason": "never_triggered",
+      "traces": 672
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 1,
+      "R": 0,
+      "last_tick_trigger": 1,
+      "return_opportunity": 1,
+      "reason": "cutoff",
+      "traces": 280
+    },
+    {
+      "policy": "c",
+      "D": 0,
+      "L": 1,
+      "R": 1,
+      "last_tick_trigger": 0,
+      "return_opportunity": 0,
+      "reason": "never_triggered",
+      "traces": 64
+    }
+  ],
+  "paired_gains": [
+    {
+      "pair": "a_to_b",
+      "D": 3,
+      "L": 1,
+      "final": 3,
+      "traces": 1072
+    },
+    {
+      "pair": "a_to_b",
+      "D": 3,
+      "L": 1,
+      "final": 4,
+      "traces": 396
+    },
+    {
+      "pair": "a_to_b",
+      "D": 3,
+      "L": 1,
+      "final": 5,
+      "traces": 116
+    },
+    {
+      "pair": "a_to_c",
+      "D": 0,
+      "L": 0,
+      "final": 3,
+      "traces": 1304
+    },
+    {
+      "pair": "a_to_c",
+      "D": 0,
+      "L": 1,
+      "final": 3,
+      "traces": 1024
+    },
+    {
+      "pair": "a_to_c",
+      "D": 3,
+      "L": 1,
+      "final": 3,
+      "traces": 1072
+    },
+    {
+      "pair": "a_to_c",
+      "D": 3,
+      "L": 1,
+      "final": 4,
+      "traces": 396
+    },
+    {
+      "pair": "a_to_c",
+      "D": 3,
+      "L": 1,
+      "final": 5,
+      "traces": 116
+    },
+    {
+      "pair": "b_to_c",
+      "D": 0,
+      "L": 0,
+      "final": 3,
+      "traces": 1304
+    },
+    {
+      "pair": "b_to_c",
+      "D": 0,
+      "L": 1,
+      "final": 3,
+      "traces": 1024
+    }
+  ],
+  "witnesses": {
+    "a_to_b": {
+      "case": {
+        "route": "A daily",
+        "P": "11110000",
+        "D": 3,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 1
+      },
+      "row": "2223333300001111001000000010000000000000001000000011000000010000001000000011000000010000"
+    },
+    "a_to_c": {
+      "case": {
+        "route": "A daily",
+        "P": "11110000",
+        "D": 0,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 0
+      },
+      "row": "3333333300001111000000000000000000000000000000000000000000000000000100000001000000010000"
+    },
+    "b_to_c": {
+      "case": {
+        "route": "A daily",
+        "P": "11110000",
+        "D": 0,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 0
+      },
+      "row": "3333333300001111000000000000000000000000000000000000000000000000000100000001000000010000"
+    },
+    "final3_a_cancelled_R0_opportunity0": {
+      "case": {
+        "route": "A daily",
+        "P": "00001111",
+        "D": 3,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 1
+      },
+      "row": "2222222311110000000000100000001000000000000000100000001100000001000000100000001100000001"
+    },
+    "final3_a_cancelled_R0_opportunity1": {
+      "case": {
+        "route": "A daily",
+        "P": "00011111",
+        "D": 3,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 1
+      },
+      "row": "2222223311100000000001000000010000000000000001000000011000000010000001000000011000000010"
+    },
+    "final3_a_cancelled_R1_opportunity0": {
+      "case": {
+        "route": "A daily",
+        "P": "00001111",
+        "D": 3,
+        "G": 1,
+        "R": 1,
+        "S": 0,
+        "L": 1
+      },
+      "row": "2222222311110000000000100000001000000000000000100000001100000001000000100000001100000001"
+    },
+    "final3_a_never_triggered_R0_opportunity0": {
+      "case": {
+        "route": "A daily",
+        "P": "00000001",
+        "D": 0,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 0
+      },
+      "row": "2222222311111110000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "final3_a_never_triggered_R0_opportunity1": {
+      "case": {
+        "route": "A daily",
+        "P": "00000011",
+        "D": 0,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 0
+      },
+      "row": "2222223311111100000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "final3_a_never_triggered_R1_opportunity0": {
+      "case": {
+        "route": "A daily",
+        "P": "00000001",
+        "D": 0,
+        "G": 1,
+        "R": 1,
+        "S": 0,
+        "L": 0
+      },
+      "row": "2222222311111110000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "final3_b_never_triggered_R0_opportunity0": {
+      "case": {
+        "route": "A daily",
+        "P": "00000001",
+        "D": 0,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 0
+      },
+      "row": "2222222311111110000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "final3_b_never_triggered_R0_opportunity1": {
+      "case": {
+        "route": "A daily",
+        "P": "00000011",
+        "D": 0,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 0
+      },
+      "row": "2222223311111100000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "final3_b_never_triggered_R1_opportunity0": {
+      "case": {
+        "route": "A daily",
+        "P": "00000001",
+        "D": 0,
+        "G": 1,
+        "R": 1,
+        "S": 0,
+        "L": 0
+      },
+      "row": "2222222311111110000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "final3_c_cutoff_R0_opportunity1": {
+      "case": {
+        "route": "A daily",
+        "P": "00001111",
+        "D": 0,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 1
+      },
+      "row": "2222333311110000000000000000000000000000000000000000000000000000000000010000000100000000"
+    },
+    "final3_c_never_triggered_R0_opportunity0": {
+      "case": {
+        "route": "A daily",
+        "P": "00000001",
+        "D": 0,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 0
+      },
+      "row": "2222222311111110000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "final3_c_never_triggered_R0_opportunity1": {
+      "case": {
+        "route": "A daily",
+        "P": "00000011",
+        "D": 0,
+        "G": 1,
+        "R": 0,
+        "S": 0,
+        "L": 0
+      },
+      "row": "2222223311111100000000000000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "final3_c_never_triggered_R1_opportunity0": {
+      "case": {
+        "route": "A daily",
+        "P": "00000001",
+        "D": 0,
+        "G": 1,
+        "R": 1,
+        "S": 0,
+        "L": 0
+      },
+      "row": "2222222311111110000000000000000000000000000000000000000000000000000000000000000000000000"
+    }
+  }
+}
