@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-03",
+  "role": "ribeiro",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "f3dc169ed2e1906342d7272c34e4752f4a22799b8f4bc819b863100469ea3734",
+  "utc": "2026-12-18T04:34:04Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 26,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Three-point positive clearance implies continuous positive clearance under coupled lateral offset and yaw; a nonpositive intermediate gap falsifies this.",
+  "method": "Exact rational four-corner wall gaps and independently enclosed corner intervals, bisecting each phase to depth 16; 162 lexicographic paths and 81 matching doubled-erosion challenges; minimal recovery dependency chains.",
+  "observation": "93/162 three-point accepts, 24 false accepts (all sweep); 69 clear, 81 first sweep contacts, 12 first stop contacts, zero initial or unresolved cases, zero false refusals. Depth 16 retains 205 unresolved boundary cells. Doubling erosion introduces contact on 8/28 nominally certified clear paths.",
+  "evidence": "research/ribeiro/E01-03/evidence.json SHA-256 4ac2083a0fe1e4906f9acbe55850298f585e9856aa1b3dca2586f553021a0a3a; METHOD.md documents exact witnesses, counts, limitations and recovery traces.",
+  "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 research/ribeiro/E01-03/experiment.py; compare output byte-for-byte with evidence.json. Clean copy reproduced both E00 (198 checks) and E01-03; seven report tests passed.",
+  "counterevidence": "First false accept (-1/8,0,1/32,0,1/32) has endpoint gaps 3/32 and midpoint -957/32800. Six nominally clear paths first contact in sweep and two in stop under doubled erosion. Removing A return transfer, B jam support confirmation or C collection removal blocks the modeled recovery chains.",
+  "uncertainty": "Rational arithmetic has no rounding ambiguity; mixed cells retain onset uncertainty. Hypothetical rigid geometry, prescribed motion and uniform erosion require independent loaded displacement and pose evidence; abstract workflow chains omit physical support, caregiving and service dynamics.",
+  "opinion": "Reject three-point clearance authorization within this synthetic domain. Continuous certification depends on valid erosion and motion bounds; recovery requires modeled support confirmation, return transfer and collection service. No A/B/C ranking.",
+  "decision_requested": "Review independent evidence and reconcile phase counts and witnesses before selecting any future batch. Keep all three concepts inconclusive for physical progression."
+}
