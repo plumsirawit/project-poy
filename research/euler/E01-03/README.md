@@ -38,7 +38,7 @@ Reject three-point acceptance in this geometry. No architecture ranking follows 
 
 ## Reproduction and resources
 
-Run `sbatch research/euler/replay.sh <private-output-directory>` from the root, routing scheduler output privately. Node.js 22.4.0 and Python 3.10.12 ran four checkpoint tests and seven reporting tests successfully. E00 and the result files are compared byte-for-byte on replay. The initial worker pickup was blocked before a job was submitted. On the authorized corrective attempt both one-CPU jobs ran for five allocated wall seconds each and consumed 0.626 and 1.712 CPU seconds, respectively (total 2.338; requested ceiling 240). No GPU, paid compute or seeds.
+Run `sbatch research/euler/E01-03/replay.sh <private-output-directory>` from the root, routing scheduler output privately. Node.js 22.4.0 and Python 3.10.12 ran four checkpoint tests and seven reporting tests successfully. E00 and the result files are compared byte-for-byte on replay. The initial worker pickup was blocked before a job was submitted. On the authorized corrective attempt both one-CPU jobs ran for five allocated wall seconds each and consumed 0.626 and 1.712 CPU seconds, respectively (total 2.338; requested ceiling 240). No GPU, paid compute or seeds.
 
 - E00 SHA-256 b9341101c48da9e8a34ea91dea9bcb67205a3627d57e5bee5726dcf5432cfb37
 - geometry.json SHA-256 2fc125f2d70eed3ebe15f4b47023fdb60147fc89684d029249aac829895a34ef
