@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batch": "E01-04",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "8a5d246e7a673814241f0614ade214be72e64e1c625b1c045261b88721083480",
+  "utc": "2026-12-18T05:42:01Z",
+  "status": "counterexample",
+  "coverage": ["A", "B", "C", "shared"],
+  "cpu_seconds": 4,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Continuous clear sweep and positive final gap can conceal stop contact under yaw overshoot or pose-dependent erosion.",
+  "method": "Exact rational wall polynomials and Sturm root counts including tangencies; 324 ordered tuples, paired verdict transitions, rational phasewise chord check of E01-03, and four interrupted hold traces.",
+  "observation": "44 of 96 authorizations conceal stop contact; no unresolved verdicts. Each alpha group has 0, 6, 16 misses for k=0, 1/32, 1/16 respectively; no paired verdict changes with alpha at fixed k. E00 matches byte-for-byte and E01-03 counts agree.",
+  "evidence": "research/euler/geometry.json SHA-256 8006c242899d845428d032d9d69aa4173139df744270a252f034ad1e331dcd0c; previous_check.json b02f5b84f26f248caf1349b9e09302bd9d8879066bbb5cfa0b319e31792b64de; recovery.json d48e57ea683984ae04dc6c9caf8cb0bfef6c1aaf75e5418ef268d53d6e475d2d. Slurm job 25241055.",
+  "reproduce": "Submit research/euler/replay.sh with an existing private output directory via one-CPU Slurm; compare generated JSON with frozen evidence and E00 baseline. Four checkpoint and seven reporting tests passed.",
+  "counterevidence": "First missed tuple (-1/8,0,0,1/2,1/32,0) has sweep and final minimum gaps 3/32; wall root in [2087/8192,4175/16384]. With no responder, each delivered-alert trace leaves support unverified, ordinary seating unrestored and reset incomplete.",
+  "uncertainty": "Exact rational root counts settle grid verdicts; root locations are bracketed. Yaw profile, compliance, loaded geometry, vertical clearance, support and response availability remain hypothetical. No distribution or physical safety inference.",
+  "opinion": "Reject sweep plus final-sample authorization within this model. A/B/C remain unranked. Delivered alert alone does not establish recovery.",
+  "decision_requested": "Challenge the continuous stopping envelope with independent exact or certified bounds and investigate separate support, ordinary seating and reset conditions."
+}

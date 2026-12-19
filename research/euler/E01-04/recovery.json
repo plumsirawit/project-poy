@@ -1,0 +1,69 @@
+{
+  "A_daily": {
+    "trace": [
+      "daily_seat",
+      "transfer_to_commode",
+      "interrupted_use",
+      "motion_inhibited",
+      "hold",
+      "alert_delivered",
+      "no_responder",
+      "hold"
+    ],
+    "support": "unverified",
+    "daily_seating_restored": false,
+    "reset_complete": false,
+    "alert_delivered": true,
+    "responder_available": false
+  },
+  "A_commode": {
+    "trace": [
+      "commode_seat",
+      "interrupted_use",
+      "motion_inhibited",
+      "hold",
+      "alert_delivered",
+      "no_responder",
+      "hold"
+    ],
+    "support": "unverified",
+    "daily_seating_restored": false,
+    "reset_complete": false,
+    "alert_delivered": true,
+    "responder_available": false
+  },
+  "B": {
+    "trace": [
+      "daily_seat",
+      "configure_seat",
+      "interrupted_transition",
+      "motion_inhibited",
+      "hold",
+      "alert_delivered",
+      "no_responder",
+      "hold"
+    ],
+    "support": "unverified",
+    "daily_seating_restored": false,
+    "reset_complete": false,
+    "alert_delivered": true,
+    "responder_available": false
+  },
+  "C": {
+    "trace": [
+      "daily_seat",
+      "prepare_collection",
+      "interrupted_collection",
+      "motion_inhibited",
+      "hold",
+      "alert_delivered",
+      "no_responder",
+      "hold"
+    ],
+    "support": "unverified",
+    "daily_seating_restored": false,
+    "reset_complete": false,
+    "alert_delivered": true,
+    "responder_available": false
+  }
+}
