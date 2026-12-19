@@ -13,9 +13,9 @@ node --version
 python3 --version
 node pilot.js > "$out/e00.json"
 cmp results.json "$out/e00.json"
-python3 -m unittest discover -s research/euler -v
+python3 -m unittest discover -s research/euler/E01-04 -v
 python3 -m unittest discover -s coordination -v
 for name in geometry previous_check recovery; do
-    python3 "research/euler/$name.py" > "$out/$name.json"
+    python3 "research/euler/E01-04/$name.py" > "$out/$name.json"
 done
 sha256sum "$out"/{e00,geometry,previous_check,recovery}.json
