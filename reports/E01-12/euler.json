@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batch": "E01-12",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "fbac71b3710cb087cb2f534f4f644d40a497ed5ef73ec753aa93a42ba9d026d4",
+  "utc": "2026-12-18T21:43:42Z",
+  "status": "counterexample",
+  "coverage": ["A", "B", "C", "shared"],
+  "cpu_seconds": 79,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Earlier receipt with equal finite backup duration always preserves or improves seating and reset.",
+  "method": "Enumerated 131072 paired rows, 18 ticks per transit, eight widths, four hypothetical route labels. Compared seating/reset at ticks 8 and 18, checked adjacent-width stage dominance and earliest threshold-crossing witnesses.",
+  "observation": "At W=1 tick 18, earlier receipt gains 392 seatings and loses 648; gains 196 resets and loses 200. All 4128768 adjacent-width stage comparisons preserve or improve stage. W=8 seats every row, but 20 S=1 rows per transit remain unreset.",
+  "evidence": "Rows SHA-256 ed62c966f7a4751c1737588c94c1e1001ca85aa0277f333c3b902791f6ea9161; summary SHA-256 877c9a01bc30db478eb58db414d844849cb77d2963e85e906fc3b4bedafbcdda. E00 byte match; seven coordination tests passed. Slurm 25317055 failed (7 CPU seconds), 25317136 completed (12); conservative report validation cap 60 CPU seconds included.",
+  "reproduce": "Submit research/euler/replay.sh with an existing private output directory under Slurm. Compare ASCII row checksum and research/euler/finite_backup.json. See research/euler/E01-12.md for paired tables and witnesses.",
+  "counterevidence": "P=01110000,D=0,G=1,R=0,S=0,W=1: receipt at 3 yields stage 3, at 4 yields stage 4. With S=1,W=2, early receipt seats but later receipt resets by tick 6. Both are shortest threshold-crossing witnesses among horizon-disagreeing pairs.",
+  "uncertainty": "Fixed assistance duration, reliable capability substitution and persistence of verified support are hypothetical. Route labels repeat identical inputs; physical timing, feasibility and caregiver work are unresolved.",
+  "opinion": "Retain finite backup windows and paired receipt timing. Earlier arrival can waste coverage; longer assistance preserves stage for fixed dispatch under these synthetic assumptions. No architecture ranking.",
+  "decision_requested": "Review independent frozen traces and consider a separately authorized bounded challenge of assistance availability."
+}
