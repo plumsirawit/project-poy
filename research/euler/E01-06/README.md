@@ -28,7 +28,7 @@ The current-absence rule assumes perfect contemporaneous presence and stage know
 Reproduce with Slurm using one CPU and an existing private output directory:
 
 ```sh
-sbatch research/euler/replay.sh <output-directory>
+sbatch research/euler/E01-06/replay.sh <output-directory>
 ```
 
 Job 25249883 completed in 9 allocated seconds (1.007 CPU seconds), Node 22.4.0 and Python 3.10.12. E00 matched baseline results.json byte-for-byte and seven report protocol tests passed. SHA-256 of E00 b9341101c48da9e8a34ea91dea9bcb67205a3627d57e5bee5726dcf5432cfb37. The deterministic output arrivals.txt has a JSON summary then 2048 compact JSON rows, route-major, lexicographic inputs with 0 first. SHA-256 ce85c15f5d7777cf4c4838d9bf80b74a8eaa9ad1f1ca7eb8a4ba1928a7c6a370.
