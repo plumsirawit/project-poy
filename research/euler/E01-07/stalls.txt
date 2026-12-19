@@ -1,0 +1,539 @@
+traces 12288 canonical SHA-256 f48a98619618284f2b142d4c16cd9b077450053100a83b9d5d4f7b2eb314fa9a
+
+ A daily 0
+absence flagged eventual restoration 472
+absence flagged finite unresolved 496
+absence missed permanent 0
+absence ticks 3348
+absence traces 968
+attempted failure traces 0
+consecutive1 flagged eventual restoration 0
+consecutive1 flagged finite unresolved 0
+consecutive1 missed permanent 0
+consecutive1 ticks 0
+consecutive1 traces 0
+consecutive2 flagged eventual restoration 0
+consecutive2 flagged finite unresolved 0
+consecutive2 missed permanent 0
+consecutive2 ticks 0
+consecutive2 traces 0
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 0
+consecutive3 ticks 0
+consecutive3 traces 0
+cumulative1 flagged eventual restoration 0
+cumulative1 flagged finite unresolved 0
+cumulative1 missed permanent 0
+cumulative1 ticks 0
+cumulative1 traces 0
+cumulative2 flagged eventual restoration 0
+cumulative2 flagged finite unresolved 0
+cumulative2 missed permanent 0
+cumulative2 ticks 0
+cumulative2 traces 0
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 0
+cumulative3 ticks 0
+cumulative3 traces 0
+reset 79
+restored 528
+seated 324
+support 706
+traces 1024
+
+ A daily 2
+absence flagged eventual restoration 142
+absence flagged finite unresolved 866
+absence missed permanent 0
+absence ticks 3566
+absence traces 1008
+attempted failure traces 568
+consecutive1 flagged eventual restoration 158
+consecutive1 flagged finite unresolved 410
+consecutive1 missed permanent 0
+consecutive1 ticks 916
+consecutive1 traces 568
+consecutive2 flagged eventual restoration 112
+consecutive2 flagged finite unresolved 100
+consecutive2 missed permanent 0
+consecutive2 ticks 212
+consecutive2 traces 212
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 0
+consecutive3 ticks 0
+consecutive3 traces 0
+cumulative1 flagged eventual restoration 158
+cumulative1 flagged finite unresolved 410
+cumulative1 missed permanent 0
+cumulative1 ticks 916
+cumulative1 traces 568
+cumulative2 flagged eventual restoration 158
+cumulative2 flagged finite unresolved 166
+cumulative2 missed permanent 0
+cumulative2 ticks 324
+cumulative2 traces 324
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 0
+cumulative3 ticks 0
+cumulative3 traces 0
+reset 8
+restored 158
+seated 60
+support 706
+traces 1024
+
+ A daily inf
+absence flagged eventual restoration 0
+absence flagged finite unresolved 0
+absence missed permanent 8
+absence ticks 3584
+absence traces 1016
+attempted failure traces 568
+consecutive1 flagged eventual restoration 0
+consecutive1 flagged finite unresolved 0
+consecutive1 missed permanent 0
+consecutive1 ticks 1152
+consecutive1 traces 568
+consecutive2 flagged eventual restoration 0
+consecutive2 flagged finite unresolved 0
+consecutive2 missed permanent 320
+consecutive2 ticks 386
+consecutive2 traces 248
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 478
+consecutive3 ticks 126
+consecutive3 traces 90
+cumulative1 flagged eventual restoration 0
+cumulative1 flagged finite unresolved 0
+cumulative1 missed permanent 0
+cumulative1 ticks 1152
+cumulative1 traces 568
+cumulative2 flagged eventual restoration 0
+cumulative2 flagged finite unresolved 0
+cumulative2 missed permanent 244
+cumulative2 ticks 560
+cumulative2 traces 324
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 410
+cumulative3 ticks 236
+cumulative3 traces 158
+reset 0
+restored 0
+seated 0
+support 706
+traces 1024
+
+ A commode 0
+absence flagged eventual restoration 472
+absence flagged finite unresolved 496
+absence missed permanent 0
+absence ticks 3348
+absence traces 968
+attempted failure traces 0
+consecutive1 flagged eventual restoration 0
+consecutive1 flagged finite unresolved 0
+consecutive1 missed permanent 0
+consecutive1 ticks 0
+consecutive1 traces 0
+consecutive2 flagged eventual restoration 0
+consecutive2 flagged finite unresolved 0
+consecutive2 missed permanent 0
+consecutive2 ticks 0
+consecutive2 traces 0
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 0
+consecutive3 ticks 0
+consecutive3 traces 0
+cumulative1 flagged eventual restoration 0
+cumulative1 flagged finite unresolved 0
+cumulative1 missed permanent 0
+cumulative1 ticks 0
+cumulative1 traces 0
+cumulative2 flagged eventual restoration 0
+cumulative2 flagged finite unresolved 0
+cumulative2 missed permanent 0
+cumulative2 ticks 0
+cumulative2 traces 0
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 0
+cumulative3 ticks 0
+cumulative3 traces 0
+reset 79
+restored 528
+seated 324
+support 706
+traces 1024
+
+ A commode 2
+absence flagged eventual restoration 142
+absence flagged finite unresolved 866
+absence missed permanent 0
+absence ticks 3566
+absence traces 1008
+attempted failure traces 568
+consecutive1 flagged eventual restoration 158
+consecutive1 flagged finite unresolved 410
+consecutive1 missed permanent 0
+consecutive1 ticks 916
+consecutive1 traces 568
+consecutive2 flagged eventual restoration 112
+consecutive2 flagged finite unresolved 100
+consecutive2 missed permanent 0
+consecutive2 ticks 212
+consecutive2 traces 212
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 0
+consecutive3 ticks 0
+consecutive3 traces 0
+cumulative1 flagged eventual restoration 158
+cumulative1 flagged finite unresolved 410
+cumulative1 missed permanent 0
+cumulative1 ticks 916
+cumulative1 traces 568
+cumulative2 flagged eventual restoration 158
+cumulative2 flagged finite unresolved 166
+cumulative2 missed permanent 0
+cumulative2 ticks 324
+cumulative2 traces 324
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 0
+cumulative3 ticks 0
+cumulative3 traces 0
+reset 8
+restored 158
+seated 60
+support 706
+traces 1024
+
+ A commode inf
+absence flagged eventual restoration 0
+absence flagged finite unresolved 0
+absence missed permanent 8
+absence ticks 3584
+absence traces 1016
+attempted failure traces 568
+consecutive1 flagged eventual restoration 0
+consecutive1 flagged finite unresolved 0
+consecutive1 missed permanent 0
+consecutive1 ticks 1152
+consecutive1 traces 568
+consecutive2 flagged eventual restoration 0
+consecutive2 flagged finite unresolved 0
+consecutive2 missed permanent 320
+consecutive2 ticks 386
+consecutive2 traces 248
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 478
+consecutive3 ticks 126
+consecutive3 traces 90
+cumulative1 flagged eventual restoration 0
+cumulative1 flagged finite unresolved 0
+cumulative1 missed permanent 0
+cumulative1 ticks 1152
+cumulative1 traces 568
+cumulative2 flagged eventual restoration 0
+cumulative2 flagged finite unresolved 0
+cumulative2 missed permanent 244
+cumulative2 ticks 560
+cumulative2 traces 324
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 410
+cumulative3 ticks 236
+cumulative3 traces 158
+reset 0
+restored 0
+seated 0
+support 706
+traces 1024
+
+ B jam 0
+absence flagged eventual restoration 472
+absence flagged finite unresolved 496
+absence missed permanent 0
+absence ticks 3348
+absence traces 968
+attempted failure traces 0
+consecutive1 flagged eventual restoration 0
+consecutive1 flagged finite unresolved 0
+consecutive1 missed permanent 0
+consecutive1 ticks 0
+consecutive1 traces 0
+consecutive2 flagged eventual restoration 0
+consecutive2 flagged finite unresolved 0
+consecutive2 missed permanent 0
+consecutive2 ticks 0
+consecutive2 traces 0
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 0
+consecutive3 ticks 0
+consecutive3 traces 0
+cumulative1 flagged eventual restoration 0
+cumulative1 flagged finite unresolved 0
+cumulative1 missed permanent 0
+cumulative1 ticks 0
+cumulative1 traces 0
+cumulative2 flagged eventual restoration 0
+cumulative2 flagged finite unresolved 0
+cumulative2 missed permanent 0
+cumulative2 ticks 0
+cumulative2 traces 0
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 0
+cumulative3 ticks 0
+cumulative3 traces 0
+reset 79
+restored 528
+seated 324
+support 706
+traces 1024
+
+ B jam 2
+absence flagged eventual restoration 142
+absence flagged finite unresolved 866
+absence missed permanent 0
+absence ticks 3566
+absence traces 1008
+attempted failure traces 568
+consecutive1 flagged eventual restoration 158
+consecutive1 flagged finite unresolved 410
+consecutive1 missed permanent 0
+consecutive1 ticks 916
+consecutive1 traces 568
+consecutive2 flagged eventual restoration 112
+consecutive2 flagged finite unresolved 100
+consecutive2 missed permanent 0
+consecutive2 ticks 212
+consecutive2 traces 212
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 0
+consecutive3 ticks 0
+consecutive3 traces 0
+cumulative1 flagged eventual restoration 158
+cumulative1 flagged finite unresolved 410
+cumulative1 missed permanent 0
+cumulative1 ticks 916
+cumulative1 traces 568
+cumulative2 flagged eventual restoration 158
+cumulative2 flagged finite unresolved 166
+cumulative2 missed permanent 0
+cumulative2 ticks 324
+cumulative2 traces 324
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 0
+cumulative3 ticks 0
+cumulative3 traces 0
+reset 8
+restored 158
+seated 60
+support 706
+traces 1024
+
+ B jam inf
+absence flagged eventual restoration 0
+absence flagged finite unresolved 0
+absence missed permanent 8
+absence ticks 3584
+absence traces 1016
+attempted failure traces 568
+consecutive1 flagged eventual restoration 0
+consecutive1 flagged finite unresolved 0
+consecutive1 missed permanent 0
+consecutive1 ticks 1152
+consecutive1 traces 568
+consecutive2 flagged eventual restoration 0
+consecutive2 flagged finite unresolved 0
+consecutive2 missed permanent 320
+consecutive2 ticks 386
+consecutive2 traces 248
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 478
+consecutive3 ticks 126
+consecutive3 traces 90
+cumulative1 flagged eventual restoration 0
+cumulative1 flagged finite unresolved 0
+cumulative1 missed permanent 0
+cumulative1 ticks 1152
+cumulative1 traces 568
+cumulative2 flagged eventual restoration 0
+cumulative2 flagged finite unresolved 0
+cumulative2 missed permanent 244
+cumulative2 ticks 560
+cumulative2 traces 324
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 410
+cumulative3 ticks 236
+cumulative3 traces 158
+reset 0
+restored 0
+seated 0
+support 706
+traces 1024
+
+ C full 0
+absence flagged eventual restoration 472
+absence flagged finite unresolved 496
+absence missed permanent 0
+absence ticks 3348
+absence traces 968
+attempted failure traces 0
+consecutive1 flagged eventual restoration 0
+consecutive1 flagged finite unresolved 0
+consecutive1 missed permanent 0
+consecutive1 ticks 0
+consecutive1 traces 0
+consecutive2 flagged eventual restoration 0
+consecutive2 flagged finite unresolved 0
+consecutive2 missed permanent 0
+consecutive2 ticks 0
+consecutive2 traces 0
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 0
+consecutive3 ticks 0
+consecutive3 traces 0
+cumulative1 flagged eventual restoration 0
+cumulative1 flagged finite unresolved 0
+cumulative1 missed permanent 0
+cumulative1 ticks 0
+cumulative1 traces 0
+cumulative2 flagged eventual restoration 0
+cumulative2 flagged finite unresolved 0
+cumulative2 missed permanent 0
+cumulative2 ticks 0
+cumulative2 traces 0
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 0
+cumulative3 ticks 0
+cumulative3 traces 0
+reset 79
+restored 528
+seated 324
+support 706
+traces 1024
+
+ C full 2
+absence flagged eventual restoration 142
+absence flagged finite unresolved 866
+absence missed permanent 0
+absence ticks 3566
+absence traces 1008
+attempted failure traces 568
+consecutive1 flagged eventual restoration 158
+consecutive1 flagged finite unresolved 410
+consecutive1 missed permanent 0
+consecutive1 ticks 916
+consecutive1 traces 568
+consecutive2 flagged eventual restoration 112
+consecutive2 flagged finite unresolved 100
+consecutive2 missed permanent 0
+consecutive2 ticks 212
+consecutive2 traces 212
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 0
+consecutive3 ticks 0
+consecutive3 traces 0
+cumulative1 flagged eventual restoration 158
+cumulative1 flagged finite unresolved 410
+cumulative1 missed permanent 0
+cumulative1 ticks 916
+cumulative1 traces 568
+cumulative2 flagged eventual restoration 158
+cumulative2 flagged finite unresolved 166
+cumulative2 missed permanent 0
+cumulative2 ticks 324
+cumulative2 traces 324
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 0
+cumulative3 ticks 0
+cumulative3 traces 0
+reset 8
+restored 158
+seated 60
+support 706
+traces 1024
+
+ C full inf
+absence flagged eventual restoration 0
+absence flagged finite unresolved 0
+absence missed permanent 8
+absence ticks 3584
+absence traces 1016
+attempted failure traces 568
+consecutive1 flagged eventual restoration 0
+consecutive1 flagged finite unresolved 0
+consecutive1 missed permanent 0
+consecutive1 ticks 1152
+consecutive1 traces 568
+consecutive2 flagged eventual restoration 0
+consecutive2 flagged finite unresolved 0
+consecutive2 missed permanent 320
+consecutive2 ticks 386
+consecutive2 traces 248
+consecutive3 flagged eventual restoration 0
+consecutive3 flagged finite unresolved 0
+consecutive3 missed permanent 478
+consecutive3 ticks 126
+consecutive3 traces 90
+cumulative1 flagged eventual restoration 0
+cumulative1 flagged finite unresolved 0
+cumulative1 missed permanent 0
+cumulative1 ticks 1152
+cumulative1 traces 568
+cumulative2 flagged eventual restoration 0
+cumulative2 flagged finite unresolved 0
+cumulative2 missed permanent 244
+cumulative2 ticks 560
+cumulative2 traces 324
+cumulative3 flagged eventual restoration 0
+cumulative3 flagged finite unresolved 0
+cumulative3 missed permanent 410
+cumulative3 ticks 236
+cumulative3 traces 158
+reset 0
+restored 0
+seated 0
+support 706
+traces 1024
+
+Shortest alert witnesses (length, presence prefix, S, F, stages, full presence)
+0 absence (2, '00', 0, 0, '00', '00000000')
+2 absence (2, '00', 0, 0, '00', '00000000')
+2 consecutive1 (3, '111', 0, 0, '122', '11100000')
+2 consecutive2 (4, '1111', 0, 0, '1222', '11110000')
+2 cumulative1 (3, '111', 0, 0, '122', '11100000')
+2 cumulative2 (4, '1111', 0, 0, '1222', '11110000')
+inf absence (2, '00', 0, 0, '00', '00000000')
+inf consecutive1 (3, '111', 0, 0, '122', '11100000')
+inf consecutive2 (4, '1111', 0, 0, '1222', '11110000')
+inf consecutive3 (5, '11111', 0, 0, '12222', '11111000')
+inf cumulative1 (3, '111', 0, 0, '122', '11100000')
+inf cumulative2 (4, '1111', 0, 0, '1222', '11110000')
+inf cumulative3 (5, '11111', 0, 0, '12222', '11111000')
+missed permanent absence (8, '01111111', 0, 0, '01222222', '01111111')
+missed permanent consecutive2 (8, '00000111', 0, 0, '00000122', '00000111')
+missed permanent consecutive3 (8, '00000111', 0, 0, '00000122', '00000111')
+missed permanent cumulative2 (8, '00000111', 0, 0, '00000122', '00000111')
+missed permanent cumulative3 (8, '00000111', 0, 0, '00000122', '00000111')
+
+Prefix checks {'identical paired tick prefixes': 31512, 'paired two-failure prefixes': 1296}

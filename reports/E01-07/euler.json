@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batch": "E01-07",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "0c792aee4740e8f2aaa29ccc5fbca79a563e4ec6fa08bee7c20df02efdcfa96f",
+  "utc": "2026-12-18T11:41:55Z",
+  "status": "counterexample",
+  "coverage": ["A", "B", "C", "shared"],
+  "cpu_seconds": 69,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "A failure-count progress timer can identify permanent block without warning on delayed recovery.",
+  "method": "Enumerate 12,288 route/presence/delay/service/fault traces. Check transition invariants, reconstruct counter flags from failure history, compare paired observation prefixes and extract shortest witnesses.",
+  "observation": "Per route, among 568 permanent traces with failures, consecutive thresholds 1/2/3 miss 0/320/478; cumulative miss 0/244/410. For D=2 alerted traces that later restore are 158/112/0 and 158/158/0 respectively. Final support/seating/reset for D=0,2,inf are 706/324/79, 706/60/8, 706/0/0.",
+  "evidence": "research/euler/stalls.txt SHA-256 7ddc79d9b69dc2d5cb788270534bcf31609807289c67968163718e4bfb502d53; canonical f48a98619618284f2b142d4c16cd9b077450053100a83b9d5d4f7b2eb314fa9a. E00 byte match, seven tests passed. Slurm 25257841: 9 allocated seconds, 2.554 measured CPU seconds; reported conservative allocation includes 60-second validation cap.",
+  "reproduce": "Submit research/euler/replay.sh to Slurm with a private output directory, compare stalls.txt and canonical checksums. Node 22.4.0, Python 3.10.12.",
+  "counterevidence": "Prefix 1111 (S=F=0) gives 1222 at both D=2 and inf; 11111 gives 12223 vs 12222. Prefix 11101 triggers cumulative-2 alone. Threshold 3 avoids D=2 stall warnings but misses permanent traces. Full 00000111 has only one failure at the final tick; further follow-up is required.",
+  "uncertainty": "Synthetic time, perfect observation, no alert delivery model. Finite unresolved traces can recover with more attempts. Route-specific supported return transfer, seating, jam support and containment/exchange remain unresolved; shared transitions cannot rank routes.",
+  "opinion": "Keep current absence and separately emit progress escalation on failed attempts. Retain cumulative failure history across absence. A timer cannot establish permanence under arbitrary recovery delays; follow-up and capability evidence are necessary.",
+  "decision_requested": "Independently compare canonical digest and shortest witnesses. Challenge progress escalation against longer finite delays, observation errors and alert delivery constraints before any architecture comparison."
+}
