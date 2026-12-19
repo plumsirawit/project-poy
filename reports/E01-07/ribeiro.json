@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-07",
+  "role": "ribeiro",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "7dac95409fdc3353c47cb1b2dc4be98bd5681ee52011d4180a28b0bb4a6fa34c",
+  "utc": "2026-12-18T12:02:27Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 9,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "A progress timer can detect every eligible permanent block without alerting on recoverable delay.",
+  "method": "Enumerated 12,288 synthetic traces with state stepping and independent event-history replay; compared consecutive and cumulative failure thresholds 1,2,3.",
+  "observation": "N=1 misses zero of 2,272 eligible permanent traces but alerts on 2,272 finite-delay traces; cumulative N=3 has zero finite-delay alerts but misses 1,640 permanent traces.",
+  "evidence": "research/ribeiro/E01-07/EVIDENCE.md and results.json; ASCII SHA-256 f48a98619618284f2b142d4c16cd9b077450053100a83b9d5d4f7b2eb314fa9a.",
+  "reproduce": "PYTHONDONTWRITEBYTECODE=1 python3 research/ribeiro/E01-07/replay.py /tmp/poy-lines.txt; compare results.json and checksum; E00 and coordination regressions passed.",
+  "counterevidence": "P=1111 gives stages 1222 for both D=2 and infinity; third attempt first separates them. Intermittent absence resets consecutive counts and fault resets both.",
+  "uncertainty": "Finite-delay labels assume a bound per fault epoch; absent future attempts leave recovery unresolved. Physical transfer, jam support, containment, service and alert delivery are unverified.",
+  "opinion": "Reject all six tested policies as universal permanent-block classifiers. Cumulative N=3 improves permanent coverage over consecutive N=3 while retaining zero finite-delay flags in this grid.",
+  "decision_requested": "Retain separate absence/progress indicators and keep architecture conclusions inconclusive; require independent evidence on recovery prerequisites and alert delivery."
+}
