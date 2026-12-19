@@ -40,7 +40,7 @@ All route transitions were held identical. Missing dependencies include a suppor
 
 ## Reproduce and evidence
 
-Submit research/euler/replay.sh to Slurm with an existing private output directory. The script reproduces E00 byte for byte, executes seven protocol tests, enumerates the traces and checks stage/counter invariants, reconstructs alert counters from event history and compares paired observable prefixes. The ASCII canonical lines have 57 digits plus LF, in assigned route then lexicographic presence, D, S, F order.
+Submit research/euler/E01-07/replay.sh to Slurm with an existing private output directory. The script reproduces E00 byte for byte, executes seven protocol tests, enumerates the traces and checks stage/counter invariants, reconstructs alert counters from event history and compares paired observable prefixes. The ASCII canonical lines have 57 digits plus LF, in assigned route then lexicographic presence, D, S, F order.
 
 - Canonical SHA-256: f48a98619618284f2b142d4c16cd9b077450053100a83b9d5d4f7b2eb314fa9a
 - Summary stalls.txt SHA-256: 7ddc79d9b69dc2d5cb788270534bcf31609807289c67968163718e4bfb502d53
