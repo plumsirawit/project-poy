@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "batch": "E01-01",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "b63a0edba2fbcbe6398e1c6ce2cda29c9879f4c215b7145de9d45298e029f14d",
+  "utc": "2026-12-17T20:52:30Z",
+  "status": "counterexample",
+  "coverage": [
+    "A",
+    "B",
+    "C",
+    "shared"
+  ],
+  "cpu_seconds": 2,
+  "gpu_seconds": 0,
+  "model_turns": 2,
+  "hypothesis": "Within the linear scalar model, stale positive clearance can permit contact. A strictly positive interval guard prevents contact if the rate bound holds.",
+  "method": "Replayed E00 byte-for-byte under Slurm. Enumerated 125 exact rational triples and 25 fixed-rate challenge cases per fixture. Checked continuous endpoints and rational time steps with an integer count oracle. Tested four A/B/C workflow routes with conditional recovery.",
+  "observation": "Per fixture on the grid, stale completed 79 and falsely accepted 46. The interval guard completed 50, falsely refused 29, correctly refused 46 and falsely accepted zero. With actual rate 2 and assumed cap 1, it completed 6, falsely accepted 4 and correctly refused 15 of 25.",
+  "evidence": "b63a0edba2fbcbe6398e1c6ce2cda29c9879f4c215b7145de9d45298e029f14d:research/euler/scalar.json SHA-256 51ac35cde562b8e712f60ec0f83adc39b4be891de9222728ce3f304a788c78f1. Workflow provisions, versions, checksums and elapsed/CPU totals are in research/euler/README.md.",
+  "reproduce": "From repository root on Euler, create a private output directory and submit research/euler/replay.sh via sbatch with that directory as its argument. The script compares E00 and archived scalar results and runs the regression suites.",
+  "counterevidence": "First interaction (c,r,t)=(1/4,3/4,1) reaches exact contact though both losses alone leave a gap. At (0,2,1/2), the interval guard predicts half the starting gap while the actual endpoint is zero. A started from the daily wheelchair requires two seating transfers.",
+  "uncertainty": "The fixtures lack calibrated motion and displacement bounds, physical stop latency, and demonstrated recovery. Conditional workflow paths leave clothing, support during interrupted motion, service availability, responder delay and assistance effort unresolved.",
+  "opinion": "Reject stale authorization in this model. Equal fixture counts cancel the gap scale and cannot rank architectures. Matched compute cannot compensate for an unvalidated uncertainty envelope or missing recovery and caregiver work.",
+  "decision_requested": "Keep architecture advancement inconclusive and reject a transfer-free claim for A's daily-chair route. Review a next computational test of swept gap with coupled compliance and delayed stop, plus per-architecture recovery with unavailable help or service."
+}
