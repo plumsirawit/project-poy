@@ -1,0 +1,464 @@
+{
+  "groups": {
+    "T0_K0": {
+      "active": 0,
+      "active_unseated_final": 0,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "receipt": 16080,
+      "receipt_below_4": 16080,
+      "receipt_unseated_final": 15344,
+      "reset_gain": 0,
+      "reset_regression": 0,
+      "rows": 16384,
+      "seat_gain": 0,
+      "seat_regression": 0
+    },
+    "T0_K1": {
+      "active": 16016,
+      "active_unseated_final": 13856,
+      "final_2": 10208,
+      "final_3": 3712,
+      "final_4": 1580,
+      "final_5": 884,
+      "receipt": 16080,
+      "receipt_below_4": 16080,
+      "receipt_unseated_final": 13920,
+      "reset_gain": 596,
+      "reset_regression": 0,
+      "rows": 16384,
+      "seat_gain": 1424,
+      "seat_regression": 0
+    },
+    "T0_K2": {
+      "active": 16016,
+      "active_unseated_final": 11584,
+      "final_2": 4032,
+      "final_3": 7616,
+      "final_4": 3084,
+      "final_5": 1652,
+      "receipt": 16080,
+      "receipt_below_4": 16080,
+      "receipt_unseated_final": 11648,
+      "reset_gain": 1364,
+      "reset_regression": 0,
+      "rows": 16384,
+      "seat_gain": 3696,
+      "seat_regression": 0
+    },
+    "T0_K3": {
+      "active": 16016,
+      "active_unseated_final": 11456,
+      "final_2": 10208,
+      "final_3": 1312,
+      "final_4": 3148,
+      "final_5": 1716,
+      "receipt": 16080,
+      "receipt_below_4": 16080,
+      "receipt_unseated_final": 11520,
+      "reset_gain": 1428,
+      "reset_regression": 0,
+      "rows": 16384,
+      "seat_gain": 3824,
+      "seat_regression": 0
+    },
+    "T0_K4": {
+      "active": 16016,
+      "active_unseated_final": 6912,
+      "final_2": 4032,
+      "final_3": 2944,
+      "final_4": 6156,
+      "final_5": 3252,
+      "receipt": 16080,
+      "receipt_below_4": 16080,
+      "receipt_unseated_final": 6976,
+      "reset_complementarity": 768,
+      "reset_gain": 2964,
+      "reset_regression": 0,
+      "rows": 16384,
+      "seat_complementarity": 2272,
+      "seat_gain": 8368,
+      "seat_regression": 0
+    },
+    "T1_K0": {
+      "active": 0,
+      "active_unseated_final": 0,
+      "final_0": 2176,
+      "final_1": 1344,
+      "final_2": 9696,
+      "final_3": 2128,
+      "final_4": 752,
+      "final_5": 288,
+      "receipt": 16016,
+      "receipt_below_4": 15912,
+      "receipt_unseated_final": 15280,
+      "reset_gain": 0,
+      "reset_regression": 0,
+      "rows": 16384,
+      "seat_gain": 0,
+      "seat_regression": 0
+    },
+    "T1_K1": {
+      "active": 15200,
+      "active_unseated_final": 13456,
+      "final_2": 10832,
+      "final_3": 3480,
+      "final_4": 1436,
+      "final_5": 636,
+      "receipt": 16016,
+      "receipt_below_4": 15912,
+      "receipt_unseated_final": 14248,
+      "reset_gain": 348,
+      "reset_regression": 0,
+      "rows": 16384,
+      "seat_gain": 1032,
+      "seat_regression": 0
+    },
+    "T1_K2": {
+      "active": 15200,
+      "active_unseated_final": 11696,
+      "final_2": 5712,
+      "final_3": 6840,
+      "final_4": 2780,
+      "final_5": 1052,
+      "receipt": 16016,
+      "receipt_below_4": 15912,
+      "receipt_unseated_final": 12488,
+      "reset_gain": 764,
+      "reset_regression": 0,
+      "rows": 16384,
+      "seat_gain": 2792,
+      "seat_regression": 0
+    },
+    "T1_K3": {
+      "active": 15200,
+      "active_unseated_final": 11552,
+      "final_2": 10832,
+      "final_3": 1576,
+      "final_4": 2812,
+      "final_5": 1164,
+      "receipt": 16016,
+      "receipt_below_4": 15912,
+      "receipt_unseated_final": 12344,
+      "reset_gain": 876,
+      "reset_regression": 0,
+      "rows": 16384,
+      "seat_gain": 2936,
+      "seat_regression": 0
+    },
+    "T1_K4": {
+      "active": 15200,
+      "active_unseated_final": 8032,
+      "final_2": 5712,
+      "final_3": 3176,
+      "final_4": 5500,
+      "final_5": 1996,
+      "receipt": 16016,
+      "receipt_below_4": 15912,
+      "receipt_unseated_final": 8824,
+      "reset_complementarity": 416,
+      "reset_gain": 1708,
+      "reset_regression": 0,
+      "rows": 16384,
+      "seat_complementarity": 1760,
+      "seat_gain": 6456,
+      "seat_regression": 0
+    }
+  },
+  "rows": 32768,
+  "sha256": "f0e67f19d4398215a4df29601499b53ed5ef97ad55a42413b7567cdf8b0d2a1f",
+  "witnesses": {
+    "T0_both_active_unseated": {
+      "D": 3,
+      "G": 0,
+      "P": "00000000",
+      "R": 0,
+      "S": 0,
+      "T": 0,
+      "arrival": 3,
+      "receipt": 3,
+      "route": "A daily",
+      "sends": [
+        1,
+        2,
+        3
+      ],
+      "stages": [
+        "00000000",
+        "00012222",
+        "00012222",
+        "00012222",
+        "00012222"
+      ],
+      "trigger": 1
+    },
+    "T0_receipt_tick_8": {
+      "D": 0,
+      "G": 1,
+      "P": "11111000",
+      "R": 0,
+      "S": 0,
+      "T": 0,
+      "arrival": 8,
+      "receipt": 8,
+      "route": "A daily",
+      "sends": [
+        6,
+        7,
+        8
+      ],
+      "stages": [
+        "12333333",
+        "12333333",
+        "12333333",
+        "12333333",
+        "12333333"
+      ],
+      "trigger": 6
+    },
+    "T0_reset_complementarity": {
+      "D": 0,
+      "G": 0,
+      "P": "00000000",
+      "R": 0,
+      "S": 1,
+      "T": 0,
+      "arrival": 3,
+      "receipt": 3,
+      "route": "A daily",
+      "sends": [
+        1,
+        2,
+        3
+      ],
+      "stages": [
+        "00000000",
+        "00012222",
+        "00012333",
+        "00012222",
+        "00012345"
+      ],
+      "trigger": 1
+    },
+    "T0_seat_complementarity": {
+      "D": 0,
+      "G": 0,
+      "P": "00000000",
+      "R": 0,
+      "S": 0,
+      "T": 0,
+      "arrival": 3,
+      "receipt": 3,
+      "route": "A daily",
+      "sends": [
+        1,
+        2,
+        3
+      ],
+      "stages": [
+        "00000000",
+        "00012222",
+        "00012333",
+        "00012222",
+        "00012344"
+      ],
+      "trigger": 1
+    },
+    "T0_service_limit": {
+      "D": 0,
+      "G": 0,
+      "P": "00000000",
+      "R": 0,
+      "S": 0,
+      "T": 0,
+      "arrival": 3,
+      "receipt": 3,
+      "route": "A daily",
+      "sends": [
+        1,
+        2,
+        3
+      ],
+      "stages": [
+        "00000000",
+        "00012222",
+        "00012333",
+        "00012222",
+        "00012344"
+      ],
+      "trigger": 1
+    },
+    "T1_both_active_unseated": {
+      "D": 3,
+      "G": 0,
+      "P": "00000000",
+      "R": 0,
+      "S": 0,
+      "T": 1,
+      "arrival": 4,
+      "receipt": 4,
+      "route": "A daily",
+      "sends": [
+        1,
+        2,
+        3
+      ],
+      "stages": [
+        "00000000",
+        "00001222",
+        "00001222",
+        "00001222",
+        "00001222"
+      ],
+      "trigger": 1
+    },
+    "T1_late_past_horizon": {
+      "D": 0,
+      "G": 1,
+      "P": "11111000",
+      "R": 0,
+      "S": 0,
+      "T": 1,
+      "arrival": 9,
+      "receipt": 0,
+      "route": "A daily",
+      "sends": [
+        6,
+        7,
+        8
+      ],
+      "stages": [
+        "12333333",
+        "12333333",
+        "12333333",
+        "12333333",
+        "12333333"
+      ],
+      "trigger": 6
+    },
+    "T1_receipt_after_seating": {
+      "D": 0,
+      "G": 1,
+      "P": "11001100",
+      "R": 1,
+      "S": 0,
+      "T": 1,
+      "arrival": 6,
+      "receipt": 6,
+      "route": "A daily",
+      "sends": [
+        3,
+        4,
+        5
+      ],
+      "stages": [
+        "12223444",
+        "12223444",
+        "12223444",
+        "12223444",
+        "12223444"
+      ],
+      "trigger": 3
+    },
+    "T1_receipt_tick_8": {
+      "D": 0,
+      "G": 0,
+      "P": "11110000",
+      "R": 0,
+      "S": 0,
+      "T": 1,
+      "arrival": 8,
+      "receipt": 8,
+      "route": "A daily",
+      "sends": [
+        5,
+        6,
+        7
+      ],
+      "stages": [
+        "12222222",
+        "12222222",
+        "12222222",
+        "12222222",
+        "12222222"
+      ],
+      "trigger": 5
+    },
+    "T1_reset_complementarity": {
+      "D": 0,
+      "G": 0,
+      "P": "00010000",
+      "R": 0,
+      "S": 1,
+      "T": 1,
+      "arrival": 4,
+      "receipt": 4,
+      "route": "A daily",
+      "sends": [
+        1,
+        2,
+        3
+      ],
+      "stages": [
+        "00010000",
+        "00012222",
+        "00012333",
+        "00012222",
+        "00012345"
+      ],
+      "trigger": 1
+    },
+    "T1_seat_complementarity": {
+      "D": 0,
+      "G": 0,
+      "P": "00000000",
+      "R": 0,
+      "S": 0,
+      "T": 1,
+      "arrival": 4,
+      "receipt": 4,
+      "route": "A daily",
+      "sends": [
+        1,
+        2,
+        3
+      ],
+      "stages": [
+        "00000000",
+        "00001222",
+        "00001233",
+        "00001222",
+        "00001234"
+      ],
+      "trigger": 1
+    },
+    "T1_service_limit": {
+      "D": 0,
+      "G": 0,
+      "P": "00000000",
+      "R": 0,
+      "S": 0,
+      "T": 1,
+      "arrival": 4,
+      "receipt": 4,
+      "route": "A daily",
+      "sends": [
+        1,
+        2,
+        3
+      ],
+      "stages": [
+        "00000000",
+        "00001222",
+        "00001233",
+        "00001222",
+        "00001234"
+      ],
+      "trigger": 1
+    }
+  }
+}

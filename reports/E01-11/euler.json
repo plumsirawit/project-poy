@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "batch": "E01-11",
+  "role": "euler",
+  "base": "36c788933271e9a856bc4caba6b34736093b288b87d8b3ae1a840ee41e2053d2",
+  "revision": "cd51c4c4fd090e35e98908add5deafefb5899fac4197905d9618ff395aacdaa4",
+  "utc": "2026-12-18T17:43:20Z",
+  "status": "counterexample",
+  "coverage": ["A", "B", "C", "shared"],
+  "cpu_seconds": 79,
+  "gpu_seconds": 0,
+  "model_turns": 1,
+  "hypothesis": "Delivered alerts and sustained backup with paired capabilities ensure seating by tick 8; either single capability suffices whenever both succeed.",
+  "method": "Enumerate 32768 synthetic rows in assigned route/P/D/G/R/S/T order; independently calculate earliest milestones and compare every stage digit; check paired stage dominance and find lexicographically first witnesses.",
+  "observation": "K4 seating gains T0/T1 8368/6456; reset gains 2964/1708. No paired regressions. Complementarity seating 2272/1760, reset 768/416. K4 active yet unseated 6912/8032.",
+  "evidence": "Rows SHA-256 f0e67f19d4398215a4df29601499b53ed5ef97ad55a42413b7567cdf8b0d2a1f; summary SHA-256 b047d8e69dd5759d9e9fe11a72fd23d27dd888dddfe43a7de3dd07c3bceb5343. E00 byte match; seven coordination tests passed; Slurm 25299784 allocated 11 CPU seconds plus 8 seconds failed report check (module unavailable in sh) and 60-second retry cap.",
+  "reproduce": "Submit research/euler/replay.sh with existing private output directory under Slurm. Node 22.4.0, Python 3.10.12. Compare ASCII row digest and JSON summary; research/euler/E01-11.md explains counts and invariants.",
+  "counterevidence": "P=00000000,D=G=R=S=T=0 delivers tick 3; K2 ends 3, K3 ends 2, K4 ends 4. D=3 leaves K4 at 2 despite active backup. P=11111000,D=0,G=1,R=S=0,T=1 sends 6,7,8 and arrives 9. S=0 prevents reset.",
+  "uncertainty": "Sustained presence and supplemented capabilities are hypothetical. Fixed transit delay, restoration attempts, service guard and equal route inputs leave physical dependencies, reliability and caregiver work unresolved.",
+  "opinion": "Keep presence and both capability dependencies in the synthetic comparator. Receipt and response do not establish recovery. No architecture ranking or physical inference.",
+  "decision_requested": "Compare independently frozen digest and paired witnesses, then decide whether to challenge sustained capability, response persistence or the service guard within a separate computational batch."
+}
